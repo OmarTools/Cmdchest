@@ -4,7 +4,7 @@
 
 <h1 align="center">Cmdchest</h1>
 
-<p align="center"><strong>One click. 297 Windows tools. 12 languages.</strong><br>
+<p align="center"><strong>Um clique. 297 ferramentas do Windows. 12 idiomas.</strong><br>
 Uma caixa de ferramentas nativa do Windows que repara, limpa, protege e ajusta seu PC — sem instalações, sem telemetria, sem suposições.</p>
 
 <p align="center">
@@ -81,11 +81,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -STA -File .\Cmdchest.ps1
 ## Como é construído
 
 ```
-Cmdchest.exe (iniciador C#, ícone incorporado + informações da versão)
-   └─ extrai a carga útil uma vez para %LOCALAPPDATA%\Cmdchest\app
-        ├─ Cmdchest.ps1 PowerShell + aplicativo WPF (UI, catálogo, executor)
-        ├─ pacotes de tradução locales/*.json (10 localidades assistidas por máquina)
-        ├─ ícone do aplicativo cmdchest.ico
+Cmdchest.exe (C# launcher, embedded icon + version info)
+   └─ extracts payload once to %LOCALAPPDATA%\Cmdchest\app
+        ├─ Cmdchest.ps1        PowerShell + WPF application (UI, catalog, runner)
+        ├─ locales/*.json      Translation packs (10 machine-assisted locales)
+        ├─ cmdchest.ico        Application icon
         └─ cmdchest-transparent.png
 ```
 
@@ -99,10 +99,10 @@ Cmdchest.exe (iniciador C#, ícone incorporado + informações da versão)
 ### Construir a partir da fonte
 
 ```powershell
-# 1. Reconstrua o executável (usa o compilador .NET Framework C#)
-compilação python\build_exe.py
+# 1. Rebuild the executable (uses the .NET Framework C# compiler)
+python build\build_exe.py
 
-# 2. Opcional: regenerar pacotes de localidade
+# 2. Optional: regenerate locale packs
 $env:CMDOUT_STRINGS="$PWD\build\strings.json"
 powershell -NoProfile -ExecutionPolicy Bypass -File Cmdchest.ps1 -NoElevate -DumpStrings
 python build\translate.py

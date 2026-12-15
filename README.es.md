@@ -4,7 +4,7 @@
 
 <h1 align="center">Cmdchest</h1>
 
-<p align="center"><strong>One click. 297 Windows tools. 12 languages.</strong><br>
+<p align="center"><strong>Un clic. 297 herramientas de Windows. 12 idiomas.</strong><br>
 Una caja de herramientas nativa de Windows que repara, limpia, protege y ajusta su PC: sin instalaciones, sin telemetría ni conjeturas.</p>
 
 <p align="center">
@@ -75,17 +75,17 @@ Windows SmartScreen puede advertir sobre un nuevo ejecutable sin firmar. Elija *
 ¿Prefieres el guión? Ejecute `Launch_Cmdchest.bat` o:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -STA -Archivo .\Cmdchest.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -STA -File .\Cmdchest.ps1
 ```
 
 ## como esta construido
 
 ```
-Cmdchest.exe (lanzador de C#, icono incrustado + información de versión)
-   └─ extrae la carga útil una vez a %LOCALAPPDATA%\Cmdchest\app
-        ├─ Cmdchest.ps1 PowerShell + aplicación WPF (UI, catálogo, corredor)
-        ├─ locales/*.json Paquetes de traducción (10 locales asistidos por máquina)
-        ├─ cmdchest.ico Icono de la aplicación
+Cmdchest.exe (C# launcher, embedded icon + version info)
+   └─ extracts payload once to %LOCALAPPDATA%\Cmdchest\app
+        ├─ Cmdchest.ps1        PowerShell + WPF application (UI, catalog, runner)
+        ├─ locales/*.json      Translation packs (10 machine-assisted locales)
+        ├─ cmdchest.ico        Application icon
         └─ cmdchest-transparent.png
 ```
 
@@ -99,13 +99,13 @@ Cmdchest.exe (lanzador de C#, icono incrustado + información de versión)
 ### Construir desde la fuente
 
 ```powershell
-# 1. Reconstruya el ejecutable (utiliza el compilador .NET Framework C#)
-Python build\build_exe.py
+# 1. Rebuild the executable (uses the .NET Framework C# compiler)
+python build\build_exe.py
 
-# 2. Opcional: regenerar paquetes locales
+# 2. Optional: regenerate locale packs
 $env:CMDOUT_STRINGS="$PWD\build\strings.json"
-powershell -NoProfile -ExecutionPolicy Bypass -Archivo Cmdchest.ps1 -NoElevate -DumpStrings
-compilación de Python \ traducir.py
+powershell -NoProfile -ExecutionPolicy Bypass -File Cmdchest.ps1 -NoElevate -DumpStrings
+python build\translate.py
 ```
 
 ## Para reclutadores y gerentes de contratación

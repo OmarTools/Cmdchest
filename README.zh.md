@@ -4,7 +4,7 @@
 
 <h1 align="center">Cmdchest</h1>
 
-<p align="center"><strong>One click. 297 Windows tools. 12 languages.</strong><br>
+<p align="center"><strong>一次点击。297 个 Windows 工具。12 种语言。</strong><br>
 一个本机 Windows 工具箱，可修复、清理、保护和调整您的 PC — 无需安装、无需遥测、无需猜测。</p>
 
 <p align="center">
@@ -37,7 +37,7 @@ Cmdchest 是一款单一的 Windows 桌面应用程序，它将 **297 种精心�
 
 ## 为什么它脱颖而出
 
-- ** 18 个类别的 297 种工具** — 修复、磁盘、网络、清理、安全、膨胀、调整、应用程序、文件、备份、生产力、电源等。
+- **18 个类别的 297 种工具** — 修复、磁盘、网络、清理、安全、膨胀、调整、应用程序、文件、备份、生产力、电源等。
 - **内置安全模型** — 每个工具都标记为安全、小心或有风险。有风险的工具要求确认、显示注释，并且通常提供撤消工具。可选的还原点在更改之前提供保护。
 - **真正的管理员处理** — Cmdchest 在启动时请求管理员权限，如果您拒绝，则通过一键重新启动按钮退回到清晰的只读模式。
 - **实时输出控制台** — 长时间运行的工具实时流式传输其输出，带有经过计时器、进度条、停止按钮、复制、清除和日志导出。
@@ -75,17 +75,17 @@ Windows SmartScreen 可能会警告新的、未签名的可执行文件。选择
 更喜欢剧本？运行 `Launch_Cmdchest.bat` 或：
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy 绕过 -STA -File .\Cmdchest.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -STA -File .\Cmdchest.ps1
 ```
 
 ## 它是如何建造的
 
 ```
-Cmdchest.exe（C#启动器，嵌入图标+版本信息）
-   └─ 将有效负载提取一次到%LOCALAPPDATA%\Cmdchest\app
-        ├─ Cmdchest.ps1 PowerShell + WPF 应用程序（UI、目录、运行器）
-        ├─ locales/*.json 翻译包（10 个机器辅助语言环境）
-        ├─ cmdchest.ico 应用程序图标
+Cmdchest.exe (C# launcher, embedded icon + version info)
+   └─ extracts payload once to %LOCALAPPDATA%\Cmdchest\app
+        ├─ Cmdchest.ps1        PowerShell + WPF application (UI, catalog, runner)
+        ├─ locales/*.json      Translation packs (10 machine-assisted locales)
+        ├─ cmdchest.ico        Application icon
         └─ cmdchest-transparent.png
 ```
 
@@ -99,13 +99,13 @@ Cmdchest.exe（C#启动器，嵌入图标+版本信息）
 ### 从源代码构建
 
 ```powershell
-# 1. 重建可执行文件（使用.NET Framework C#编译器）
-python 构建\build_exe.py
+# 1. Rebuild the executable (uses the .NET Framework C# compiler)
+python build\build_exe.py
 
-# 2.可选：重新生成语言环境包
+# 2. Optional: regenerate locale packs
 $env:CMDOUT_STRINGS="$PWD\build\strings.json"
-powershell -NoProfile -ExecutionPolicy 绕过 -File Cmdchest.ps1 -NoElevate -DumpStrings
-python 构建\翻译.py
+powershell -NoProfile -ExecutionPolicy Bypass -File Cmdchest.ps1 -NoElevate -DumpStrings
+python build\translate.py
 ```
 
 ## 对于招聘人员和招聘经理
