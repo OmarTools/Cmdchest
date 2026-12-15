@@ -1,0 +1,1720 @@
+{
+ "code": "tr",
+ "name": "Türkçe",
+ "ui": {
+  "show_comm": "Topluluk araçlarını göster",
+  "btn_save": "Günlüğü kaydet",
+  "risk_caution": "Dikkat",
+  "mode_launch": "Bir uygulamayı açar",
+  "more_tip": "Daha fazla seçenek",
+  "st_running": "Koşu: {0}",
+  "st_opened": "Açılış: {0}",
+  "menu_copy": "Komutu kopyala",
+  "chip_comm": "Topluluk",
+  "bat_none": "Henüz favoriniz yok. Önce bazı araçlardaki ☆ işaretine tıklayın, ardından dışa aktarın.",
+  "bad_time": "Lütfen saati SS:dd olarak girin, örneğin 21:30.",
+  "run": "▶ Çalıştır",
+  "add_intro": "Bu bilgisayara kaydedilir ve \"Komutlarım\" altında gösterilir.",
+  "ready_out": "Cmdchest hazır. Canlı araçların sonuçları burada görünür. İpucu: Riskli olarak işaretlenmiş herhangi bir şeyi denemeden önce bir geri yükleme noktası (Windows onarımı) oluşturun.",
+  "custom_desc": "Kendi emrin.",
+  "del_confirm": "Komutlarınızdan \"{0}\" silinsin mi?",
+  "leg_risky": "Riskli: Windows'u bozabilir veya verileri kaybedebilir (her zaman önce sorar)",
+  "copied_cmd": "Komut panoya kopyalandı",
+  "add_need": "Bir ad ve komut gereklidir.",
+  "btn_stop": "■ Durdur",
+  "menu_src": "Proje sayfasını aç",
+  "admin_cancel": "Yönetici isteği iptal edildi",
+  "copied_out": "Çıktı panoya kopyalandı",
+  "app_tag": "Tek tıklamayla Windows'u düzeltin ve yönetin",
+  "add_desc": "Ne işe yarar?",
+  "bad_chars": "Lütfen & | gibi özel karakterleri kaldırın. < > ^ % ve tırnak işaretleri.",
+  "confirm_t": "Lütfen onaylayın",
+  "log_saved": "Günlük {0}'e kaydedildi",
+  "admin_off": "● Yönetici değil. Çoğu onarım aracı, siz yönetici haklarıyla yeniden başlatana kadar başarısız olur.",
+  "search_desc": "{0} araçları her kategoride \"{1}\" ile eşleşir.",
+  "mode_window": "Kendi penceresini açar",
+  "st_exit": "⚠ Çıkış kodu {0} ile sonlandırıldı: {1}",
+  "mode_live": "Canlı çıktı",
+  "empty_search": "Bu aramayla eşleşen hiçbir şey yok. \"Wifi\", \"disk\" veya \"yavaş\" gibi daha basit bir kelimeyi deneyin.",
+  "comm_src": "Topluluk ayarı. Kaynak: {0}. Microsoft tarafından yapılmamıştır.",
+  "add_btn": "＋ Kendi komutumu ekle",
+  "bat_saved": "Kaydedildi: {0}",
+  "dlg_cancel": "İptal",
+  "leg_caution": "Dikkat: ayarları değiştirir veya geçici verileri siler",
+  "risk_safe": "Güvenli",
+  "leg_safe": "Güvenli: yalnızca bilgileri okur veya bir aracı açar",
+  "comm_confirm": "Bu bir topluluk ayarıdır. Windows'u Microsoft'un resmi olarak desteklemediği bir şekilde değiştirir. Bu seçenek açıksa ilk önce bir geri yükleme noktası oluşturulur.",
+  "dlg_ok": "Devam et",
+  "admin_btn": "Yönetici olarak yeniden başlat",
+  "search_title": "Arama sonuçları",
+  "confirm_q": "Şimdi çalıştırılsın mı?",
+  "search_hint": "Tüm araçları arayın (deneyin: wifi, yavaş, disk)",
+  "custom_note": "Kendi emrin. Tam olarak yazdığınız gibi çalışır.",
+  "busy_msg": "Başka bir araç hala çalışıyor. Bitmesini bekleyin veya önce Durdur'a basın.",
+  "empty_custom": "Burada henüz bir şey yok. Bir tane oluşturmak için sol çubuktaki \"Kendi komutumu ekle\" seçeneğini tıklayın.",
+  "fill_all": "Lütfen her alanı doldurun.",
+  "dlg_intro": "Ayrıntıları doldurun ve devam edin. {0}",
+  "confirm_chk": "Değişiklikleri çalıştırmadan önce sor",
+  "st_nostart": "Komut başlatılamadı",
+  "undo_line": "Şununla geri al: {0}",
+  "st_window": "Kendi penceresinde başlatıldı: {0}",
+  "status_ready": "Hazır. Bir araç seçin ve Çalıştır'a basın.",
+  "bad_number": "Lütfen bir tam sayı girin.",
+  "bad_drive": "Lütfen C gibi tek bir sürücü harfi girin.",
+  "admin_on": "● Yönetici olarak çalıştırma",
+  "add_cmd": "Komut",
+  "add_mode": "Nasıl çalıştırılır: cmd, ps (PowerShell) veya window",
+  "fav_tip": "Favorilere Sabitle",
+  "menu_bat": ".bat dosyası olarak kaydet...",
+  "bat_done": "{0} araçları {1}'ye aktarıldı",
+  "btn_copyout": "Çıktıyı kopyala",
+  "menu_delete": "Bu komutu sil",
+  "empty_fav": "Henüz favori yok. Buraya sabitlemek için herhangi bir araçtaki ☆ işaretine tıklayın.",
+  "empty_hidden": "Topluluk araçları gizlidir. Bunları görmek için sol çubuktaki \"Topluluk araçlarını göster\" seçeneğini açın.",
+  "open": "Açık",
+  "risk_danger": "Riskli",
+  "export_btn": "⬇ Favorileri .bat olarak dışa aktar",
+  "add_title": "Kendi komutunuzu ekleyin",
+  "rp_chk": "Topluluk düzenlemelerinden önce bir geri yükleme noktası oluşturun",
+  "st_finished": "✔ Bitti: {0}",
+  "add_name": "İsim",
+  "btn_clear": "Temizle",
+  "st_stopped": "■ Durduruldu: {0}"
+ },
+ "cats": {
+  "quick": {
+   "t": "Hızlı düzeltmeler",
+   "d": "Buradan başlayın. En yaygın Windows sorunları için tek tıklamayla düzeltmeler."
+  },
+  "fav": {
+   "t": "Favoriler",
+   "d": "Sabitlenmiş araçlarınız. Buraya sabitlemek için herhangi bir aracın üzerindeki yıldızı tıklayın. Bunları tek bir .bat menüsü olarak da dışa aktarabilirsiniz."
+  },
+  "all": {
+   "t": "Tüm araçlar",
+   "d": "Her şey tek listede. Daraltmak için arama kutusunu kullanın."
+  },
+  "repair": {
+   "t": "Windows onarımı",
+   "d": "Bozuk sistem dosyalarını düzeltin, Windows görüntüsünü kontrol edin ve önyükleme ayarlarını inceleyin."
+  },
+  "disk": {
+   "t": "Diskler ve depolama",
+   "d": "Sürücülerde hata olup olmadığını kontrol edin, boş alanı görün ve depolama alanınızı neyin tükettiğini bulun."
+  },
+  "net": {
+   "t": "Ağ ve internet",
+   "d": "Wi-Fi, DNS ve bağlantı sorunlarını teşhis edin ve onarın."
+  },
+  "clean": {
+   "t": "Temizleme ve hız",
+   "d": "Yer açın ve bilgisayarı neyin yavaşlattığını öğrenin."
+  },
+  "tweaks": {
+   "t": "Windows ayarları",
+   "d": "Windows'u özelleştirin: klasik sağ tıklama menüsü, görev çubuğu düzeni, oyun ayarları ve güç planları. Topluluk ince ayarları işaretlenir ve her birinin geri alma işlemi vardır."
+  },
+  "upd": {
+   "t": "Windows Güncelleme",
+   "d": "Windows Update'i kontrol edin, inceleyin ve onarın."
+  },
+  "sec": {
+   "t": "Güvenlik ve gizlilik",
+   "d": "Bir güvenlik kontrolü yapın, kötü amaçlı yazılımlara karşı tarama yapın, güvenlik duvarını ve hesapları inceleyin, programları engelleyin ve gizliliğinizi koruyun."
+  },
+  "debloat": {
+   "t": "Debloat ve gizlilik",
+   "d": "Önceden yüklenmiş gereksiz dosyaları kaldırın ve telemetriyi, reklamları, Geri Çağırma ve Copilot'u kapatın. Topluluk komut dosyaları işaretlenmiştir ve gizlenebilir. Her değişikliğin bir geri dönüşü vardır."
+  },
+  "info": {
+   "t": "Sistem bilgisi ve sağlığı",
+   "d": "Hangi donanıma sahip olduğunuzu, ne kadar sağlıklı olduğunu ve son zamanlarda neyin yanlış gittiğini görün."
+  },
+  "tools": {
+   "t": "Windows araçları",
+   "d": "Yerleşik yönetici araçlarına kısayollar sayesinde bunları aramanıza gerek kalmaz."
+  },
+  "settings": {
+   "t": "Ayarlar kısayolları",
+   "d": "Doğrudan en çok kullandığınız Windows Ayarları sayfalarına giden kısayollar."
+  },
+  "ctrl": {
+   "t": "Hizmetler ve kontrol",
+   "d": "Hizmetleri ve programları kontrol edin ve PATH'inizi yönetin."
+  },
+  "files": {
+   "t": "Dosyalar ve klasörler",
+   "d": "Klasörleri sıralayın ve düzenleyin, kopyaları ve eski dosyaları bulun, toplu olarak yeniden adlandırın, sıkıştırın ve yedekleyin (hatta belirli bir programa göre)."
+  },
+  "prod": {
+   "t": "Verimlilik",
+   "d": "Tek tıklamayla çalışma alanınızı açın, not alın, zamanlayıcıları ayarlayın ve günlük araçlara daha hızlı ulaşın."
+  },
+  "power": {
+   "t": "Güç ve oturum",
+   "d": "Kapatın, yeniden başlatın, uyku moduna alın veya kilitleyin. Bunların çoğu uygulamalarınızı kapatır, bu nedenle önce çalışmanızı kaydedin."
+  },
+  "apps": {
+   "t": "Uygulamalar (winget)",
+   "d": "Uygulamaları Windows paket yöneticisiyle güncelleyin ve yükleyin."
+  },
+  "custom": {
+   "t": "Komutlarım",
+   "d": "Kendi eklediğiniz komutlar. Sol çubuktaki \"Kendi komutumu ekle\" seçeneğini kullanın."
+  }
+ },
+ "items": {
+  "Full Windows repair": [
+   "Tam Windows onarımı",
+   "Windows'u iki adımda onarır: önce Windows görüntüsünü, ardından korunan tüm sistem dosyalarını. Windows çöktüğünde, uygulamalar hatalı çalıştığında veya özellikler çalışmayı bıraktığında yapılacak en iyi ilk hamle.",
+   "İnternet erişimiyle en iyi şekilde çalışır. PC'yi fişe takılı tutun ve çalışırken kapatmayın."
+  ],
+  "Scan and repair system files (SFC)": [
+   "Sistem dosyalarını tarayın ve onarın (SFC)",
+   "Korunan her Windows dosyasını kontrol eder ve hasarlı olanları temiz bir kopyayla değiştirir.",
+   ""
+  ],
+  "Verify system files only (SFC)": [
+   "Yalnızca sistem dosyalarını doğrulayın (SFC)",
+   "Korunan dosyalarda hasar olup olmadığını kontrol eder ancak hiçbir şeyi değiştirmez. Hızlı bir sağlık kontrolü için iyi.",
+   ""
+  ],
+  "Quick image check (DISM)": [
+   "Hızlı görüntü kontrolü (DISM)",
+   "Windows'un bileşen deposunu zaten hasarlı olarak işaretleyip işaretlemediğini hızlı bir şekilde kontrol edin.",
+   ""
+  ],
+  "Deep image scan (DISM)": [
+   "Derin görüntü taraması (DISM)",
+   "Hiçbir şeyi düzeltmeden Windows bileşen deposunu hasar açısından kapsamlı bir şekilde tarar.",
+   ""
+  ],
+  "Repair Windows image (DISM)": [
+   "Windows görüntüsünü (DISM) onarın",
+   "Hasarlı bileşenlerin temiz kopyalarını Windows Update'ten indirir ve görüntüyü onarır. SFC her şeyi düzeltemediğinde bunu çalıştırın.",
+   "İnternet bağlantısı gerekiyor."
+  ],
+  "Analyze component store": [
+   "Bileşen deposunu analiz edin",
+   "WinSxS klasörünün gerçekte ne kadar büyük olduğunu ve temizlemenin faydalı olup olmadığını gösterir.",
+   ""
+  ],
+  "Clean up old Windows components": [
+   "Eski Windows bileşenlerini temizleyin",
+   "Disk alanını boşaltmak için güncelleştirmelerin geride bıraktığı Windows bileşenlerinin eski sürümlerini kaldırır.",
+   ""
+  ],
+  "Deep component cleanup (ResetBase)": [
+   "Derin bileşen temizliği (ResetBase)",
+   "Yukarıdaki temizleme işlemine benzer, ancak maksimum alan tasarrufu için değiştirilen tüm bileşenleri kaldırır.",
+   "Bundan sonra zaten yüklü olan güncellemeleri artık kaldıramazsınız. Yalnızca alana gerçekten ihtiyacınız olduğunda kullanın."
+  ],
+  "Create a restore point": [
+   "Bir geri yükleme noktası oluşturun",
+   "Bir değişiklik ters giderse geri alabilmeniz için Windows ayarlarınızın anlık görüntüsünü kaydeder. Riskli bir şeyden önce bir tane yapın.",
+   "Windows normalde 24 saatte bir geri yükleme noktasına izin verir. Sistem Koruması açık olmalıdır."
+  ],
+  "Fix printer problems": [
+   "Yazıcı sorunlarını düzeltme",
+   "Sıkışmış yazdırma kuyruğunu temizler ve Yazdırma Biriktiricisini yeniden başlatır. Hiçbir zaman yazdırılmayan veya diğer tüm belgeleri engelleyen işleri düzeltir.",
+   "Yazdırılmayı bekleyen tüm belgeler iptal edilir."
+  ],
+  "Fix no sound": [
+   "Ses yok sorununu düzeltin",
+   "Windows Ses hizmetini yeniden başlatır. Çalışmayı durduran sesi veya kırmızı çarpı işaretli hoparlör simgesini düzeltir.",
+   "Ses çalma bir anlığına durur."
+  ],
+  "Open System Restore": [
+   "Sistem Geri Yüklemeyi Aç",
+   "Sorun başlamadan önceki bir geri yükleme noktasına sahipseniz, Windows'u daha önceki bir geri yükleme noktasına geri alın.",
+   ""
+  ],
+  "List restore points": [
+   "Geri yükleme noktalarını listele",
+   "Bu bilgisayarda bulunan geri yükleme noktalarını ve gölge kopyaları gösterir.",
+   ""
+  ],
+  "Recovery environment status": [
+   "Kurtarma ortamı durumu",
+   "Windows Kurtarma Ortamı'nın (mavi onarım menüsü) etkin olup olmadığını gösterir.",
+   ""
+  ],
+  "Show boot configuration": [
+   "Önyükleme yapılandırmasını göster",
+   "Windows'un başlatmak için kullandığı önyükleme girişlerini listeler. Başlangıç ​​sorunlarını giderirken kullanışlıdır.",
+   ""
+  ],
+  "Back up boot configuration": [
+   "Önyükleme yapılandırmasını yedekle",
+   "Önyükleme yapılandırmasının bir kopyasını Masaüstünüze kaydeder; böylece önyükleme ayarları hasar görürse onu geri yükleyebilirsiniz.",
+   "Masaüstünüzde bcd-backup adlı bir dosya oluşturur."
+  ],
+  "Free space on all drives": [
+   "Tüm sürücülerde boş alan",
+   "Her sürücü için kullanılan ve boş alanı gösterir.",
+   ""
+  ],
+  "Disk health status": [
+   "Disk sağlığı durumu",
+   "Her fiziksel diske nasıl hissettiğini sorar (Sağlıklı, Uyarı, Sağlıksız). Bilgisayarınız donarsa veya dosyalar kaybolursa bunu kontrol edin.",
+   ""
+  ],
+  "Scan drive for errors (read-only)": [
+   "Sürücüyü hatalara karşı tarayın (salt okunur)",
+   "Windows çalışmaya devam ederken sürücüyü dosya sistemi hatalarına karşı denetler. Hiçbir şey değişmedi.",
+   "",
+   "Hangi sürücü harfi? (örneğin C)"
+  ],
+  "Fix drive errors": [
+   "Sürücü hatalarını düzeltin",
+   "Bir sürücüdeki dosya sistemi hatalarını bulur ve onarır. Sürücü kullanımdaysa Windows bunu bir sonraki yeniden başlatmada yapmayı önerir.",
+   "Bir sonraki yeniden başlatma için kontrolü planlamanız istendiğinde Y cevabını verin.",
+   "Hangi sürücü harfi? (örneğin C)"
+  ],
+  "Deep scan for bad sectors": [
+   "Kötü sektörler için derin tarama",
+   "Diskte fiziksel olarak hasar görmüş alanları arar ve okunabilir verileri kurtarmaya çalışır.",
+   "Saatlerce koşabilir ve arızalı bir sürücüyü strese sokabilir. Sürücünün öldüğünden şüpheleniyorsanız önce dosyalarınızı yedekleyin.",
+   "Hangi sürücü harfi? (örneğin C)"
+  ],
+  "Optimize drive (TRIM / defrag)": [
+   "Sürücüyü optimize edin (TRIM / birleştirme)",
+   "Sürücü türünüz için doğru optimizasyonu çalıştırır: SSD'ler için TRIM, sabit diskler için birleştirme.",
+   "",
+   "Hangi sürücü harfi? (örneğin C)"
+  ],
+  "Find the largest files in a folder": [
+   "Bir klasördeki en büyük dosyaları bulun",
+   "Bir klasördeki en büyük 20 dosyayı listeler, böylece alanınızı nelerin kullandığını görebilirsiniz.",
+   "",
+   "Hangi klasörü aramalıyım?"
+  ],
+  "Open Disk Cleanup": [
+   "Disk Temizlemeyi Aç",
+   "Geçici dosyaları, küçük resimleri, eski güncellemeleri ve daha fazlasını silmek için klasik Windows aracı.",
+   ""
+  ],
+  "Open Disk Management": [
+   "Disk Yönetimini Aç",
+   "Bölümleri oluşturun, küçültün, biçimlendirin veya yeniden adlandırın.",
+   ""
+  ],
+  "Open Storage settings": [
+   "Depolama ayarlarını aç",
+   "Otomatik temizleme için Storage Sense ile Windows 10/11 depolamaya genel bakış.",
+   ""
+  ],
+  "Fix internet problems": [
+   "İnternet sorunlarını düzeltin",
+   "DNS önbelleğini temizler ve Winsock, TCP/IP ve proxy ayarlarını sıfırlar. Çoğu \"bağlı ancak internet yok\" sorununu düzeltir.",
+   "Daha sonra PC'yi yeniden başlatın. Manuel olarak belirlediğiniz özel IP adresleri veya proxy ayarları sıfırlanır."
+  ],
+  "Show network configuration": [
+   "Ağ yapılandırmasını göster",
+   "Her adaptör için IP adresinizi, ağ geçidinizi, DNS sunucularınızı ve MAC adresinizi gösterir.",
+   ""
+  ],
+  "Show my public IP address": [
+   "Genel IP adresimi göster",
+   "Bir web servisine internet bağlantınızın hangi genel IP adresini kullandığını sorar.",
+   "İletişim api.ipify.org."
+  ],
+  "Clear DNS cache": [
+   "DNS önbelleğini temizle",
+   "Saklanan web sitesi adreslerini unutur, böylece Windows bunları yeni bir şekilde arar. Bir site yüklenmediğinde veya yanlış yere işaret ettiğinde yardımcı olur.",
+   ""
+  ],
+  "Release and renew IP address": [
+   "IP adresini serbest bırakın ve yenileyin",
+   "IP adresinizi yönlendiriciye geri verir ve yenisini ister.",
+   "Bağlantınız birkaç saniyeliğine kesilir."
+  ],
+  "Reset Winsock and TCP/IP": [
+   "Winsock ve TCP/IP'yi sıfırlayın",
+   "Çekirdek Windows ağ yığınını varsayılan değerlerine sıfırlar. Kötü amaçlı yazılım veya VPN yazılımı sonrasında internet kesildiğinde kullanın.",
+   "Daha sonra PC'yi yeniden başlatın. Manuel olarak ayarlanan IP adresleri sıfırlanır."
+  ],
+  "Reset proxy settings": [
+   "Proxy ayarlarını sıfırla",
+   "İnternet erişimini engelleyebilecek kalan sistem proxy'sini kaldırır.",
+   ""
+  ],
+  "Test connection (ping)": [
+   "Bağlantıyı test edin (ping)",
+   "Bir sunucuya birkaç test paketi gönderir ve yanıt verip vermediğini ve ne kadar hızlı yanıt verdiğini gösterir.",
+   "",
+   "Hangi adres veya web sitesi?"
+  ],
+  "Trace route": [
+   "Rotayı izle",
+   "Sizinle bir sunucu arasındaki her atlamayı gösterir. Bağlantının nerede yavaşladığını veya durduğunu bulmaya yardımcı olur.",
+   "",
+   "Hangi adres veya web sitesi?"
+  ],
+  "Look up a DNS name": [
+   "Bir DNS adı arayın",
+   "Bir web sitesi adının hangi IP adresine çözümlendiğini kontrol eder.",
+   "",
+   "Hangi web sitesi?"
+  ],
+  "Active connections": [
+   "Aktif bağlantılar",
+   "Açık ağ bağlantılarını ve her birine hangi programın (işlem kimliği) sahip olduğunu listeler.",
+   ""
+  ],
+  "Saved Wi-Fi networks": [
+   "Kayıtlı Wi-Fi ağları",
+   "Bu bilgisayarın daha önce bağlandığı tüm Wi-Fi ağlarını listeler.",
+   ""
+  ],
+  "Show a saved Wi-Fi password": [
+   "Kaydedilmiş bir Wi-Fi şifresini göster",
+   "Kullandığınız Wi-Fi ağının kayıtlı şifresini ortaya çıkarır.",
+   "Şifre düz metin olarak göründüğünden kimsenin bakmadığından emin olun.",
+   "Wi-Fi ağ adı (tam olarak listelendiği gibi)"
+  ],
+  "Open network settings": [
+   "Ağ ayarlarını aç",
+   "Windows ağı ve internet ayarları.",
+   ""
+  ],
+  "Open network adapters": [
+   "Ağ bağdaştırıcılarını açın",
+   "Birini devre dışı bırakıp yeniden etkinleştirebileceğiniz klasik adaptör listesi.",
+   ""
+  ],
+  "Clear temporary files": [
+   "Geçici dosyaları temizle",
+   "Geçici dosyaları kullanıcı profilinizden ve Windows'tan siler. Kullanımda olan dosyalar atlanır.",
+   "Daha az dosyanın kilitlenmesi için önce uygulamalarınızı kapatın."
+  ],
+  "Empty Recycle Bin": [
+   "Geri Dönüşüm Kutusunu Boşalt",
+   "Tüm sürücülerdeki Geri Dönüşüm Kutusu'ndaki her şeyi kalıcı olarak siler.",
+   "Silinen dosyalar daha sonra kurtarılamaz."
+  ],
+  "Restart Explorer": [
+   "Explorer'ı yeniden başlat",
+   "Görev çubuğunu ve masaüstünü yeniden başlatır. Donmuş bir görev çubuğunu, Başlat menüsünü veya masaüstünü yeniden başlatmaya gerek kalmadan düzeltir.",
+   "Ekran bir an titriyor."
+  ],
+  "Set up Disk Cleanup profile": [
+   "Disk Temizleme profilini ayarlama",
+   "Neyin temizlenmesi gerektiğini işaretleyebilmeniz için Disk Temizleme'yi açar. Seçiminiz profil 1 olarak kaydedildi.",
+   ""
+  ],
+  "Run saved Disk Cleanup profile": [
+   "Kaydedilmiş Disk Temizleme profilini çalıştır",
+   "\"Disk Temizleme profilini ayarla\" bölümünde seçtiğiniz temizleme işlemini hiçbir soru sorulmadan çalıştırır.",
+   "İlk önce yukarıdaki kurulum aracını çalıştırın."
+  ],
+  "Apps using the most memory": [
+   "En fazla belleği kullanan uygulamalar",
+   "Şu anda en fazla RAM kullanan 10 programı listeler.",
+   ""
+  ],
+  "Apps using the most CPU": [
+   "En fazla CPU kullanan uygulamalar",
+   "En fazla işlemci süresini kullanan 10 programı listeler.",
+   ""
+  ],
+  "Programs that start with Windows": [
+   "Windows ile başlayan programlar",
+   "Başlangıçta başlatılan uygulamaları listeler. Daha az başlangıç ​​uygulaması daha hızlı önyükleme anlamına gelir.",
+   ""
+  ],
+  "Manage startup apps": [
+   "Başlangıç uygulamalarını yönetin",
+   "Başlangıç uygulamalarını açıp kapattığınız Windows ayarları sayfası.",
+   ""
+  ],
+  "Turn hibernation off": [
+   "Hazırda bekletme modunu kapatma",
+   "Hazırda bekletme dosyasını siler ve birkaç GB yer açar. Ayrıca Hızlı Başlangıç'ı da kapatır.",
+   "Yeniden açana kadar hazırda bekletme modunu ve Hızlı Başlangıç ​​özelliğini kaybedersiniz."
+  ],
+  "Turn hibernation on": [
+   "Hazırda bekletme modunu aç",
+   "Hazırda bekletme modunu ve Hızlı Başlatmayı geri getirir.",
+   ""
+  ],
+  "Power plan: High performance": [
+   "Güç planı: Yüksek performans",
+   "CPU'yu hızlı tutan plana geçiş yapar. Dizüstü bilgisayarlarda daha fazla güç kullanır.",
+   "Bazı yeni dizüstü bilgisayarlar bu planı sunmamaktadır."
+  ],
+  "Power plan: Balanced": [
+   "Güç planı: Dengeli",
+   "Hızı ve pili dengeleyen varsayılan plana geri döner.",
+   ""
+  ],
+  "Fix Windows Update": [
+   "Windows Güncellemesini Onarın",
+   "Güncelleme hizmetlerini durdurur, güncelleme önbellek klasörlerini yeniden adlandırarak Windows'un bunları yeniden oluşturmasını sağlar ve ardından hizmetleri yeniden başlatır. Takılmış veya başarısız güncellemeleri düzeltir.",
+   "Güncelleme geçmişi daha sonra boş görünebilir. Güncellemeleri tekrar kontrol etmeden önce yeniden başlatın."
+  ],
+  "Open Windows Update": [
+   "Windows Update'i açın",
+   "Normal Windows Güncelleme sayfası.",
+   ""
+  ],
+  "Start an update scan": [
+   "Güncelleme taraması başlat",
+   "Windows'tan hemen yeni güncellemeleri aramasını ister.",
+   "Bu komut belgelenmemiştir ve bazı Windows yapılarında hiçbir şey yapmaz."
+  ],
+  "Installed updates": [
+   "Yüklü güncellemeler",
+   "En son yüklenen 15 güncellemeyi listeler.",
+   ""
+  ],
+  "Recent update errors": [
+   "Son güncelleme hataları",
+   "Windows Güncelleme günlüğündeki son 20 olayı gösterir; bunlar genellikle güncellemenin neden başarısız olduğunu gösterir.",
+   ""
+  ],
+  "Update service status": [
+   "Hizmet durumunu güncelle",
+   "Windows Update hizmetinin çalışıp çalışmadığını kontrol eder.",
+   ""
+  ],
+  "Update virus definitions": [
+   "Virüs tanımlarını güncelleyin",
+   "En son Microsoft Defender imzalarını indirir.",
+   ""
+  ],
+  "Quick virus scan": [
+   "Hızlı virüs taraması",
+   "Kötü amaçlı yazılımların genellikle saklandığı yerleri tarar. Birkaç dakika sürer.",
+   ""
+  ],
+  "Full virus scan": [
+   "Tam virüs taraması",
+   "Microsoft Defender ile her sürücüdeki her dosyayı tarar.",
+   "Tarama sırasında bilgisayar daha yavaş hissedebilir."
+  ],
+  "Defender status": [
+   "Defans durumu",
+   "Korumanın açık olup olmadığını ve en son ne zaman güncelleştirilip tarandığını gösterir.",
+   ""
+  ],
+  "Threats found so far": [
+   "Şu ana kadar bulunan tehditler",
+   "Defender'ın geçmişte tespit ettiği tehditleri listeler.",
+   ""
+  ],
+  "Firewall status": [
+   "Güvenlik duvarı durumu",
+   "Her ağ türü için Windows Güvenlik Duvarı'nın açık olup olmadığını gösterir.",
+   ""
+  ],
+  "Reset firewall to defaults": [
+   "Güvenlik duvarını varsayılanlara sıfırla",
+   "Tüm özel güvenlik duvarı kurallarını siler ve fabrika ayarlarını geri yükler.",
+   "Uygulamalar, oyunlar veya sunucular tarafından oluşturulan kurallar kaybolur ve siz onlara tekrar izin verene kadar çalışmayı durdurabilirler."
+  ],
+  "Disk encryption (BitLocker)": [
+   "Disk şifreleme (BitLocker)",
+   "Hangi sürücülerin şifrelendiğini gösterir.",
+   ""
+  ],
+  "Windows activation": [
+   "Windows aktivasyonu",
+   "Windows'un etkin olup olmadığını gösterir.",
+   ""
+  ],
+  "User accounts": [
+   "Kullanıcı hesapları",
+   "Bu bilgisayardaki yerel kullanıcı hesaplarını listeler.",
+   ""
+  ],
+  "Who is an administrator": [
+   "Yönetici kimdir",
+   "Yönetici haklarına sahip hesapları listeler. Tanımadığınız her şey daha yakından bakmayı hak eder.",
+   ""
+  ],
+  "Programs listening on the network": [
+   "Ağda dinleyen programlar",
+   "Gelen bağlantıları bekleyen açık bağlantı noktalarını ve her birinin arkasındaki programı listeler.",
+   ""
+  ],
+  "Open Windows Security": [
+   "Windows Güvenliği'ni açın",
+   "Virüs koruması, güvenlik duvarı ve cihaz güvenliği içeren Windows Güvenliği uygulaması.",
+   ""
+  ],
+  "PC summary": [
+   "PC özeti",
+   "Windows sürümü, işlemci, bellek, grafik kartı ve bilgisayarın ne kadar süredir çalıştığı.",
+   ""
+  ],
+  "Full system report": [
+   "Tam sistem raporu",
+   "Ayrıntılı Windows ve donanım raporu (kurulum tarihi, yamalar, ağ kartları ve daha fazlası).",
+   ""
+  ],
+  "Battery health report": [
+   "Pil sağlığı raporu",
+   "Masaüstünüzde bir pil raporu oluşturur ve onu açar. Aşınmayı görmek için tasarım kapasitesini tam şarj kapasitesiyle karşılaştırın.",
+   "Yalnızca dizüstü bilgisayarlar ve tabletler."
+  ],
+  "Energy efficiency report": [
+   "Enerji verimliliği raporu",
+   "Bilgisayarı 60 saniye boyunca izler ve güç sorunları hakkında Masaüstünüze bir rapor yazar.",
+   "Çalışırken bilgisayarı boşta bırakın."
+  ],
+  "What keeps the PC awake": [
+   "PC'yi uyanık tutan şey nedir?",
+   "Bilgisayarın uyku moduna geçmesini engelleyen uygulamaları ve sürücüleri listeler.",
+   ""
+  ],
+  "What woke the PC up": [
+   "PC'yi ne uyandırdı?",
+   "En son bilgisayarı uykudan neyin uyandırdığını gösterir.",
+   ""
+  ],
+  "Devices with problems": [
+   "Sorunlu cihazlar",
+   "Windows'un düzgün çalışmadığını bildirdiği donanımları listeler.",
+   ""
+  ],
+  "Installed drivers": [
+   "Yüklü sürücüler",
+   "Bu bilgisayara yüklenen tüm sürücüleri listeler.",
+   ""
+  ],
+  "Recent critical errors": [
+   "Son kritik hatalar",
+   "Sistem günlüğündeki son 20 kritik ve hata olayını gösterir.",
+   ""
+  ],
+  "Installed programs": [
+   "Yüklü programlar",
+   "Bu bilgisayarda yüklü olan masaüstü programlarını listeler.",
+   ""
+  ],
+  "Reliability Monitor": [
+   "Güvenilirlik Monitörü",
+   "Bir sorunun ne zaman başladığını öğrenmek için harika olan çökme ve arızaların zaman çizelgesi.",
+   ""
+  ],
+  "Memory test (RAM)": [
+   "Bellek testi (RAM)",
+   "Bilgisayarı yeniden başlatır ve belleğinizi hatalara karşı test eder.",
+   "Windows şimdi mi yoksa daha sonra mı yeniden başlatılacağını sorar."
+  ],
+  "System Information": [
+   "Sistem Bilgileri",
+   "Klasik ayrıntılı donanım ve yazılıma genel bakış.",
+   ""
+  ],
+  "DirectX / graphics diagnostics": [
+   "DirectX / grafik teşhisi",
+   "Grafik sürücülerini ve DirectX ayrıntılarını gösterir.",
+   ""
+  ],
+  "Task Manager": [
+   "Görev Yöneticisi",
+   "Çalışan uygulamaları, CPU'yu, bellek ve disk kullanımını görün ve takılıp kalan programları sonlandırın.",
+   ""
+  ],
+  "Services": [
+   "Hizmetler",
+   "Arka plan hizmetlerini başlatın, durdurun ve yapılandırın.",
+   ""
+  ],
+  "Device Manager": [
+   "Cihaz Yöneticisi",
+   "Sürücüleri güncelleyin, devre dışı bırakın veya geri alın.",
+   ""
+  ],
+  "Event Viewer": [
+   "Olay Görüntüleyici",
+   "PC'de olup biten her şeyin ayrıntılı günlüğü.",
+   ""
+  ],
+  "Task Scheduler": [
+   "Görev Zamanlayıcı",
+   "Otomatik olarak çalıştırılan görevleri görün ve düzenleyin.",
+   ""
+  ],
+  "Computer Management": [
+   "Bilgisayar Yönetimi",
+   "Diskler, kullanıcılar, hizmetler ve paylaşılan klasörler tek bir yerde.",
+   ""
+  ],
+  "Installed apps": [
+   "Yüklü uygulamalar",
+   "Programları kaldırın veya değiştirin.",
+   ""
+  ],
+  "Windows features": [
+   "Windows özellikleri",
+   "Hyper-V veya .NET gibi isteğe bağlı Windows özelliklerini açın ve kapatın.",
+   ""
+  ],
+  "Environment variables": [
+   "Ortam değişkenleri",
+   "PATH ve diğer ortam değişkenlerini düzenleyin.",
+   ""
+  ],
+  "Startup folder": [
+   "Başlangıç klasörü",
+   "Bu klasöre yerleştirilen programlar Windows'ta oturum açmanızla başlar.",
+   ""
+  ],
+  "Power options": [
+   "Güç seçenekleri",
+   "Uyku, ekran ve güç düğmesi ayarları.",
+   ""
+  ],
+  "System properties": [
+   "Sistem özellikleri",
+   "Bilgisayar adı, uzaktan erişim ve performans ayarları.",
+   ""
+  ],
+  "Group Policy Editor": [
+   "Grup İlkesi Düzenleyicisi",
+   "Gelişmiş Windows politikaları. Windows Home'da mevcut değildir.",
+   "Yanlış politikalar özellikleri veya ayarları kilitleyebilir."
+  ],
+  "Registry Editor": [
+   "Kayıt Defteri Düzenleyicisi",
+   "Windows düşük seviyeli ayarlar veritabanı.",
+   "Yanlış değişiklikler Windows'un çalışmasını durdurabilir. Bir anahtarı değiştirmeden önce dışa aktarın."
+  ],
+  "Cancel scheduled shutdown": [
+   "Planlanmış kapatmayı iptal et",
+   "Geri sayan bir kapatmayı veya yeniden başlatmayı durdurur.",
+   ""
+  ],
+  "Shut down after a delay": [
+   "Bir gecikmeden sonra kapatma",
+   "Seçtiğiniz saniye sayısı sonunda bilgisayarı kapatır. Yukarıdaki araçla iptal edin.",
+   "Çalışmanızı kaydedin. Zamanlayıcı sona erdiğinde uygulamalar kapatılır.",
+   "Kaç saniyede kapanır? (3600 = 1 saat)"
+  ],
+  "Lock the PC": [
+   "PC'yi kilitle",
+   "Ekranı hemen kilitler.",
+   ""
+  ],
+  "Sign out": [
+   "Oturumu kapat",
+   "Windows oturumunu kapatır ve uygulamalarınızı kapatır.",
+   "Kaydedilmemiş çalışma kaybolur."
+  ],
+  "Sleep": [
+   "Uyku",
+   "PC'yi uyku moduna geçirir.",
+   ""
+  ],
+  "Restart now": [
+   "Şimdi yeniden başlat",
+   "PC'yi hemen yeniden başlatır.",
+   "Kaydedilmemiş çalışma kaybolur."
+  ],
+  "Shut down now": [
+   "Şimdi kapat",
+   "PC'yi hemen kapatır.",
+   "Kaydedilmemiş çalışma kaybolur."
+  ],
+  "Restart into recovery options": [
+   "Kurtarma seçeneklerine yeniden başlayın",
+   "Güvenli Mod, Başlangıç Onarımı ve Sistem Geri Yükleme ile mavi menüye yeniden başlar.",
+   "Uygulamaları kapanmaya zorlar. Kaydedilmemiş çalışma kaybolur."
+  ],
+  "Restart into BIOS / UEFI": [
+   "BIOS / UEFI'de yeniden başlatın",
+   "Destekleyen bilgisayarlarda doğrudan ürün yazılımı ayarlarında yeniden başlatılır.",
+   "Kaydedilmemiş çalışma kaybolur."
+  ],
+  "Check for app updates": [
+   "Uygulama güncellemelerini kontrol edin",
+   "Daha yeni bir sürümü bulunan yüklü uygulamaları listeler.",
+   "Windows Paket Yöneticisine (winget) ihtiyaç duyar."
+  ],
+  "Update all apps": [
+   "Tüm uygulamaları güncelle",
+   "Winget'in bildiği her uygulamayı sessizce, sormadan günceller.",
+   "Açık olan uygulamalar kapatılabilir veya atlanabilir."
+  ],
+  "List installed apps": [
+   "Yüklü uygulamaları listele",
+   "Winget'in bu bilgisayarda görebileceği her uygulamayı gösterir.",
+   ""
+  ],
+  "Search for an app": [
+   "Bir uygulama arayın",
+   "Kanat kataloğunu ada göre arar.",
+   "",
+   "Hangi uygulamayı arıyorsunuz?"
+  ],
+  "Install an app": [
+   "Bir uygulama yükleyin",
+   "Winget kataloğundan bir uygulamayı kimliğine göre yükler (yukarıdaki arama aracını kullanarak kimliği bulun).",
+   "",
+   "Uygulama Kimliği (örneğin 7zip.7zip)"
+  ],
+  "Back up Documents": [
+   "Belgeleri Yedekle",
+   "Belgeler klasörünüzü harici sürücü gibi başka bir yere kopyalar. Mevcut dosyalar silinmez.",
+   "Sonuç kodunun 8'in altında olması yedeklemenin işe yaradığı anlamına gelir.",
+   "Hangi klasöre yedeklensin?"
+  ],
+  "Mirror a folder": [
+   "Bir klasörü yansıt",
+   "Hedefi kaynağın tam bir kopyası yapar ve hedefte kaynakta olmayan her şeyi SİLER.",
+   "Buradaki yanlış klasörler verileri silebilir. Hedefi iki kez kontrol edin.",
+   "Kaynak klasörü",
+   "Hedef klasör"
+  ],
+  "Sort Downloads into folders": [
+   "İndirilenleri klasörler halinde sıralayın",
+   "İndirilenler klasörünüzdeki dosyaları Resimler, Belgeler, Videolar, Müzik, Arşivler ve Yükleyiciler klasörüne taşır.",
+   "Dosyalar taşınır, hiçbir şey silinmez. Diğer uzantılara sahip dosyalar oldukları yerde kalır."
+  ],
+  "Check a file hash (SHA-256)": [
+   "Bir dosya karmasını kontrol edin (SHA-256)",
+   "İndirme işleminin orijinal olduğunu onaylamak için dosya parmak izini hesaplar.",
+   "",
+   "Dosyanın tam yolu"
+  ],
+  "Open the Downloads folder": [
+   "İndirilenler klasörünü açın",
+   "İndirilenler klasörünüzü açar.",
+   ""
+  ],
+  "Size of each subfolder": [
+   "Her alt klasörün boyutu",
+   "Her alt klasörün ne kadar yer kapladığını gösterir; en büyüğü önce gelir. Bir sürücüyü dolduran şeyi bulmanın en hızlı yolu.",
+   "",
+   "Hangi klasörü ölçmeliyim?"
+  ],
+  "Sort a folder by file type": [
+   "Bir klasörü dosya türüne göre sıralama",
+   "Herhangi bir klasördeki dosyaları Görüntüler, Belgeler, Videolar, Müzik, Arşivler, Yükleyiciler ve Kod alt klasörlerine taşır. Diğer türdeki dosyalar oldukları yerde kalır.",
+   "Yalnızca doğrudan klasörün içindeki dosyalar taşınır. Hiçbir şey silinmez.",
+   "Hangi klasörü sıralamalıyım?"
+  ],
+  "Sort files into folders by month": [
+   "Dosyaları aya göre klasörler halinde sıralayın",
+   "Bir klasörün dosyalarını, en son değiştirildikleri aya göre (2026-10 gibi) adlandırılan alt klasörler halinde gruplandırır. Fotoğraflar ve ekran görüntüleri için harika.",
+   "Yalnızca doğrudan klasörün içindeki dosyalar taşınır. Hiçbir şey silinmez.",
+   "Hangi klasörü sıralamalıyım?"
+  ],
+  "Archive old files": [
+   "Eski dosyaları arşivle",
+   "Birkaç gün boyunca dokunmadığınız dosyaları yıla göre sıralanmış bir Arşiv alt klasörüne taşır. Yoğun bir klasörü düzenli tutar.",
+   "Hiçbir şey silinmez. Dosyaları istediğiniz zaman geri taşıyabilirsiniz.",
+   "Hangi klasörü düzenlemeliyim?",
+   "Kaç günden eski dosyalar taşınsın?"
+  ],
+  "Find duplicate files": [
+   "Yinelenen dosyaları bulma",
+   "Adları farklı olsa bile tamamen aynı olan dosyaları bulur ve ne kadar yer harcadıklarını gösterir. Hiçbir şey değişmedi.",
+   "",
+   "Hangi klasörü taramalıyım?"
+  ],
+  "Move duplicate files aside": [
+   "Yinelenen dosyaları bir kenara taşıyın",
+   "Her kopyanın bir kopyasını saklar ve ekstra kopyaları bir _Duplicates alt klasörüne taşır, böylece herhangi bir şeyi silmeden önce bunları inceleyebilirsiniz.",
+   "Hiçbir şey silinmez. Fazladan kopyalar _Duplicates'e ulaşır.",
+   "Hangi klasörü temizlemeliyim?"
+  ],
+  "Find files by name": [
+   "Dosyaları ada göre bulun",
+   "Metninizi içeren dosya adlarını bulmak için bir klasörü ve içindeki her şeyi arar. İlk 100 maçı gösterir.",
+   "",
+   "Nereye bakmalıyım?",
+   "Dosya adının bir kısmı"
+  ],
+  "Find files not used for a long time": [
+   "Uzun süre kullanılmayan dosyaları bulma",
+   "Birkaç gündür değiştirilmeyen dosyaları en eskisi önce gelecek şekilde listeler. Temizlemeden önce faydalıdır.",
+   "",
+   "Hangi klasörü kontrol etmeliyim?",
+   "Kaç gündür değiştirilmedi?"
+  ],
+  "Count files by type": [
+   "Dosyaları türe göre say",
+   "Bir klasörün her türden kaç dosya içerdiğini ve her türün ne kadar alan kullandığını gösterir.",
+   "",
+   "Hangi klasörü saymalıyım?"
+  ],
+  "Add a prefix to file names": [
+   "Dosya adlarına önek ekleyin",
+   "Aynı metni bir klasördeki her dosyanın adının önüne koyar; örneğin 2026_ veya Fatura_.",
+   "Yalnızca doğrudan klasörün içindeki dosyalar yeniden adlandırılır.",
+   "Hangi klasör?",
+   "Her adın başına eklenecek metin"
+  ],
+  "Replace text in file names": [
+   "Dosya adlarındaki metni değiştirin",
+   "Bir klasördeki tüm dosyaların adlarında bir parça metin bulur ve onu başka bir şeyle değiştirir. Metni kaldırmak için değiştirme alanını boş bırakın.",
+   "Arama büyük/küçük harfe duyarlıdır. Yalnızca doğrudan klasörün içindeki dosyalar yeniden adlandırılır.",
+   "Hangi klasör?",
+   "Adlarda bulunacak metin",
+   "Şununla değiştirin (kaldırmak için boş bırakın)"
+  ],
+  "Create a dated folder": [
+   "Tarihli bir klasör oluştur",
+   "2026-10-04 gibi bugünün tarihiyle adlandırılan bir klasör oluşturur ve onu açar. Günlük işler için kullanışlı bir alışkanlık.",
+   "",
+   "Nerede oluşturulmalı?"
+  ],
+  "Create several folders at once": [
+   "Aynı anda birden fazla klasör oluşturun",
+   "Virgülle ayrılmış ad listesinden tek seferde çok sayıda klasör oluşturur.",
+   "",
+   "Bunları hangi klasörde oluşturmalısınız?",
+   "Virgülle ayrılmış klasör adları"
+  ],
+  "Remove empty folders": [
+   "Boş klasörleri kaldır",
+   "Seçtiğiniz klasörün altındaki herhangi bir yerde, içinde hiçbir şey olmayan tüm klasörleri siler.",
+   "Yalnızca boş klasörler silinir. Dosyalara asla dokunulmaz.",
+   "Hangi klasörü temizlemeliyim?"
+  ],
+  "Export a folder tree to a text file": [
+   "Klasör ağacını metin dosyasına aktarma",
+   "Her dosya ve alt klasörün listesini Masaüstünüzdeki klasör-ağacı.txt dosyasına yazar.",
+   "",
+   "Hangi klasör?"
+  ],
+  "Zip a folder": [
+   "Bir klasörü sıkıştırın",
+   "Bir klasörü, adında tarih bulunan bir .zip dosyasına sıkıştırır ve Masaüstünüze kaydeder.",
+   "",
+   "Hangi klasörü ziplemeliyim?"
+  ],
+  "Unzip a file": [
+   "Bir dosyayı açma",
+   "Bir .zip dosyasını seçtiğiniz bir klasöre çıkarır.",
+   "Hedefte aynı adı taşıyan dosyaların üzerine yazılır.",
+   ".zip dosyasının tam yolu",
+   "Hangi klasöre çıkartılsın?"
+  ],
+  "Back up a folder with today's date": [
+   "Bugünün tarihini içeren bir klasörü yedekleme",
+   "Bir klasörü yedekleme konumunuzun yeni tarihli bir alt klasörüne kopyalar, böylece her yedekleme ayrı ayrı tutulur.",
+   "Yaptığınız her yedekleme için ekstra disk alanı kullanır.",
+   "Yedeklenecek klasör",
+   "Hangi klasöre yedeklensin?"
+  ],
+  "Schedule a daily backup": [
+   "Günlük yedekleme planlayın",
+   "Her gün seçtiğiniz saatte bir klasörü yedekleme konumunuza kopyalayan bir Windows görevi oluşturur. Oturum açmadığınızda bile çalışır.",
+   "Yedeklemedeki mevcut dosyalar güncellenir, asla silinmez. Bu sırada yedekleme sürücüsünün bağlı olduğundan emin olun.",
+   "Yedeklenecek klasör",
+   "Hangi klasöre yedeklensin?",
+   "Ne zaman? (24 saat, 21:30 gibi)"
+  ],
+  "Show the scheduled backup": [
+   "Zamanlanmış yedeklemeyi göster",
+   "Bir sonraki çalıştırma zamanı ve son çalıştırmanın işe yarayıp yaramadığı da dahil olmak üzere günlük yedekleme görevini gösterir.",
+   ""
+  ],
+  "Remove the scheduled backup": [
+   "Zamanlanmış yedeklemeyi kaldır",
+   "Günlük yedekleme görevini siler. Yedeklenen dosyalarınız oldukları yerde kalır.",
+   ""
+  ],
+  "Show file extensions and hidden files": [
+   "Dosya uzantılarını ve gizli dosyaları göster",
+   "Explorer'ın .pdf veya .exe gibi gerçek dosya sonlarını ve gizli dosyaları göstermesini sağlar. fatura.pdf.exe gibi sahte dosyaları tespit etmenize yardımcı olur.",
+   "Görev çubuğu bir anlığına titriyor."
+  ],
+  "Hide hidden files again": [
+   "Gizli dosyaları tekrar gizle",
+   "Explorer'ın varsayılan ayarlarına geri döner ve sistemi ve gizli dosyaları gizler. Dosya uzantıları görünür kalır.",
+   "Görev çubuğu bir anlığına titriyor."
+  ],
+  "Open my workspace": [
+   "Çalışma alanımı aç",
+   "Listelediğiniz tüm uygulamaları, klasörleri ve web sitelerini tek seferde açar. İş gününüze çift tıklamayla başlamak için bunu bir .bat dosyası olarak kaydedin.",
+   "Öğeleri noktalı virgülle ayırın. Web sitelerinin https://example.com gibi tam adrese ihtiyacı vardır",
+   "Uygulamalar, klasörler veya web siteleri; ile ayrılmış şekilde;"
+  ],
+  "Add a quick note": [
+   "Hızlı not ekleyin",
+   "Masaüstünüzdeki Quick-Notes.txt dosyasına tarih ve saati içeren bir satır ekler.",
+   "",
+   "Notunuz"
+  ],
+  "Open my quick notes": [
+   "Hızlı notlarımı aç",
+   "Quick-Notes.txt dosyasını Masaüstünüzden açar.",
+   ""
+  ],
+  "Remind me in a few minutes": [
+   "Birkaç dakika sonra bana hatırlat",
+   "Sessiz bir zamanlayıcı başlatır ve süre dolduğunda bir mesaj kutusu görüntüler. Bu arada Cmdchest'yi kullanmaya devam edebilirsiniz.",
+   "",
+   "Kaç dakika içinde bana hatırlatır mısın?"
+  ],
+  "Keep the PC awake": [
+   "PC'yi uyanık tutun",
+   "Örneğin uzun bir indirme veya sunum sırasında ekranın kilitlenmesini ve bilgisayarın belirli bir süre boyunca uyku moduna geçmesini durdurur. Durdurmak için pencereyi kapatın.",
+   "Kendi penceresinde çalışır. Bilgisayarın tekrar uyku moduna geçmesini sağlamak için bu pencereyi kapatın.",
+   "PC'yi kaç dakika uyanık tutalım?"
+  ],
+  "Copy the current date and time": [
+   "Geçerli tarih ve saati kopyalayın",
+   "Tarih ve saati (2026-10-04 14:30 gibi) panoya kopyalar, böylece istediğiniz yere yapıştırabilirsiniz.",
+   ""
+  ],
+  "Switch Windows to dark mode": [
+   "Windows'u karanlık moda geçirin",
+   "Windows ve uygulamalar için koyu temayı açar. Geceleri gözleri yormaz.",
+   ""
+  ],
+  "Switch Windows to light mode": [
+   "Windows'u ışık moduna geçirme",
+   "Windows ve uygulamalar için ışık temasını tekrar açar.",
+   ""
+  ],
+  "Snipping Tool": [
+   "Ekran Alıntısı Aracı",
+   "Bir alanın, bir pencerenin veya tüm ekranın ekran görüntüsünü alın.",
+   ""
+  ],
+  "Calculator": [
+   "Hesap Makinesi",
+   "Windows hesap makinesini açar.",
+   ""
+  ],
+  "Notepad": [
+   "Not Defteri",
+   "Hızlı notlar için boş bir metin dosyası açar.",
+   ""
+  ],
+  "Clipboard history settings": [
+   "Pano geçmişi ayarları",
+   "Pano geçmişini açın, ardından yakın zamanda kopyaladığınız herhangi bir şeyi yapıştırmak için Windows + V tuşlarına basın.",
+   ""
+  ],
+  "All Windows settings in one folder": [
+   "Tüm Windows ayarları tek bir klasörde",
+   "Her Windows ayarını aranabilir tek bir yerde listeleyen gizli \"Tanrı Modu\" klasörünü açar.",
+   ""
+  ],
+  "Open Documents": [
+   "Belgeleri Aç",
+   "Belgeler klasörünüzü açar.",
+   ""
+  ],
+  "Open Desktop": [
+   "Masaüstünü Aç",
+   "Masaüstü klasörünüzü açar.",
+   ""
+  ],
+  "Open the Temp folder": [
+   "Temp klasörünü açın",
+   "Programların geçici dosyaları sakladığı klasörü açar.",
+   ""
+  ],
+  "Security checkup": [
+   "Güvenlik kontrolü",
+   "En önemli korumaları tek seferde kontrol eder: virüs koruması, güvenlik duvarı, UAC, Uzak Masaüstü, Konuk hesabı, şifreleme ve güncelleme yaşı. Her satır Tamam veya görülmeye değer olarak işaretlenmiştir.",
+   "Yalnızca ayarları okur. Hiçbir şey değişmedi."
+  ],
+  "Scheduled tasks to review": [
+   "İncelenecek zamanlanmış görevler",
+   "Microsoft'tan gelmeyen otomatik görevleri listeler. Kötü amaçlı yazılımlar genellikle burada saklanır, bu nedenle tanımadığınız her şey bir göz atmayı hak eder.",
+   ""
+  ],
+  "Recent failed sign-ins": [
+   "Son başarısız oturum açma işlemleri",
+   "Birisinin bu bilgisayara son 20 defa yanlış şifre yazdığını, hesap adını ve şifrenin nereden geldiğini gösterir.",
+   ""
+  ],
+  "Defender exclusions": [
+   "Defans hariç tutmaları",
+   "Windows Defender'ın yoksayması söylenen klasörleri, dosya türlerini ve programları gösterir. Kötü amaçlı yazılım bazen kendisini buraya ekler.",
+   ""
+  ],
+  "Turn on virus protection": [
+   "Virüs korumasını açın",
+   "Windows Defender gerçek zamanlı korumasını tekrar açar.",
+   "Korumayı başka bir antivirüs veya şirket politikası yönetiyorsa hiçbir şey yapmaz."
+  ],
+  "Turn on the firewall": [
+   "Güvenlik duvarını aç",
+   "Tüm ağ türleri için Windows Güvenlik Duvarı'nı açar.",
+   ""
+  ],
+  "Scan a file or folder for viruses": [
+   "Bir dosya veya klasörü virüslere karşı tarayın",
+   "Windows Defender'dan bir dosya veya klasörü taramasını ister; örneğin, emin olmadığınız bir indirme.",
+   "",
+   "Dosya veya klasörün tam yolu"
+  ],
+  "Check a file's digital signature": [
+   "Bir dosyanın dijital imzasını kontrol etme",
+   "Bir programın bilinen bir yayıncı tarafından imzalanıp imzalanmadığını ve imzalandıktan sonra değiştirilip değiştirilmediğini gösterir.",
+   "Durum Geçerli, imzanın sağlam olduğu anlamına gelir. NotSigned, küçük araçlar için yaygındır ve tehlike kanıtı değildir.",
+   "Dosyanın tam yolu"
+  ],
+  "Block a program from the internet": [
+   "İnternetten bir programı engelleme",
+   "Bir programın veri göndermesini durduran bir güvenlik duvarı kuralı ekler.",
+   "Program internete ihtiyaç duyarsa düzgün çalışmayı durdurabilir.",
+   "Programın tam yolu (.exe)"
+  ],
+  "List programs I blocked": [
+   "Engellediğim programları listele",
+   "Yukarıdaki araçla engellenen programları gösterir.",
+   ""
+  ],
+  "Unblock all programs I blocked": [
+   "Engellediğim tüm programların engellemesini kaldır",
+   "Cmdchest ile oluşturulan her güvenlik duvarı bloğunu kaldırır.",
+   ""
+  ],
+  "Turn off Remote Desktop": [
+   "Uzak Masaüstü'nü kapatın",
+   "Diğer bilgisayarların Uzak Masaüstü ile bu bilgisayara bağlanmasını durdurur. Hiç kullanmazsanız daha güvenli.",
+   ""
+  ],
+  "Generate a strong password": [
+   "Güçlü bir şifre oluşturun",
+   "Tahmin edilmesi zor olan rastgele bir şifre oluşturur ve bunu panoya kopyalar. 0 ve O gibi kafa karıştırıcı karakterler dışarıda bırakıldı.",
+   "Bunu hemen şifre yöneticinize yapıştırın. Hiçbir yere kaydedilmez.",
+   "Kaç karakter? (en az 8)"
+  ],
+  "Clear the clipboard": [
+   "Panoyu temizle",
+   "Şifre gibi en son kopyaladığınız her şeyi siler.",
+   ""
+  ],
+  "Clear the recent files list": [
+   "Son dosyalar listesini temizle",
+   "Windows'un hesabınız için sakladığı son açılan dosyaların listesini kaldırır.",
+   ""
+  ],
+  "Wipe free space on a drive": [
+   "Sürücüdeki boş alanı silin",
+   "Daha önce sildiğiniz dosyaların artık kurtarılamaması için sürücüdeki boş alanın üzerine yazar. Normal dosyalarınıza dokunulmaz.",
+   "Büyük sürücülerde uzun zaman alır ve bu arada bilgisayarı yavaşlatır. Bundan sonra silinen dosyalar kurtarılamaz.",
+   "Hangi sürücü harfi? (örneğin C)"
+  ],
+  "List preinstalled apps": [
+   "Önceden yüklenmiş uygulamaları listeleyin",
+   "Hesabınız için yüklü olan Mağaza uygulamalarını tam adlarıyla birlikte listeler. Herhangi bir şeyi çıkarmadan önce kullanın.",
+   ""
+  ],
+  "Remove promo and sponsored apps": [
+   "Promosyonu ve sponsorlu uygulamaları kaldırın",
+   "Windows'un hesabınız için reklam olarak yüklediği oyunları, sosyal uygulamaları ve akış uygulamalarını (Candy Crush, TikTok, Facebook, Netflix ve benzeri) kaldırır.",
+   "Yalnızca kendi hesabınız değiştirilir. Bunlardan herhangi birini Microsoft Mağazasından geri alabilirsiniz."
+  ],
+  "Remove rarely used Microsoft apps": [
+   "Nadiren kullanılan Microsoft uygulamalarını kaldırın",
+   "Çoğu insanın asla açmadığı Microsoft uygulamalarını kaldırır: Haberler, Hava Durumu, İpuçları, Office merkezi, Solitaire, Geri Bildirim Merkezi, Haritalar, Skype, 3D araçlar, Clipchamp ve Teams (kişisel).",
+   "Yalnızca kendi hesabınız değiştirilir. Fotoğraflar, Hesap Makinesi, Not Defteri, Paint, Mağaza ve Xbox'ta tutulur."
+  ],
+  "Remove one app by name": [
+   "Bir uygulamayı ada göre kaldırın",
+   "Adı metninizi içeren yüklü tüm Mağaza uygulamalarını (örneğin, Hava Durumu veya Clipchamp) kaldırır.",
+   "Önce Önceden yüklenmiş uygulamaları listele ile adı kontrol edin. Kısa bir metin birden fazla uygulamayla eşleşebilir.",
+   "Uygulama adının bir kısmı (örneğin Clipchamp)"
+  ],
+  "Reinstall built-in apps": [
+   "Yerleşik uygulamaları yeniden yükleyin",
+   "Her kullanıcı için Windows uygulamalarını yeniden kaydeder. Kaldırılan uygulamaları geri getirir ve çoğu zaman bozuk Başlat menüsünü, Ayarlar'ı veya Mağaza'yı düzeltir.",
+   "Kırmızı hata metni burada normaldir. Bazı paketler tekrar kaydedilemez."
+  ],
+  "Uninstall OneDrive": [
+   "OneDrive'ı kaldırma",
+   "OneDrive uygulamasını kaldırır. OneDrive klasörünüze zaten indirilmiş olan dosyalar bu bilgisayarda kalır.",
+   "Yalnızca bulutta bulunan dosyalar bu bilgisayarda DEĞİLDİR. Öncelikle her şeyin senkronizasyonunun tamamlandığından ve çevrimdışı olarak kullanılabilir olduğundan emin olun."
+  ],
+  "Install OneDrive again": [
+   "OneDrive'ı tekrar yükleyin",
+   "Geçerli OneDrive'ı Windows paket yöneticisinden yükler.",
+   "Windows Paket Yöneticisine (winget) ve internete ihtiyaç duyar."
+  ],
+  "Turn down telemetry": [
+   "Telemetriyi kapat",
+   "Bağlantılı Kullanıcı Deneyimleri (DiagTrack) hizmetini durdurur, tanılama verileri ilkesini azaltır ve Microsoft veri toplama zamanlanmış görevlerini devre dışı bırakır.",
+   "Windows Home ve Pro her zaman gerekli minimum tanılama verilerini tutar. Bu onu tamamen ortadan kaldıramaz."
+  ],
+  "Restore telemetry defaults": [
+   "Telemetri varsayılanlarını geri yükle",
+   "Tersine Çevirme Telemetriyi kapatın: hizmetler, politika ve zamanlanmış görevler Windows varsayılanlarına geri döner.",
+   ""
+  ],
+  "Turn off ads and suggestions": [
+   "Reklamları ve önerileri kapat",
+   "Başlangıç, Ayarlar ve kilit ekranında tanıtılan uygulamaları ve önerileri, sessiz uygulama yüklemelerini ve reklam kimliğinizi durdurur.",
+   "Hesabınız için geçerlidir. Tüm değişiklikleri görmek için oturumu kapatıp tekrar açın."
+  ],
+  "Restore ads and suggestions": [
+   "Reklamları ve önerileri geri yükle",
+   "Ters çevirir Reklamları ve önerileri kapatın.",
+   ""
+  ],
+  "Turn off activity history": [
+   "Etkinlik geçmişini kapat",
+   "Windows'un kullandığınız uygulamaları, dosyaları ve siteleri (Zaman Çizelgesi ve etkinlik akışı) kaydetmesini ve yüklemesini durdurur.",
+   ""
+  ],
+  "Restore activity history": [
+   "Etkinlik geçmişini geri yükle",
+   "Tersine çevirir Etkinlik geçmişini kapatın.",
+   ""
+  ],
+  "Turn off Bing web results in Start": [
+   "Başlangıç'ta Bing web sonuçlarını kapatma",
+   "Başlat ve Windows aramasını yerel tutar: web sonucu yok, Bing önerisi yok.",
+   "Explorer yeniden başlatılırken görev çubuğu titriyor."
+  ],
+  "Restore Bing web results in Start": [
+   "Bing web sonuçlarını Başlangıç'ta geri yükleme",
+   "Tersine Çevirmeler Başlat'ta Bing web sonuçlarını kapatın.",
+   ""
+  ],
+  "Turn off Windows Recall": [
+   "Windows Geri Çağırma'yı kapatın",
+   "Windows Geri Çağırma'nın ekranınızın anlık görüntülerini kaydetmesini durdurur: ilkeyi ayarlar ve Geri Çağırma özelliğini kapatır.",
+   "Yalnızca Windows 11 24H2 veya daha yeni sürümlerde mevcuttur. Geri Çağırma'nın bilinmediği bir hata, yalnızca bilgisayarınızda bu hatanın bulunmadığı anlamına gelir."
+  ],
+  "Bring Windows Recall back": [
+   "Windows Geri Çağırma'yı geri getirin",
+   "Tersine Çevirme Windows Geri Çağırma'yı kapatın.",
+   ""
+  ],
+  "Turn off Microsoft Copilot": [
+   "Microsoft Copilot'u kapatın",
+   "Copilot'u kapatan ve Copilot uygulamasını hesabınızdan kaldıran politikayı ayarlar.",
+   "Microsoft, Copilot'un çalışma şeklini zaman zaman değiştirdiğinden, bunun çok yeni yapılarda bir kısmının hiçbir etkisi olmayabilir."
+  ],
+  "Bring Microsoft Copilot back": [
+   "Microsoft Copilot'u geri getirin",
+   "Tersine Çevirmeler Microsoft Copilot'u kapatın. Uygulamanın kendisi Microsoft Mağazasından geri geliyor.",
+   ""
+  ],
+  "Turn off Widgets": [
+   "Widget'ları kapat",
+   "Widget'lar panelini ve haber akışını kapatarak arka plan işlemlerini de durdurur.",
+   "Değişikliğin her yere uygulanması için Windows'u yeniden başlatın."
+  ],
+  "Turn Widgets back on": [
+   "Widget'ları tekrar açın",
+   "Ters Çevirme Widget'ları kapatır.",
+   ""
+  ],
+  "Turn off Game Bar recording": [
+   "Game Bar kaydını kapat",
+   "Arka planda oyun kaydını ve yakalama katmanını kapatır. Bazı oyunlarda kekemeliği azaltabilir.",
+   "Xbox Game Bar kısayolunuz (Windows + G) çalışmayı durdurabilir."
+  ],
+  "Turn Game Bar recording back on": [
+   "Game Bar kaydını tekrar açın",
+   "Tersine çevirir Oyun Çubuğu kaydını kapatın.",
+   ""
+  ],
+  "Stop sharing updates with other PCs": [
+   "Güncellemeleri diğer bilgisayarlarla paylaşmayı durdurun",
+   "Eşler arası güncelleme paylaşımını (Teslimat Optimizasyonu) kapatır, böylece bilgisayarınız artık Windows güncellemelerini internet bağlantınız üzerinden yabancılara yüklemez.",
+   ""
+  ],
+  "Allow update sharing again": [
+   "Güncelleme paylaşımına tekrar izin ver",
+   "Güncellemeleri diğer bilgisayarlarla paylaşmayı durdurun.",
+   ""
+  ],
+  "Privacy essentials (all in one)": [
+   "Gizlilikle ilgili temel bilgiler (hepsi bir arada)",
+   "Beş gizlilik ayarını bir arada uygular: telemetri kapalı, reklam ve öneri yok, etkinlik geçmişi yok, Başlat'ta Bing yok, güncelleme paylaşımı yok.",
+   "Windows'tan hiçbir şey kaldırılmaz. Her ince ayarın kendi geri alma işlemi vardır ve Aşağıdaki her şeyi geri yükle seçeneği beşini de tersine çevirir."
+  ],
+  "Restore privacy defaults": [
+   "Gizlilik varsayılanlarını geri yükle",
+   "Gizlilik esaslarını (hepsi bir arada) tek seferde tersine çevirir.",
+   ""
+  ],
+  "Classic right-click menu (Windows 11)": [
+   "Klasik sağ tıklama menüsü (Windows 11)",
+   "Eski tarz bağlam menüsünün tamamını, fazladan \"Daha fazla seçenek göster\" tıklamasına gerek kalmadan hemen gösterir.",
+   "Yalnızca Windows 11. Explorer yeniden başlatılırken görev çubuğu titriyor."
+  ],
+  "Modern right-click menu (Windows 11)": [
+   "Modern sağ tıklama menüsü (Windows 11)",
+   "Klasik sağ tıklama menüsünü tersine çevirir: kısa Windows 11 menüsüne geri döner.",
+   ""
+  ],
+  "Taskbar icons on the left": [
+   "Soldaki görev çubuğu simgeleri",
+   "Başlat düğmesini ve görev çubuğu simgelerini Windows 10'da olduğu gibi sol kenara taşır.",
+   "Yalnızca Windows 11."
+  ],
+  "Taskbar icons in the center": [
+   "Ortadaki görev çubuğu simgeleri",
+   "Soldaki Görev Çubuğu simgelerini tersine çevirir.",
+   ""
+  ],
+  "Clean up the taskbar": [
+   "Görev çubuğunu temizleyin",
+   "Görev çubuğu alanını boşaltmak için Arama kutusunu ve Görev Görünümü düğmesini gizler.",
+   "Windows tuşuna basıp yazarak da arama yapabilirsiniz."
+  ],
+  "Show Search and Task View again": [
+   "Arama ve Görev Görünümünü tekrar göster",
+   "Tersine çevirir Görev çubuğunu temizleyin.",
+   ""
+  ],
+  "Explorer opens to This PC": [
+   "Explorer Bu PC'de açılıyor",
+   "Dosya Gezgini'nin Ev yerine Bu PC'de (sürücüleriniz) başlatılmasını sağlar.",
+   ""
+  ],
+  "Explorer opens to Home": [
+   "Explorer Ana sayfaya açılıyor",
+   "Reverses Explorer Bu PC'de açılır.",
+   ""
+  ],
+  "Turn off transparency effects": [
+   "Şeffaflık efektlerini kapat",
+   "Başlangıç, görev çubuğu ve pencerelerdeki şeffaf bulanıklığı kapatır. Zayıf grafiklerde biraz daha hızlı.",
+   ""
+  ],
+  "Turn transparency effects back on": [
+   "Şeffaflık efektlerini tekrar açın",
+   "Ters çevirir Saydamlık efektlerini kapatın.",
+   ""
+  ],
+  "Stop the Sticky Keys popup": [
+   "Yapışkan Tuşlar açılır penceresini durdur",
+   "Shift'e beş kez bastığınızda görünen ve oyunlarda sık karşılaşılan bir rahatsızlık olan \"Yapışkan Tuşlar\" açılır penceresini durdurur.",
+   "Başvurmak için oturumu kapatıp tekrar açın."
+  ],
+  "Restore the Sticky Keys shortcut": [
+   "Yapışkan Tuşlar kısayolunu geri yükleyin",
+   "Yapışkan Tuşlar açılır penceresini tersine çevirir.",
+   ""
+  ],
+  "Turn off mouse acceleration": [
+   "Fare hızlandırmayı kapat",
+   "\"İşaretçi hassasiyetini geliştir\" seçeneğini kapatır, böylece ne kadar hızlı kaydırırsanız kaydırın imleç aynı mesafeye hareket eder. Oyun ve tasarım açısından popüler.",
+   "Başvurmak için oturumu kapatıp tekrar açın."
+  ],
+  "Turn mouse acceleration back on": [
+   "Fare hızlandırmayı tekrar açın",
+   "Ters Çevirme Fare hızlandırmayı kapatın.",
+   ""
+  ],
+  "Turn off Fast Startup": [
+   "Hızlı Başlangıç'ı kapatın",
+   "Kapatmayı gerçek bir kapatma haline getirir. Kapatma sonrasında oluşan tuhaf sorunları, hiç bitmeyen güncellemeleri ve çift önyükleme sorunlarını giderir.",
+   "Soğuk önyüklemeler birkaç saniye daha yavaş olabilir."
+  ],
+  "Turn Fast Startup back on": [
+   "Hızlı Başlangıç'ı tekrar açın",
+   "Tersine çevirir Hızlı Başlatmayı kapatın.",
+   ""
+  ],
+  "Allow very long file paths": [
+   "Çok uzun dosya yollarına izin ver",
+   "Destekleyen uygulamalar için eski 260 karakterlik yol sınırını kaldırır. Geliştiriciler ve derin klasör ağaçları için faydalıdır.",
+   "Microsoft tarafından belgelenmiştir. Uygulamaların faydalanabilmesi için kaydolması gerekir."
+  ],
+  "Go back to short file paths": [
+   "Kısa dosya yollarına geri dönün",
+   "Ters Çevirmeler Çok uzun dosya yollarına izin verir.",
+   ""
+  ],
+  "Enable Ultimate Performance power plan": [
+   "Üstün Performans güç planını etkinleştirin",
+   "Gizli Ultimate Performance planını ekler ve ona geçiş yapar. CPU'yu tam hızda tutar ve mikro gecikmeleri azaltır.",
+   "Daha fazla güç ve ısı kullanır. Bazı dizüstü bilgisayarlarda sunulmamaktadır. Güç planı: Dengeli ile geri dönün."
+  ],
+  "Restart a service": [
+   "Bir hizmeti yeniden başlatın",
+   "Bir Windows hizmetini durdurur ve başlatır. Çalışmayı durduran bir özelliğe yönelik klasik düzeltme.",
+   "Hizmete bağlı programlar bir süre duraklayabilir.",
+   "Hizmet adı (örneğin Biriktirici, wuauserv, bthserv)"
+  ],
+  "Stop a service": [
+   "Bir hizmeti durdurma",
+   "Çalışan bir Windows hizmetini yeniden başlatılana veya bilgisayar yeniden başlatılana kadar durdurur.",
+   "Sistem hizmetlerinin durdurulması özellikleri bozabilir. Adları kontrol etmek için Çalışan hizmetleri listele seçeneğini kullanın.",
+   "Hizmet adı (örneğin Biriktirici, wuauserv, bthserv)"
+  ],
+  "Start a service": [
+   "Bir hizmet başlatın",
+   "Durdurulmuş bir Windows hizmetini başlatır.",
+   "",
+   "Hizmet adı (örneğin Biriktirici, wuauserv, bthserv)"
+  ],
+  "Disable a service": [
+   "Bir hizmeti devre dışı bırakın",
+   "Bir hizmeti durdurur VE Windows ile başlamasını durdurur. Hiç ihtiyaç duymadığınız bir şeyin çalışmasını önlemek için bunu kullanın.",
+   "Yanlış hizmetin devre dışı bırakılması Windows özelliklerinin çalışmasını durdurabilir. Hizmetlerde Otomatik olarak ayarlayabilmek için adı yazın.",
+   "Hizmet adı (örneğin Biriktirici, wuauserv, bthserv)"
+  ],
+  "List running services": [
+   "Çalışan hizmetleri listeleyin",
+   "Şu anda çalışmakta olan hizmetleri listeler.",
+   ""
+  ],
+  "End a program by name": [
+   "Bir programı adıyla sonlandırma",
+   "Bir programın çalışan her kopyasını (örneğin dondurulmuş olanı) zorla kapatır.",
+   "Bu programdaki kaydedilmemiş çalışmalar kaybolur.",
+   "Program dosya adı (örneğin notepad.exe)"
+  ],
+  "End programs that are not responding": [
+   "Yanıt vermeyen programları sonlandırın",
+   "Windows'un yanıt vermiyor olarak işaretlediği her programı zorla kapatır.",
+   "Bu programlardaki kaydedilmemiş çalışmalar kaybolur."
+  ],
+  "Run a scheduled task now": [
+   "Zamanlanmış bir görevi şimdi çalıştırın",
+   "Günlük yedeklemeniz gibi zamanlanmış Windows görevlerinden birini hemen başlatır.",
+   "Görev Zamanlayıcı'daki tam görev adını kullanın.",
+   "Görev adı (örneğin Cmdchest Günlük Yedekleme)"
+  ],
+  "Show the PATH entries": [
+   "PATH girişlerini göster",
+   "PATH'inizdeki her klasörü, her satırda bir tane olacak şekilde gösterir. Bir komut bulunamadığında kullanışlıdır.",
+   ""
+  ],
+  "Add a folder to my PATH": [
+   "PATH'ime bir klasör ekle",
+   "Hesabınızın PATH'sine bir klasör ekler, böylece programlarını herhangi bir terminal penceresinden çalıştırabilirsiniz.",
+   "Yalnızca hesabınızı etkiler. Daha sonra yeni bir terminal açın.",
+   "Eklenecek klasör"
+  ],
+  "Use Cloudflare DNS (1.1.1.1)": [
+   "Cloudflare DNS'yi kullanın (1.1.1.1)",
+   "Aktif bağlantılarınızı Cloudflare DNS'ye geçirir. Çoğunlukla sağlayıcınızın DNS'sinden daha hızlı ve daha özeldir.",
+   "Otomatik DNS kullan ile geri dönün."
+  ],
+  "Use Google DNS (8.8.8.8)": [
+   "Google DNS'yi kullanın (8.8.8.8)",
+   "Etkin bağlantılarınızı Google Genel DNS'ye geçirir.",
+   "Otomatik DNS kullan ile geri dönün."
+  ],
+  "Use Quad9 DNS (9.9.9.9)": [
+   "Quad9 DNS'yi (9.9.9.9) kullanın",
+   "Aktif bağlantılarınızı, bilinen kötü amaçlı siteleri engelleyen Quad9'a geçirir.",
+   "Otomatik DNS kullan ile geri dönün."
+  ],
+  "Use automatic DNS": [
+   "Otomatik DNS kullan",
+   "Tüm aktif bağlantılarda DNS kontrolünü yönlendiricinize veya sağlayıcınıza geri verir.",
+   ""
+  ],
+  "Wi-Fi history report": [
+   "Wi-Fi geçmişi raporu",
+   "Wi-Fi bağlantılarınızın ve son günlerdeki arızalarınızın ayrıntılı bir raporunu oluşturur ve tarayıcınızda açar.",
+   "Yalnızca Wi-Fi özellikli dizüstü bilgisayarlar ve PC'ler."
+  ],
+  "Nearby Wi-Fi networks": [
+   "Yakındaki Wi-Fi ağları",
+   "Menzildeki Wi-Fi ağlarını sinyal gücü ve kanala göre listeler. Ücretsiz bir kanal bulmak için kullanışlıdır.",
+   ""
+  ],
+  "Test if a port is open": [
+   "Bir bağlantı noktasının açık olup olmadığını test edin",
+   "Bir bilgisayarın veya sunucunun belirli bir bağlantı noktasındaki (örneğin, güvenli web siteleri için 443) bağlantıları kabul edip etmediğini kontrol eder.",
+   "",
+   "Adres veya web sitesi",
+   "Bağlantı noktası numarası"
+  ],
+  "Quick download speed test": [
+   "Hızlı indirme hızı testi",
+   "25 MB'lık bir test dosyası indirir ve size yaklaşık indirme hızınızı söyler.",
+   "Yaklaşık 25 MB veri kullanır ve speed.cloudflare.com ile iletişim kurar."
+  ],
+  "Network adapter speeds": [
+   "Ağ bağdaştırıcısı hızları",
+   "Ağ bağdaştırıcılarınızı durumları, bağlantı hızları ve MAC adresleriyle birlikte listeler.",
+   ""
+  ],
+  "Restart network adapters": [
+   "Ağ bağdaştırıcılarını yeniden başlatın",
+   "Tüm etkin ağ bağdaştırıcılarını kapatıp yeniden açar. Çalışan ancak takılıp kalan bir bağlantıyı düzeltir.",
+   "Bağlantınız birkaç saniyeliğine kesilir."
+  ],
+  "Export saved Wi-Fi networks": [
+   "Kaydedilen Wi-Fi ağlarını dışa aktar",
+   "Şifreler de dahil olmak üzere her Wi-Fi profilini Masaüstünüze dosyalar olarak kaydeder. Windows'u yeniden yüklemeden önce kullanışlı bir yedekleme.",
+   "Dosyalar Wi-Fi şifrelerinizi düz metin olarak içerir. Bunları gizli tutun ve işiniz bittiğinde silin."
+  ],
+  "Sync the clock": [
+   "Saati senkronize et",
+   "İnternet saat sunucusundan PC saatinizi düzeltmesini ister. Yanlış saatten kaynaklanan sertifika ve oturum açma hatalarını düzeltir.",
+   ""
+  ],
+  "Open the hosts file": [
+   "Host dosyasını açın",
+   "Hosts dosyasını Not Defteri'nde açar. Web sitesi adlarını adreslerle eşleştirir ve genellikle siteleri engellemek için kullanılır.",
+   "Önce bir yedek alın. Yanlış bir hat web sitelerini erişilemez hale getirebilir."
+  ],
+  "Back up the hosts file": [
+   "Host dosyasını yedekleyin",
+   "Hosts dosyasını Masaüstünüze kopyalar.",
+   ""
+  ],
+  "Show the hosts file": [
+   "Host dosyasını göster",
+   "Hosts dosyasını buraya yazdırır.",
+   ""
+  ],
+  "Block a website on this PC": [
+   "Bu bilgisayardaki bir web sitesini engelle",
+   "Siteyi hosts dosyasına ekler, böylece bu bilgisayardaki herhangi bir tarayıcıda açılamaz. Dikkat dağıtıcı unsurları ortadan kaldırmak için iyidir.",
+   "Yalnızca bu bilgisayarı etkiler. Engellediğim sitelerin engellemesini kaldır ile tekrar kaldırın.",
+   "Engellenecek web sitesi (örneğin example.com)"
+  ],
+  "Unblock sites I blocked": [
+   "Engellediğim sitelerin engellemesini kaldır",
+   "Cmdchest ile engellenen her siteyi hosts dosyasından kaldırır. Kendi hatlarınız dokunulmadan kalır.",
+   ""
+  ],
+  "Fix the Microsoft Store": [
+   "Microsoft Mağazasını düzeltin",
+   "Mağaza önbelleğini temizler. Açılmayan, yüklenmeyen veya indirilmeyen bir Mağazayı düzeltir.",
+   "Bir anlığına boş bir pencere belirir, ardından Mağaza açılır."
+  ],
+  "Repair Start menu and taskbar": [
+   "Başlat menüsünü ve görev çubuğunu onarın",
+   "Başlat menüsünü, görev çubuğunu ve aramayı çizen uygulamaları yeniden kaydeder. Yanıt vermeyen Başlat düğmesini veya boş görev çubuğunu düzeltir.",
+   "Daha sonra PC'yi yeniden başlatın."
+  ],
+  "Rebuild icon and thumbnail cache": [
+   "Simge ve küçük resim önbelleğini yeniden oluşturun",
+   "Windows'un yeniden çizmesi için simge ve küçük resim önbelleğini siler. Boş, yanlış veya eski simgeleri düzeltir.",
+   "Görev çubuğu titriyor ve klasörler önizlemelerini ilk başta yavaşça yeniden çiziyor."
+  ],
+  "Rebuild the search index": [
+   "Arama dizinini yeniden oluşturun",
+   "Sıfırdan yeniden oluşturulması için Windows Arama dizinini siler. Hiçbir şey bulamayan veya çok fazla CPU kullanan aramayı düzeltir.",
+   "Yeniden yapılanma dakikalardan saatlere kadar sürebilir."
+  ],
+  "Fix Bluetooth": [
+   "Bluetooth'u düzeltin",
+   "Bluetooth hizmetlerini yeniden başlatır. Bağlanmayacak veya kaybolmayacak cihazları düzeltir.",
+   "Bağlı Bluetooth cihazlarının bağlantısı bir süreliğine kesilir."
+  ],
+  "Boot into Safe Mode on next restart": [
+   "Bir sonraki yeniden başlatmada Güvenli Mod'a önyükleme yapın",
+   "Bir dahaki sefere Windows'un Güvenli Modda başlatılmasını sağlar. İnatçı yazılım veya sürücüleri kaldırmak için kullanışlıdır.",
+   "Siz Normal başlangıca dön komutunu çalıştırana kadar Windows Güvenli Modda önyüklemeye devam eder."
+  ],
+  "Return to normal startup": [
+   "Normal başlatmaya dön",
+   "Windows'un yeniden normal şekilde başlaması için Güvenli Mod ayarını kaldırır.",
+   ""
+  ],
+  "Disk reliability counters": [
+   "Disk güvenilirliği sayaçları",
+   "Sürücünün desteklediği zaman kendisi hakkında rapor ettiği sıcaklık, aşınma ve okuma/yazma hatalarını gösterir.",
+   ""
+  ],
+  "Memory (RAM) modules": [
+   "Bellek (RAM) modülleri",
+   "Her bir bellek çubuğunu gösterir: boyut, hız, üretici ve yuva.",
+   ""
+  ],
+  "Motherboard and BIOS": [
+   "Anakart ve BIOS",
+   "Anakart modelini, BIOS sürümünü ve tarihini ve bilgisayar modelini gösterir.",
+   ""
+  ],
+  "Performance benchmark (WinSAT)": [
+   "Performans karşılaştırması (WinSAT)",
+   "CPU, bellek, disk ve grafikler için yerleşik Windows kıyaslamasını çalıştırır ve ardından puanları gösterir.",
+   "Doğru puanlar almak için bilgisayarı çalışırken kullanmayın."
+  ],
+  "Export my app list": [
+   "Uygulama listemi dışa aktar",
+   "Yüklü uygulamalarınızın bir listesini Masaüstünüze kaydeder, böylece hepsini yeni bir PC'ye yeniden yükleyebilirsiniz.",
+   "Windows Paket Yöneticisine (winget) ihtiyaç duyar."
+  ],
+  "Install apps from a list": [
+   "Uygulamaları bir listeden yükleyin",
+   "Uygulama listemi dışa aktar ile daha önce dışa aktardığınız bir listedeki her uygulamayı yükler.",
+   "Aynı anda birçok uygulamayı yükler.",
+   ".json listesinin tam yolu"
+  ],
+  "Install popular free apps": [
+   "Popüler ücretsiz uygulamaları yükleyin",
+   "Çoğu insanın isteyeceği beş ücretsiz araç olan 7-Zip, VLC, Notepad++, PowerToys ve Everything aramasını yükler.",
+   "Winget ve internete ihtiyacı var."
+  ],
+  "Install Windows Subsystem for Linux": [
+   "Linux için Windows Alt Sistemini Yükleme",
+   "Windows içinde Linux komutlarını çalıştırabilmeniz için WSL'yi Ubuntu ile yükler.",
+   "Daha sonra yeniden başlatma gerekiyor."
+  ],
+  "Update Windows Subsystem for Linux": [
+   "Linux için Windows Alt Sistemini Güncelleyin",
+   "WSL bileşenini en son sürüme günceller.",
+   ""
+  ],
+  "Turn on Windows Sandbox": [
+   "Windows Sandbox'ı açın",
+   "Tek kullanımlık, atılabilir bir Windows'un riskli dosyaları güvenli bir şekilde test etmesini sağlar.",
+   "Windows Pro veya daha yeni bir sürüme ihtiyaç var. Daha sonra yeniden başlatın."
+  ],
+  "Turn on Hyper-V": [
+   "Hyper-V'yi açın",
+   "Microsoft sanal makinelerini etkinleştirir.",
+   "Windows Pro veya daha yeni bir sürüme ihtiyaç var. Daha sonra yeniden başlatın."
+  ],
+  "Turn on .NET Framework 3.5": [
+   ".NET Framework 3.5'i açın",
+   "Bazı eski programların ve oyunların hâlâ ihtiyaç duyduğu eski .NET 3.5'i yükler.",
+   "İnternet erişimi gerekiyor."
+  ],
+  "Sound control panel": [
+   "Ses kontrol paneli",
+   "Klasik ses penceresi: oynatma ve kayıt cihazları.",
+   ""
+  ],
+  "Mouse settings": [
+   "Fare ayarları",
+   "Klasik fare penceresi: düğmeler, işaretçi hızı ve kaydırma.",
+   ""
+  ],
+  "Internet options": [
+   "İnternet seçenekleri",
+   "Klasik İnternet Seçenekleri penceresi: proxy, sertifikalar ve eski tarayıcı ayarları.",
+   ""
+  ],
+  "Local Users and Groups": [
+   "Yerel Kullanıcılar ve Gruplar",
+   "Yerel kullanıcı hesaplarını oluşturun, devre dışı bırakın veya sıfırlayın. Windows Home'da mevcut değildir.",
+   ""
+  ],
+  "Local Security Policy": [
+   "Yerel Güvenlik Politikası",
+   "Gelişmiş şifre, denetim ve güvenlik kuralları. Windows Home'da mevcut değildir.",
+   "Yanlış politikalar sizi özelliklerden veya hesaplardan mahrum bırakabilir."
+  ],
+  "Windows Firewall (advanced)": [
+   "Windows Güvenlik Duvarı (gelişmiş)",
+   "Gelen ve giden kuralları içeren ayrıntılı güvenlik duvarı konsolu.",
+   ""
+  ],
+  "Performance Monitor": [
+   "Performans Monitörü",
+   "CPU, bellek, disk ve ağ sayaçlarının canlı grafikleri ve günlükleri.",
+   ""
+  ],
+  "Resource Monitor": [
+   "Kaynak Monitörü",
+   "Şu anda hangi programın CPU, bellek, disk ve ağı kullandığını görün.",
+   ""
+  ],
+  "Remote Desktop Connection": [
+   "Uzak Masaüstü Bağlantısı",
+   "Uzak Masaüstü ile başka bir bilgisayara bağlanın.",
+   ""
+  ],
+  "Automatic sign-in settings": [
+   "Otomatik oturum açma ayarları",
+   "Windows'u parola olmadan oturum açacak veya kullanıcı hesaplarını yönetecek şekilde ayarlayın.",
+   "Otomatik oturum açma, bilgisayarı olan herkesin hesabınızı açmasına olanak tanır."
+  ],
+  "Malicious Software Removal Tool": [
+   "Kötü Amaçlı Yazılımları Temizleme Aracı",
+   "Microsoft'un Windows güncellemeleriyle birlikte gelen kendi kötü amaçlı yazılım tarayıcısı.",
+   ""
+  ],
+  "Turn off old SMBv1 file sharing": [
+   "Eski SMBv1 dosya paylaşımını kapatın",
+   "Eski fidye yazılımlarının yaymak için kullandığı eski SMBv1 protokolünü devre dışı bırakır.",
+   "Eski NAS kutuları veya tarayıcılar gibi çok eski cihazların bağlantısı kesilebilir."
+  ],
+  "Turn on ransomware protection": [
+   "Fidye yazılımı korumasını açın",
+   "Bilinmeyen programların Belgelerinizi, Resimlerinizi ve Masaüstünüzü değiştirmesini engelleyen Kontrollü klasör erişimini açar.",
+   "Engellenen güvenilir bir programa Windows Güvenliği'nde izin verilmelidir."
+  ],
+  "Turn off ransomware protection": [
+   "Fidye yazılımı korumasını kapatın",
+   "Tersine çevirir Fidye yazılımı korumasını açın.",
+   ""
+  ],
+  "Block potentially unwanted apps": [
+   "İstenmeyen türden olabilecek uygulamaları engelle",
+   "İndirme ve yükleme sırasında Defender'ın reklam yazılımlarını ve birlikte gelen gereksiz yazılımları engellemesini sağlar.",
+   ""
+  ],
+  "Create a Cmdchest shortcut on the Desktop": [
+   "Masaüstünde bir Cmdchest kısayolu oluşturun",
+   "Masaüstünüze aracı başlatan bir Cmdchest simgesi koyar (kendi başına yönetici haklarını ister).",
+   ""
+  ],
+  "Display": [
+   "Ekran",
+   "Ekran çözünürlüğü, ölçek, gece lambası ve çoklu monitör.",
+   ""
+  ],
+  "Sound": [
+   "Ses",
+   "Ses düzeyi, çıkış ve giriş aygıtları.",
+   ""
+  ],
+  "Bluetooth and devices": [
+   "Bluetooth ve cihazlar",
+   "Bluetooth cihazlarını eşleştirin, yazıcıları, fareyi ve dokunmatik yüzeyi yönetin.",
+   ""
+  ],
+  "Default apps": [
+   "Varsayılan uygulamalar",
+   "Her dosya ve bağlantı türünü hangi uygulamanın açacağını seçin.",
+   ""
+  ],
+  "Privacy and security": [
+   "Gizlilik ve güvenlik",
+   "Kamera, mikrofon, konum ve daha fazlası için izinler.",
+   ""
+  ],
+  "Accounts": [
+   "Hesaplar",
+   "Hesabınız, oturum açma seçenekleriniz ve diğer kullanıcılar.",
+   ""
+  ],
+  "Date and time": [
+   "Tarih ve saat",
+   "Saat dilimi, saat ve otomatik saat.",
+   ""
+  ],
+  "Game Mode": [
+   "Oyun Modu",
+   "Daha akıcı bir oyun için oyunlara öncelik verir.",
+   ""
+  ],
+  "Accessibility": [
+   "Erişilebilirlik",
+   "Metin boyutu, büyütücü, anlatıcı, altyazılar ve daha fazlası.",
+   ""
+  ],
+  "Power and battery": [
+   "Güç ve pil",
+   "Uyku zamanlayıcıları, pil tasarrufu ve güç modu.",
+   ""
+  ],
+  "Night light": [
+   "Gece lambası",
+   "Akşamları ekran renklerini ısıtır.",
+   ""
+  ],
+  "Taskbar settings": [
+   "Görev çubuğu ayarları",
+   "Görev çubuğunun neyi göstereceğini ve nerede olacağını seçin.",
+   ""
+  ],
+  "About this PC": [
+   "Bu bilgisayar hakkında",
+   "Windows sürümü, sürümü, cihaz adı ve özellikleri.",
+   ""
+  ]
+ }
+}

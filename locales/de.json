@@ -1,0 +1,1720 @@
+{
+ "code": "de",
+ "name": "Deutsch",
+ "ui": {
+  "show_comm": "Community-Tools anzeigen",
+  "btn_save": "Protokoll speichern",
+  "risk_caution": "Achtung",
+  "mode_launch": "Öffnet eine App",
+  "more_tip": "Weitere Optionen",
+  "st_running": "Laufen: {0}",
+  "st_opened": "Geöffnet: {0}",
+  "menu_copy": "Befehl kopieren",
+  "chip_comm": "Gemeinschaft",
+  "bat_none": "Sie haben noch keine Favoriten. Klicken Sie bei einigen Tools zuerst auf das ☆ und exportieren Sie dann.",
+  "bad_time": "Bitte geben Sie die Uhrzeit im Format HH:mm ein, zum Beispiel 21:30.",
+  "run": "▶ Ausführen",
+  "add_intro": "Es wird auf diesem PC gespeichert und unter „Meine Befehle“ angezeigt.",
+  "ready_out": "Cmdchest ist fertig. Hier erscheinen Ergebnisse von Live-Tools. Tipp: Erstellen Sie einen Wiederherstellungspunkt (Windows-Reparatur), bevor Sie etwas ausprobieren, das als riskant gekennzeichnet ist.",
+  "custom_desc": "Ihr eigener Befehl.",
+  "del_confirm": "„{0}“ aus Ihren Befehlen löschen?",
+  "leg_risky": "Riskant: kann Windows stören oder Daten verlieren (fragt immer zuerst)",
+  "copied_cmd": "Befehl in die Zwischenablage kopiert",
+  "add_need": "Es sind ein Name und ein Befehl erforderlich.",
+  "btn_stop": "■ Stopp",
+  "menu_src": "Öffnen Sie die Projektseite",
+  "admin_cancel": "Die Administratoranfrage wurde abgebrochen",
+  "copied_out": "Ausgabe in die Zwischenablage kopiert",
+  "app_tag": "Reparieren und verwalten Sie Windows mit einem Klick",
+  "add_desc": "Was macht es?",
+  "bad_chars": "Bitte entfernen Sie Sonderzeichen wie & | < > ^ % und Anführungszeichen.",
+  "confirm_t": "Bitte bestätigen Sie",
+  "log_saved": "Protokoll in {0} gespeichert",
+  "admin_off": "● Kein Administrator. Die meisten Reparaturtools schlagen fehl, bis Sie mit Administratorrechten neu starten.",
+  "search_desc": "{0} Werkzeuge stimmen in jeder Kategorie mit „{1}“ überein.",
+  "mode_window": "Öffnet ein eigenes Fenster",
+  "st_exit": "⚠ Fertig mit Exit-Code {0}: {1}",
+  "mode_live": "Live-Ausgabe",
+  "empty_search": "Nichts entspricht dieser Suche. Versuchen Sie es mit einem einfacheren Wort wie „WLAN“, „Festplatte“ oder „langsam“.",
+  "comm_src": "Community-Optimierung. Quelle: {0}. Nicht von Microsoft hergestellt.",
+  "add_btn": "＋ Eigenen Befehl hinzufügen",
+  "bat_saved": "Gespeichert: {0}",
+  "dlg_cancel": "Abbrechen",
+  "leg_caution": "Achtung: Einstellungen ändern oder temporäre Daten löschen",
+  "risk_safe": "Sicher",
+  "leg_safe": "Sicher: Liest nur Informationen oder öffnet ein Tool",
+  "comm_confirm": "Dies ist eine Community-Optimierung. Es verändert Windows auf eine Weise, die Microsoft offiziell nicht unterstützt. Wenn diese Option aktiviert ist, wird zuerst ein Wiederherstellungspunkt erstellt.",
+  "dlg_ok": "Weiter",
+  "admin_btn": "Starten Sie als Administrator neu",
+  "search_title": "Suchergebnisse",
+  "confirm_q": "Jetzt ausführen?",
+  "search_hint": "Alle Tools durchsuchen (versuchen Sie: WLAN, langsam, Festplatte)",
+  "custom_note": "Ihr eigener Befehl. Es läuft genau so, wie Sie es eingegeben haben.",
+  "busy_msg": "Ein anderes Tool läuft noch. Warten Sie, bis der Vorgang abgeschlossen ist, oder drücken Sie zuerst Stopp.",
+  "empty_custom": "Hier ist noch nichts. Klicken Sie in der linken Leiste auf „Eigenen Befehl hinzufügen“, um einen zu erstellen.",
+  "fill_all": "Bitte füllen Sie jedes Feld aus.",
+  "dlg_intro": "Geben Sie die Details ein und fahren Sie dann fort. {0}",
+  "confirm_chk": "Fragen Sie nach, bevor Sie Änderungen vornehmen",
+  "st_nostart": "Der Befehl konnte nicht gestartet werden",
+  "undo_line": "Rückgängig machen mit: {0}",
+  "st_window": "In einem eigenen Fenster gestartet: {0}",
+  "status_ready": "Bereit. Wählen Sie ein Werkzeug aus und drücken Sie Ausführen.",
+  "bad_number": "Bitte geben Sie eine ganze Zahl ein.",
+  "bad_drive": "Bitte geben Sie einen einzelnen Laufwerksbuchstaben ein, z. B. C.",
+  "admin_on": "● Als Administrator ausführen",
+  "add_cmd": "Befehl",
+  "add_mode": "So führen Sie es aus: cmd, ps (PowerShell) oder Fenster",
+  "fav_tip": "An Favoriten anpinnen",
+  "menu_bat": "Als .bat-Datei speichern...",
+  "bat_done": "{0} Werkzeuge nach {1} exportiert",
+  "btn_copyout": "Ausgabe kopieren",
+  "menu_delete": "Löschen Sie diesen Befehl",
+  "empty_fav": "Noch keine Favoriten. Klicken Sie auf das ☆ eines beliebigen Tools, um es hier anzupinnen.",
+  "empty_hidden": "Community-Tools sind ausgeblendet. Aktivieren Sie „Community-Tools anzeigen“ in der linken Leiste, um sie anzuzeigen.",
+  "open": "Offen",
+  "risk_danger": "Riskant",
+  "export_btn": "⬇ Favoriten als .bat exportieren",
+  "add_title": "Fügen Sie Ihren eigenen Befehl hinzu",
+  "rp_chk": "Erstellen Sie vor Community-Optimierungen einen Wiederherstellungspunkt",
+  "st_finished": "✔ Fertig: {0}",
+  "add_name": "Name",
+  "btn_clear": "Klar",
+  "st_stopped": "■ Gestoppt: {0}"
+ },
+ "cats": {
+  "quick": {
+   "t": "Schnelle Lösungen",
+   "d": "Beginnen Sie hier. Ein-Klick-Lösungen für die häufigsten Windows-Probleme."
+  },
+  "fav": {
+   "t": "Favoriten",
+   "d": "Ihre angehefteten Werkzeuge. Klicken Sie auf den Stern eines beliebigen Tools, um es hier anzupinnen. Sie können sie auch als ein .bat-Menü exportieren."
+  },
+  "all": {
+   "t": "Alle Werkzeuge",
+   "d": "Alles in einer Liste. Verwenden Sie das Suchfeld, um es einzugrenzen."
+  },
+  "repair": {
+   "t": "Windows-Reparatur",
+   "d": "Korrigieren Sie beschädigte Systemdateien, überprüfen Sie das Windows-Image und überprüfen Sie die Starteinstellungen."
+  },
+  "disk": {
+   "t": "Festplatten und Speicher",
+   "d": "Überprüfen Sie Laufwerke auf Fehler, sehen Sie sich den freien Speicherplatz an und finden Sie heraus, was Ihren Speicher beansprucht."
+  },
+  "net": {
+   "t": "Netzwerk und Internet",
+   "d": "Diagnostizieren und beheben Sie WLAN-, DNS- und Verbindungsprobleme."
+  },
+  "clean": {
+   "t": "Sauberkeit und Geschwindigkeit",
+   "d": "Geben Sie Speicherplatz frei und finden Sie heraus, was den PC verlangsamt."
+  },
+  "tweaks": {
+   "t": "Windows-Optimierungen",
+   "d": "Passen Sie Windows an: klassisches Rechtsklick-Menü, Taskleistenlayout, Gaming-Optimierungen und Energiepläne. Community-Änderungen sind markiert und jede hat die Möglichkeit, sie rückgängig zu machen."
+  },
+  "upd": {
+   "t": "Windows-Update",
+   "d": "Überprüfen, inspizieren und reparieren Sie Windows Update."
+  },
+  "sec": {
+   "t": "Sicherheit und Privatsphäre",
+   "d": "Führen Sie eine Sicherheitsüberprüfung durch, suchen Sie nach Malware, überprüfen Sie Firewall und Konten, blockieren Sie Programme und schützen Sie Ihre Privatsphäre."
+  },
+  "debloat": {
+   "t": "Debloat und Privatsphäre",
+   "d": "Entfernen Sie vorinstallierten Müll und schalten Sie Telemetrie, Werbung, Recall und Copilot aus. Community-Skripte sind markiert und können ausgeblendet werden. Jede Änderung hat ein Rückgängigmachen."
+  },
+  "info": {
+   "t": "Systeminformationen und -zustand",
+   "d": "Sehen Sie, welche Hardware Sie haben, wie fehlerfrei sie ist und was in letzter Zeit schief gelaufen ist."
+  },
+  "tools": {
+   "t": "Windows-Tools",
+   "d": "Verknüpfungen zu den integrierten Admin-Tools, sodass Sie nicht danach suchen müssen."
+  },
+  "settings": {
+   "t": "Verknüpfungen zu den Einstellungen",
+   "d": "Verknüpfungen direkt zu den Windows-Einstellungsseiten, die Sie am häufigsten verwenden."
+  },
+  "ctrl": {
+   "t": "Dienstleistungen und Kontrolle",
+   "d": "Steuern Sie Dienste und Programme und verwalten Sie Ihren PATH."
+  },
+  "files": {
+   "t": "Dateien und Ordner",
+   "d": "Sortieren und ordnen Sie Ordner, finden Sie Duplikate und alte Dateien, benennen Sie sie in großen Mengen um, komprimieren Sie sie und sichern Sie sie (auch nach Zeitplan)."
+  },
+  "prod": {
+   "t": "Produktivität",
+   "d": "Öffnen Sie Ihren Arbeitsbereich mit einem Klick, machen Sie Notizen, stellen Sie Timer ein und greifen Sie schneller auf alltägliche Werkzeuge zu."
+  },
+  "power": {
+   "t": "Kraft und Sitzung",
+   "d": "Herunterfahren, neu starten, schlafen oder sperren. Die meisten davon schließen Ihre Apps. Speichern Sie daher zuerst Ihre Arbeit."
+  },
+  "apps": {
+   "t": "Apps (Winget)",
+   "d": "Aktualisieren und installieren Sie Apps mit dem Windows-Paketmanager."
+  },
+  "custom": {
+   "t": "Meine Befehle",
+   "d": "Befehle, die Sie selbst hinzugefügt haben. Verwenden Sie „Eigenen Befehl hinzufügen“ in der linken Leiste."
+  }
+ },
+ "items": {
+  "Full Windows repair": [
+   "Vollständige Windows-Reparatur",
+   "Repariert Windows in zwei Schritten: zuerst das Windows-Image, dann jede geschützte Systemdatei. Der beste erste Schritt, wenn Windows abstürzt, Apps sich schlecht verhalten oder Funktionen nicht mehr funktionieren.",
+   "Funktioniert am besten mit Internetzugang. Lassen Sie den PC angeschlossen und fahren Sie ihn nicht herunter, während er läuft."
+  ],
+  "Scan and repair system files (SFC)": [
+   "Systemdateien scannen und reparieren (SFC)",
+   "Überprüft jede geschützte Windows-Datei und ersetzt beschädigte Dateien durch eine saubere Kopie.",
+   ""
+  ],
+  "Verify system files only (SFC)": [
+   "Nur Systemdateien überprüfen (SFC)",
+   "Überprüft geschützte Dateien auf Schäden, ändert jedoch nichts. Gut für einen schnellen Gesundheitscheck.",
+   ""
+  ],
+  "Quick image check (DISM)": [
+   "Schnelle Bildprüfung (DISM)",
+   "Schnelle Überprüfung, ob Windows seinen Komponentenspeicher bereits als beschädigt gekennzeichnet hat.",
+   ""
+  ],
+  "Deep image scan (DISM)": [
+   "Deep Image Scan (DISM)",
+   "Durchsucht den Windows-Komponentenspeicher gründlich auf Schäden, ohne etwas zu reparieren.",
+   ""
+  ],
+  "Repair Windows image (DISM)": [
+   "Windows-Image reparieren (DISM)",
+   "Lädt saubere Kopien beschädigter Komponenten von Windows Update herunter und repariert das Image. Führen Sie dies aus, wenn SFC nicht alles reparieren kann.",
+   "Benötigt eine Internetverbindung."
+  ],
+  "Analyze component store": [
+   "Komponentenspeicher analysieren",
+   "Zeigt an, wie groß der WinSxS-Ordner wirklich ist und ob sich eine Bereinigung lohnt.",
+   ""
+  ],
+  "Clean up old Windows components": [
+   "Bereinigen Sie alte Windows-Komponenten",
+   "Entfernt veraltete Versionen von Windows-Komponenten, die durch Updates zurückbleiben, um Speicherplatz freizugeben.",
+   ""
+  ],
+  "Deep component cleanup (ResetBase)": [
+   "Tiefenreinigung der Komponenten (ResetBase)",
+   "Wie die Bereinigung oben, entfernt jedoch alle überflüssigen Komponenten für maximale Platzeinsparung.",
+   "Danach können Sie bereits installierte Updates nicht mehr deinstallieren. Benutzen Sie es nur, wenn Sie den Platz wirklich brauchen."
+  ],
+  "Create a restore point": [
+   "Erstellen Sie einen Wiederherstellungspunkt",
+   "Speichert einen Schnappschuss Ihrer Windows-Einstellungen, damit Sie bei Fehlschlägen eine Änderung rückgängig machen können. Machen Sie eins, bevor etwas riskantes passiert.",
+   "Windows erlaubt normalerweise einen Wiederherstellungspunkt alle 24 Stunden. Der Systemschutz muss aktiviert sein."
+  ],
+  "Fix printer problems": [
+   "Beheben Sie Druckerprobleme",
+   "Löscht die festsitzende Druckwarteschlange und startet den Druckspooler neu. Behebt Aufträge, die nie gedruckt werden oder jedes andere Dokument blockieren.",
+   "Alle zum Drucken anstehenden Dokumente werden storniert."
+  ],
+  "Fix no sound": [
+   "Beheben Sie, dass kein Ton zu hören ist",
+   "Startet den Windows-Audiodienst neu. Behebt einen Ton, der nicht mehr funktioniert oder ein Lautsprechersymbol mit einem roten Kreuz.",
+   "Die Audiowiedergabe stoppt für einen Moment."
+  ],
+  "Open System Restore": [
+   "Öffnen Sie die Systemwiederherstellung",
+   "Setzen Sie Windows auf einen früheren Wiederherstellungspunkt zurück, sofern Sie einen vor dem Auftreten des Problems haben.",
+   ""
+  ],
+  "List restore points": [
+   "Wiederherstellungspunkte auflisten",
+   "Zeigt die Wiederherstellungspunkte und Schattenkopien an, die auf diesem PC vorhanden sind.",
+   ""
+  ],
+  "Recovery environment status": [
+   "Status der Wiederherstellungsumgebung",
+   "Zeigt an, ob die Windows-Wiederherstellungsumgebung (das blaue Reparaturmenü) aktiviert ist.",
+   ""
+  ],
+  "Show boot configuration": [
+   "Boot-Konfiguration anzeigen",
+   "Listet die Starteinträge auf, die Windows zum Starten verwendet. Nützlich bei der Behebung von Startproblemen.",
+   ""
+  ],
+  "Back up boot configuration": [
+   "Boot-Konfiguration sichern",
+   "Speichert eine Kopie der Startkonfiguration auf Ihrem Desktop, sodass Sie sie wiederherstellen können, wenn die Starteinstellungen beschädigt sind.",
+   "Erstellt eine Datei namens bcd-backup auf Ihrem Desktop."
+  ],
+  "Free space on all drives": [
+   "Freier Speicherplatz auf allen Laufwerken",
+   "Zeigt den belegten und freien Speicherplatz für jedes Laufwerk an.",
+   ""
+  ],
+  "Disk health status": [
+   "Integritätsstatus der Festplatte",
+   "Fragt jede physische Festplatte, wie sie sich anfühlt (fehlerfrei, Warnung, fehlerhaft). Überprüfen Sie dies, wenn Ihr PC einfriert oder Dateien verloren gehen.",
+   ""
+  ],
+  "Scan drive for errors (read-only)": [
+   "Laufwerk auf Fehler prüfen (schreibgeschützt)",
+   "Überprüft ein Laufwerk auf Dateisystemfehler, während Windows weiter ausgeführt wird. Es wird nichts geändert.",
+   "",
+   "Welcher Laufwerksbuchstabe? (zum Beispiel C)"
+  ],
+  "Fix drive errors": [
+   "Beheben Sie Laufwerksfehler",
+   "Findet und repariert Dateisystemfehler auf einem Laufwerk. Wenn das Laufwerk verwendet wird, bietet Windows an, dies beim nächsten Neustart zu tun.",
+   "Antworten Sie mit „Y“, wenn Sie aufgefordert werden, die Prüfung für den nächsten Neustart zu planen.",
+   "Welcher Laufwerksbuchstabe? (zum Beispiel C)"
+  ],
+  "Deep scan for bad sectors": [
+   "Tiefenscan nach fehlerhaften Sektoren",
+   "Sucht nach physisch beschädigten Bereichen auf der Festplatte und versucht, lesbare Daten wiederherzustellen.",
+   "Kann stundenlang laufen und ein ausgefallenes Laufwerk belasten. Wenn Sie den Verdacht haben, dass das Laufwerk ausfällt, sichern Sie zunächst Ihre Dateien.",
+   "Welcher Laufwerksbuchstabe? (zum Beispiel C)"
+  ],
+  "Optimize drive (TRIM / defrag)": [
+   "Laufwerk optimieren (TRIMMEN/defragmentieren)",
+   "Führt die richtige Optimierung für Ihren Laufwerkstyp durch: TRIM für SSDs, Defragmentierung für Festplatten.",
+   "",
+   "Welcher Laufwerksbuchstabe? (zum Beispiel C)"
+  ],
+  "Find the largest files in a folder": [
+   "Finden Sie die größten Dateien in einem Ordner",
+   "Listet die 20 größten Dateien in einem Ordner auf, sodass Sie sehen können, was Ihren Speicherplatz belegt.",
+   "",
+   "Welchen Ordner soll ich durchsuchen?"
+  ],
+  "Open Disk Cleanup": [
+   "Öffnen Sie die Datenträgerbereinigung",
+   "Das klassische Windows-Tool zum Löschen temporärer Dateien, Miniaturansichten, alter Updates und mehr.",
+   ""
+  ],
+  "Open Disk Management": [
+   "Öffnen Sie die Datenträgerverwaltung",
+   "Erstellen, verkleinern, formatieren oder benennen Sie Partitionen um.",
+   ""
+  ],
+  "Open Storage settings": [
+   "Öffnen Sie die Speichereinstellungen",
+   "Windows 10/11-Speicherübersicht mit Storage Sense für automatische Reinigung.",
+   ""
+  ],
+  "Fix internet problems": [
+   "Beheben Sie Internetprobleme",
+   "Löscht den DNS-Cache und setzt die Winsock-, TCP/IP- und Proxy-Einstellungen zurück. Behebt die meisten Probleme mit der Meldung „Verbunden, aber kein Internet“.",
+   "Starten Sie anschließend den PC neu. Benutzerdefinierte IP-Adressen oder Proxy-Einstellungen, die Sie manuell festgelegt haben, werden zurückgesetzt."
+  ],
+  "Show network configuration": [
+   "Netzwerkkonfiguration anzeigen",
+   "Zeigt Ihre IP-Adresse, Ihr Gateway, Ihre DNS-Server und Ihre MAC-Adresse für jeden Adapter an.",
+   ""
+  ],
+  "Show my public IP address": [
+   "Meine öffentliche IP-Adresse anzeigen",
+   "Fragt einen Webdienst, welche öffentliche IP-Adresse Ihre Internetverbindung verwendet.",
+   "Kontakte api.ipify.org."
+  ],
+  "Clear DNS cache": [
+   "Leeren Sie den DNS-Cache",
+   "Vergisst gespeicherte Website-Adressen, damit Windows sie neu sucht. Hilft, wenn eine Website nicht geladen werden kann oder auf den falschen Ort verweist.",
+   ""
+  ],
+  "Release and renew IP address": [
+   "Geben Sie die IP-Adresse frei und erneuern Sie sie",
+   "Gibt Ihre IP-Adresse an den Router zurück und fordert eine neue an.",
+   "Ihre Verbindung wird für einige Sekunden unterbrochen."
+  ],
+  "Reset Winsock and TCP/IP": [
+   "Setzen Sie Winsock und TCP/IP zurück",
+   "Setzt den Kern-Windows-Netzwerkstapel auf seine Standardeinstellungen zurück. Verwenden Sie es, wenn das Internet aufgrund von Malware oder VPN-Software ausfällt.",
+   "Starten Sie anschließend den PC neu. Manuell eingestellte IP-Adressen werden zurückgesetzt."
+  ],
+  "Reset proxy settings": [
+   "Proxy-Einstellungen zurücksetzen",
+   "Entfernt einen verbleibenden System-Proxy, der den Internetzugriff blockieren kann.",
+   ""
+  ],
+  "Test connection (ping)": [
+   "Testverbindung (Ping)",
+   "Sendet ein paar Testpakete an einen Server und zeigt an, ob und wie schnell dieser antwortet.",
+   "",
+   "Welche Adresse oder Website?"
+  ],
+  "Trace route": [
+   "Route verfolgen",
+   "Zeigt jeden Hop zwischen Ihnen und einem Server an. Hilft herauszufinden, wo eine Verbindung langsamer wird oder stoppt.",
+   "",
+   "Welche Adresse oder Website?"
+  ],
+  "Look up a DNS name": [
+   "Suchen Sie nach einem DNS-Namen",
+   "Überprüft, in welche IP-Adresse ein Website-Name aufgelöst wird.",
+   "",
+   "Welche Website?"
+  ],
+  "Active connections": [
+   "Aktive Verbindungen",
+   "Listet offene Netzwerkverbindungen und das jeweilige Programm (Prozess-ID) auf.",
+   ""
+  ],
+  "Saved Wi-Fi networks": [
+   "Gespeicherte WLAN-Netzwerke",
+   "Listet alle Wi-Fi-Netzwerke auf, mit denen dieser PC zuvor verbunden war.",
+   ""
+  ],
+  "Show a saved Wi-Fi password": [
+   "Ein gespeichertes WLAN-Passwort anzeigen",
+   "Zeigt das gespeicherte Passwort eines von Ihnen verwendeten Wi-Fi-Netzwerks an.",
+   "Das Passwort wird im Klartext angezeigt. Stellen Sie daher sicher, dass niemand hinschaut.",
+   "Name des Wi-Fi-Netzwerks (genau wie aufgeführt)"
+  ],
+  "Open network settings": [
+   "Öffnen Sie die Netzwerkeinstellungen",
+   "Windows-Netzwerk- und Interneteinstellungen.",
+   ""
+  ],
+  "Open network adapters": [
+   "Öffnen Sie Netzwerkadapter",
+   "Die klassische Liste der Adapter, bei der Sie einen deaktivieren und wieder aktivieren können.",
+   ""
+  ],
+  "Clear temporary files": [
+   "Temporäre Dateien löschen",
+   "Löscht temporäre Dateien aus Ihrem Benutzerprofil und Windows. Dateien, die gerade verwendet werden, werden übersprungen.",
+   "Schließen Sie zuerst Ihre Apps, damit weniger Dateien gesperrt werden."
+  ],
+  "Empty Recycle Bin": [
+   "Leeren Sie den Papierkorb",
+   "Löscht dauerhaft alles im Papierkorb auf allen Laufwerken.",
+   "Gelöschte Dateien können im Nachhinein nicht wiederhergestellt werden."
+  ],
+  "Restart Explorer": [
+   "Starten Sie den Explorer neu",
+   "Startet die Taskleiste und den Desktop neu. Behebt eine eingefrorene Taskleiste, ein eingefrorenes Startmenü oder einen eingefrorenen Desktop ohne Neustart.",
+   "Der Bildschirm flackert für einen Moment."
+  ],
+  "Set up Disk Cleanup profile": [
+   "Richten Sie ein Datenträgerbereinigungsprofil ein",
+   "Öffnet die Datenträgerbereinigung, sodass Sie ankreuzen können, was bereinigt werden soll. Ihre Auswahl wird als Profil 1 gespeichert.",
+   ""
+  ],
+  "Run saved Disk Cleanup profile": [
+   "Führen Sie das gespeicherte Datenträgerbereinigungsprofil aus",
+   "Führt die Bereinigung aus, die Sie unter „Datenträgerbereinigungsprofil einrichten“ ausgewählt haben, ohne dass Fragen gestellt werden.",
+   "Führen Sie zunächst das obige Setup-Tool aus."
+  ],
+  "Apps using the most memory": [
+   "Apps, die den meisten Speicher verbrauchen",
+   "Listet die 10 Programme auf, die derzeit den meisten RAM verbrauchen.",
+   ""
+  ],
+  "Apps using the most CPU": [
+   "Apps, die die meiste CPU verbrauchen",
+   "Listet die 10 Programme auf, die die meiste Prozessorzeit verbraucht haben.",
+   ""
+  ],
+  "Programs that start with Windows": [
+   "Programme, die mit Windows beginnen",
+   "Listet Apps auf, die beim Start gestartet werden. Weniger Start-Apps bedeuten schnellere Starts.",
+   ""
+  ],
+  "Manage startup apps": [
+   "Verwalten Sie Start-Apps",
+   "Windows-Einstellungsseite, auf der Sie Start-Apps ein- oder ausschalten können.",
+   ""
+  ],
+  "Turn hibernation off": [
+   "Schalten Sie den Ruhezustand aus",
+   "Löscht die Ruhezustandsdatei und gibt mehrere GB frei. Schaltet außerdem den Schnellstart aus.",
+   "Sie verlieren den Ruhezustand und den Schnellstart, bis Sie ihn wieder einschalten."
+  ],
+  "Turn hibernation on": [
+   "Schalten Sie den Ruhezustand ein",
+   "Bringt den Ruhezustand und den Schnellstart zurück.",
+   ""
+  ],
+  "Power plan: High performance": [
+   "Energieplan: Hohe Leistung",
+   "Wechselt zu dem Plan, der die CPU schnell hält. Verbraucht bei Laptops mehr Strom.",
+   "Einige neuere Laptops bieten diesen Plan nicht an."
+  ],
+  "Power plan: Balanced": [
+   "Energieplan: Ausgewogen",
+   "Wechselt zurück zum Standardplan, der Geschwindigkeit und Akku ausgleicht.",
+   ""
+  ],
+  "Fix Windows Update": [
+   "Windows Update reparieren",
+   "Stoppt die Update-Dienste, benennt die Update-Cache-Ordner um, sodass Windows sie neu erstellt, und startet dann die Dienste neu. Behebt feststeckende oder fehlgeschlagene Updates.",
+   "Der Update-Verlauf sieht danach möglicherweise leer aus. Starten Sie neu, bevor Sie erneut nach Updates suchen."
+  ],
+  "Open Windows Update": [
+   "Öffnen Sie Windows Update",
+   "Die normale Windows Update-Seite.",
+   ""
+  ],
+  "Start an update scan": [
+   "Starten Sie einen Update-Scan",
+   "Fordert Windows auf, sofort nach neuen Updates zu suchen.",
+   "Dieser Befehl ist nicht dokumentiert und hat bei einigen Windows-Builds keine Auswirkung."
+  ],
+  "Installed updates": [
+   "Installierte Updates",
+   "Listet die 15 zuletzt installierten Updates auf.",
+   ""
+  ],
+  "Recent update errors": [
+   "Aktuelle Update-Fehler",
+   "Zeigt die letzten 20 Ereignisse aus dem Windows Update-Protokoll an, die normalerweise Aufschluss darüber geben, warum ein Update fehlgeschlagen ist.",
+   ""
+  ],
+  "Update service status": [
+   "Dienststatus aktualisieren",
+   "Überprüft, ob der Windows Update-Dienst ausgeführt wird.",
+   ""
+  ],
+  "Update virus definitions": [
+   "Aktualisieren Sie die Virendefinitionen",
+   "Lädt die neuesten Microsoft Defender-Signaturen herunter.",
+   ""
+  ],
+  "Quick virus scan": [
+   "Schneller Virenscan",
+   "Scans the places malware usually hides. Dauert ein paar Minuten.",
+   ""
+  ],
+  "Full virus scan": [
+   "Vollständiger Virenscan",
+   "Scannt jede Datei auf jedem Laufwerk mit Microsoft Defender.",
+   "Der PC fühlt sich beim Scannen möglicherweise langsamer an."
+  ],
+  "Defender status": [
+   "Verteidigerstatus",
+   "Zeigt an, ob der Schutz aktiviert ist und wann er zuletzt aktualisiert und gescannt wurde.",
+   ""
+  ],
+  "Threats found so far": [
+   "Bisher gefundene Bedrohungen",
+   "Listet Bedrohungen auf, die Defender in der Vergangenheit erkannt hat.",
+   ""
+  ],
+  "Firewall status": [
+   "Firewall-Status",
+   "Shows whether the Windows Firewall is on for each network type.",
+   ""
+  ],
+  "Reset firewall to defaults": [
+   "Reset firewall to defaults",
+   "Löscht alle benutzerdefinierten Firewall-Regeln und stellt die Werkseinstellungen wieder her.",
+   "Von Apps, Spielen oder Servern erstellte Regeln gehen verloren und funktionieren möglicherweise nicht mehr, bis Sie sie wieder zulassen."
+  ],
+  "Disk encryption (BitLocker)": [
+   "Festplattenverschlüsselung (BitLocker)",
+   "Shows which drives are encrypted.",
+   ""
+  ],
+  "Windows activation": [
+   "Windows-Aktivierung",
+   "Shows whether Windows is activated.",
+   ""
+  ],
+  "User accounts": [
+   "Benutzerkonten",
+   "Lists the local user accounts on this PC.",
+   ""
+  ],
+  "Who is an administrator": [
+   "Wer ist ein Administrator?",
+   "Lists the accounts with administrator rights. Alles, was Sie nicht erkennen, verdient einen genaueren Blick.",
+   ""
+  ],
+  "Programs listening on the network": [
+   "Programs listening on the network",
+   "Lists open ports waiting for incoming connections and the program behind each one.",
+   ""
+  ],
+  "Open Windows Security": [
+   "Öffnen Sie die Windows-Sicherheit",
+   "Die Windows-Sicherheits-App mit Virenschutz, Firewall und Gerätesicherheit.",
+   ""
+  ],
+  "PC summary": [
+   "PC-Zusammenfassung",
+   "Windows version, processor, memory, graphics card and how long the PC has been running.",
+   ""
+  ],
+  "Full system report": [
+   "Vollständiger Systembericht",
+   "Detailed Windows and hardware report (install date, patches, network cards and more).",
+   ""
+  ],
+  "Battery health report": [
+   "Bericht zum Batteriezustand",
+   "Erstellt einen Batteriebericht auf Ihrem Desktop und öffnet ihn. Vergleichen Sie die Auslegungskapazität mit der Kapazität bei voller Ladung, um den Verschleiß festzustellen.",
+   "Laptops and tablets only."
+  ],
+  "Energy efficiency report": [
+   "Energieeffizienzbericht",
+   "Watches the PC for 60 seconds and writes a report about power problems to your Desktop.",
+   "Lassen Sie den PC im Leerlauf, während er läuft."
+  ],
+  "What keeps the PC awake": [
+   "Was den PC wach hält",
+   "Listet Apps und Treiber auf, die verhindern, dass der PC in den Ruhezustand wechselt.",
+   ""
+  ],
+  "What woke the PC up": [
+   "Was hat den PC aufgeweckt?",
+   "Shows what woke the PC from sleep last time.",
+   ""
+  ],
+  "Devices with problems": [
+   "Geräte mit Problemen",
+   "Listet Hardware auf, die Windows als nicht ordnungsgemäß funktionierend meldet.",
+   ""
+  ],
+  "Installed drivers": [
+   "Installierte Treiber",
+   "Listet alle auf diesem PC geladenen Treiber auf.",
+   ""
+  ],
+  "Recent critical errors": [
+   "Aktuelle kritische Fehler",
+   "Zeigt die letzten 20 kritischen Ereignisse und Fehlerereignisse aus dem Systemprotokoll an.",
+   ""
+  ],
+  "Installed programs": [
+   "Installierte Programme",
+   "Listet die auf diesem PC installierten Desktop-Programme auf.",
+   ""
+  ],
+  "Reliability Monitor": [
+   "Zuverlässigkeitsmonitor",
+   "Eine Zeitleiste mit Abstürzen und Ausfällen, ideal, um herauszufinden, wann ein Problem aufgetreten ist.",
+   ""
+  ],
+  "Memory test (RAM)": [
+   "Speichertest (RAM)",
+   "Restarts the PC and tests your memory for errors.",
+   "Windows fragt, ob jetzt oder später neu gestartet werden soll."
+  ],
+  "System Information": [
+   "Systeminformationen",
+   "Die klassische detaillierte Hardware- und Softwareübersicht.",
+   ""
+  ],
+  "DirectX / graphics diagnostics": [
+   "DirectX-/Grafikdiagnose",
+   "Zeigt Grafiktreiber und DirectX-Details an.",
+   ""
+  ],
+  "Task Manager": [
+   "Task-Manager",
+   "Sehen Sie sich laufende Apps, CPU-, Speicher- und Festplattennutzung an und beenden Sie feststeckende Programme.",
+   ""
+  ],
+  "Services": [
+   "Dienstleistungen",
+   "Hintergrunddienste starten, stoppen und konfigurieren.",
+   ""
+  ],
+  "Device Manager": [
+   "Gerätemanager",
+   "Treiber aktualisieren, deaktivieren oder zurücksetzen.",
+   ""
+  ],
+  "Event Viewer": [
+   "Ereignisanzeige",
+   "Das detaillierte Protokoll aller Vorgänge auf dem PC.",
+   ""
+  ],
+  "Task Scheduler": [
+   "Aufgabenplaner",
+   "Sehen und bearbeiten Sie Aufgaben, die automatisch ausgeführt werden.",
+   ""
+  ],
+  "Computer Management": [
+   "Computermanagement",
+   "Festplatten, Benutzer, Dienste und freigegebene Ordner an einem Ort.",
+   ""
+  ],
+  "Installed apps": [
+   "Installierte Apps",
+   "Programme deinstallieren oder ändern.",
+   ""
+  ],
+  "Windows features": [
+   "Windows-Funktionen",
+   "Schalten Sie optionale Windows-Funktionen wie Hyper-V oder .NET ein und aus.",
+   ""
+  ],
+  "Environment variables": [
+   "Umgebungsvariablen",
+   "Bearbeiten Sie PATH und andere Umgebungsvariablen.",
+   ""
+  ],
+  "Startup folder": [
+   "Startordner",
+   "In diesem Ordner abgelegte Programme werden mit Ihrer Windows-Anmeldung gestartet.",
+   ""
+  ],
+  "Power options": [
+   "Energieoptionen",
+   "Schlaf-, Bildschirm- und Power-Button-Einstellungen.",
+   ""
+  ],
+  "System properties": [
+   "Systemeigenschaften",
+   "Computername, Fernzugriff und Leistungseinstellungen.",
+   ""
+  ],
+  "Group Policy Editor": [
+   "Gruppenrichtlinien-Editor",
+   "Erweiterte Windows-Richtlinien. Nicht verfügbar unter Windows Home.",
+   "Falsche Richtlinien können Funktionen oder Einstellungen sperren."
+  ],
+  "Registry Editor": [
+   "Registrierungseditor",
+   "Windows-Datenbank mit Low-Level-Einstellungen.",
+   "Falsche Änderungen können dazu führen, dass Windows nicht mehr funktioniert. Exportieren Sie einen Schlüssel, bevor Sie ihn ändern."
+  ],
+  "Cancel scheduled shutdown": [
+   "Geplantes Herunterfahren abbrechen",
+   "Stoppt ein herunterzählendes Herunterfahren oder Neustarten.",
+   ""
+  ],
+  "Shut down after a delay": [
+   "Nach einer Verzögerung heruntergefahren",
+   "Fährt den PC nach der von Ihnen gewählten Anzahl an Sekunden herunter. Stornieren Sie es mit dem Tool oben.",
+   "Speichern Sie Ihre Arbeit. Apps werden geschlossen, wenn der Timer abgelaufen ist.",
+   "In wie vielen Sekunden heruntergefahren? (3600 = 1 Stunde)"
+  ],
+  "Lock the PC": [
+   "Sperren Sie den PC",
+   "Sperrt den Bildschirm sofort.",
+   ""
+  ],
+  "Sign out": [
+   "Abmelden",
+   "Meldet sich von Windows ab und schließt Ihre Apps.",
+   "Nicht gespeicherte Arbeit geht verloren."
+  ],
+  "Sleep": [
+   "Schlafen",
+   "Versetzt den PC in den Ruhezustand.",
+   ""
+  ],
+  "Restart now": [
+   "Starten Sie jetzt neu",
+   "Startet den PC sofort neu.",
+   "Nicht gespeicherte Arbeit geht verloren."
+  ],
+  "Shut down now": [
+   "Jetzt herunterfahren",
+   "Fährt den PC sofort herunter.",
+   "Nicht gespeicherte Arbeit geht verloren."
+  ],
+  "Restart into recovery options": [
+   "Starten Sie neu und rufen Sie die Wiederherstellungsoptionen auf",
+   "Startet im blauen Menü mit abgesichertem Modus, Starthilfe und Systemwiederherstellung neu.",
+   "Erzwingt das Schließen von Apps. Nicht gespeicherte Arbeit geht verloren."
+  ],
+  "Restart into BIOS / UEFI": [
+   "Starten Sie im BIOS/UEFI neu",
+   "Startet direkt in den Firmware-Einstellungen auf PCs, die dies unterstützen.",
+   "Nicht gespeicherte Arbeit geht verloren."
+  ],
+  "Check for app updates": [
+   "Suchen Sie nach App-Updates",
+   "Listet installierte Apps auf, für die eine neuere Version verfügbar ist.",
+   "Benötigt den Windows-Paketmanager (Winget)."
+  ],
+  "Update all apps": [
+   "Aktualisieren Sie alle Apps",
+   "Aktualisiert jede App, die Winget kennt, still und ohne Nachfrage.",
+   "Geöffnete Apps können geschlossen oder übersprungen werden."
+  ],
+  "List installed apps": [
+   "Installierte Apps auflisten",
+   "Zeigt alle Apps an, die Winget auf diesem PC sehen kann.",
+   ""
+  ],
+  "Search for an app": [
+   "Suchen Sie nach einer App",
+   "Durchsucht den Winget-Katalog nach Namen.",
+   "",
+   "Welche App suchen Sie?"
+  ],
+  "Install an app": [
+   "Installieren Sie eine App",
+   "Installiert eine App aus dem Winget-Katalog anhand ihrer ID (finden Sie die ID mit dem Suchtool oben).",
+   "",
+   "App-ID (zum Beispiel 7zip.7zip)"
+  ],
+  "Back up Documents": [
+   "Dokumente sichern",
+   "Kopiert Ihren Ordner „Dokumente“ an einen anderen Ort, beispielsweise auf ein externes Laufwerk. Vorhandene Dateien werden nicht gelöscht.",
+   "Ein Ergebniscode unter 8 bedeutet, dass die Sicherung funktioniert hat.",
+   "In welchem ​​Ordner sichern?"
+  ],
+  "Mirror a folder": [
+   "Spiegeln Sie einen Ordner",
+   "Macht das Ziel zu einer exakten Kopie der Quelle und löscht alles im Ziel, was nicht in der Quelle ist.",
+   "Falsche Ordner können hier Daten löschen. Überprüfen Sie das Ziel noch einmal.",
+   "Quellordner",
+   "Zielordner"
+  ],
+  "Sort Downloads into folders": [
+   "Sortieren Sie Downloads in Ordner",
+   "Verschiebt Dateien in Ihrem Download-Ordner in Bilder, Dokumente, Videos, Musik, Archive und Installationsprogramme.",
+   "Dateien werden verschoben, nichts wird gelöscht. Dateien mit anderen Erweiterungen bleiben dort, wo sie sind."
+  ],
+  "Check a file hash (SHA-256)": [
+   "Überprüfen Sie einen Datei-Hash (SHA-256)",
+   "Berechnet einen Datei-Fingerabdruck, um zu bestätigen, dass ein Download echt ist.",
+   "",
+   "Vollständiger Pfad der Datei"
+  ],
+  "Open the Downloads folder": [
+   "Öffnen Sie den Ordner „Downloads“.",
+   "Öffnet Ihren Download-Ordner.",
+   ""
+  ],
+  "Size of each subfolder": [
+   "Größe jedes Unterordners",
+   "Zeigt an, wie viel Platz jeder Unterordner einnimmt, der größte zuerst. Der schnellste Weg, herauszufinden, was ein Laufwerk füllt.",
+   "",
+   "Welchen Ordner soll ich messen?"
+  ],
+  "Sort a folder by file type": [
+   "Sortieren Sie einen Ordner nach Dateityp",
+   "Verschiebt die Dateien eines beliebigen Ordners in die Unterordner „Bilder“, „Dokumente“, „Videos“, „Musik“, „Archive“, „Installer“ und „Code“. Dateien anderer Art bleiben dort, wo sie sind.",
+   "Nur Dateien direkt im Ordner werden verschoben. Es wird nichts gelöscht.",
+   "Welchen Ordner soll ich sortieren?"
+  ],
+  "Sort files into folders by month": [
+   "Sortieren Sie Dateien nach Monat in Ordner",
+   "Gruppiert die Dateien eines Ordners in Unterordnern, die nach dem Monat benannt sind, in dem sie zuletzt geändert wurden, z. B. 2026-10. Ideal für Fotos und Screenshots.",
+   "Nur Dateien direkt im Ordner werden verschoben. Es wird nichts gelöscht.",
+   "Welchen Ordner soll ich sortieren?"
+  ],
+  "Archive old files": [
+   "Archivieren Sie alte Dateien",
+   "Verschiebt Dateien, die Sie mehrere Tage lang nicht berührt haben, in einen Archiv-Unterordner, sortiert nach Jahr. Sorgt für Ordnung in einem geschäftigen Ordner.",
+   "Es wird nichts gelöscht. Sie können die Dateien jederzeit zurückverschieben.",
+   "Welchen Ordner soll ich aufräumen?",
+   "Dateien verschieben, die älter als wie viele Tage sind?"
+  ],
+  "Find duplicate files": [
+   "Finden Sie doppelte Dateien",
+   "Findet exakt gleiche Dateien, auch wenn sie unterschiedliche Namen haben, und zeigt an, wie viel Speicherplatz sie verschwenden. Es wird nichts geändert.",
+   "",
+   "Welchen Ordner soll ich scannen?"
+  ],
+  "Move duplicate files aside": [
+   "Verschieben Sie doppelte Dateien beiseite",
+   "Behält eine Kopie jedes Duplikats und verschiebt die zusätzlichen Kopien in einen Unterordner „_Duplicates“, sodass Sie sie überprüfen können, bevor Sie etwas löschen.",
+   "Es wird nichts gelöscht. Die zusätzlichen Kopien landen in _Duplicates.",
+   "Welchen Ordner soll ich bereinigen?"
+  ],
+  "Find files by name": [
+   "Suchen Sie Dateien nach Namen",
+   "Durchsucht einen Ordner und alles darin nach Dateinamen, die Ihren Text enthalten. Zeigt die ersten 100 Übereinstimmungen.",
+   "",
+   "Wo soll ich suchen?",
+   "Teil des Dateinamens"
+  ],
+  "Find files not used for a long time": [
+   "Suchen Sie nach Dateien, die längere Zeit nicht verwendet wurden",
+   "Listet Dateien auf, die mehrere Tage lang nicht geändert wurden, die ältesten zuerst. Nützlich vor einer Reinigung.",
+   "",
+   "Welchen Ordner soll ich überprüfen?",
+   "Wie viele Tage lang nicht geändert?"
+  ],
+  "Count files by type": [
+   "Zählen Sie Dateien nach Typ",
+   "Zeigt an, wie viele Dateien jedes Typs ein Ordner enthält und wie viel Speicherplatz jeder Typ beansprucht.",
+   "",
+   "Welchen Ordner soll ich zählen?"
+  ],
+  "Add a prefix to file names": [
+   "Fügen Sie Dateinamen ein Präfix hinzu",
+   "Fügt den gleichen Text vor den Namen jeder Datei in einem Ordner ein, zum Beispiel 2026_ oder Invoice_.",
+   "Nur Dateien direkt im Ordner werden umbenannt.",
+   "Welcher Ordner?",
+   "Text, der am Anfang jedes Namens hinzugefügt werden soll"
+  ],
+  "Replace text in file names": [
+   "Ersetzen Sie Text in Dateinamen",
+   "Findet ein Textstück in den Namen aller Dateien in einem Ordner und tauscht es gegen etwas anderes aus. Lassen Sie die Ersetzung leer, um den Text zu entfernen.",
+   "Bei der Suche wird die Groß-/Kleinschreibung beachtet. Nur Dateien direkt im Ordner werden umbenannt.",
+   "Welcher Ordner?",
+   "Text, der in den Namen zu finden ist",
+   "Ersetzen Sie es durch (zum Entfernen leer lassen)"
+  ],
+  "Create a dated folder": [
+   "Erstellen Sie einen datierten Ordner",
+   "Erstellt einen Ordner mit dem Namen des heutigen Datums, z. B. 04.10.2026, und öffnet ihn. Eine praktische Angewohnheit für die tägliche Arbeit.",
+   "",
+   "Wo soll es entstehen?"
+  ],
+  "Create several folders at once": [
+   "Erstellen Sie mehrere Ordner gleichzeitig",
+   "Erstellt mehrere Ordner auf einmal aus einer durch Kommas getrennten Liste von Namen.",
+   "",
+   "In welchem ​​Ordner erstellen Sie sie?",
+   "Ordnernamen, durch Kommas getrennt"
+  ],
+  "Remove empty folders": [
+   "Leere Ordner entfernen",
+   "Löscht jeden Ordner, der nichts enthält, irgendwo unter dem von Ihnen ausgewählten Ordner.",
+   "Es werden nur leere Ordner gelöscht. Dateien werden niemals berührt.",
+   "Welchen Ordner soll ich bereinigen?"
+  ],
+  "Export a folder tree to a text file": [
+   "Exportieren Sie einen Ordnerbaum in eine Textdatei",
+   "Schreibt die Liste aller Dateien und Unterordner in die Datei „folder-tree.txt“ auf Ihrem Desktop.",
+   "",
+   "Welcher Ordner?"
+  ],
+  "Zip a folder": [
+   "Zippen Sie einen Ordner",
+   "Komprimiert einen Ordner in eine ZIP-Datei mit dem Datum im Namen und speichert sie auf Ihrem Desktop.",
+   "",
+   "Welchen Ordner soll ich komprimieren?"
+  ],
+  "Unzip a file": [
+   "Entpacken Sie eine Datei",
+   "Extrahiert eine ZIP-Datei in einen Ordner Ihrer Wahl.",
+   "Dateien mit demselben Namen im Ziel werden überschrieben.",
+   "Vollständiger Pfad der ZIP-Datei",
+   "In welchen Ordner extrahieren?"
+  ],
+  "Back up a folder with today's date": [
+   "Sichern Sie einen Ordner mit dem heutigen Datum",
+   "Kopiert einen Ordner in einen neuen datierten Unterordner Ihres Backup-Speicherorts, sodass jedes Backup separat aufbewahrt wird.",
+   "Benötigt zusätzlichen Speicherplatz für jedes Backup, das Sie erstellen.",
+   "Ordner zum Sichern",
+   "In welchem Ordner sichern?"
+  ],
+  "Schedule a daily backup": [
+   "Planen Sie eine tägliche Sicherung",
+   "Erstellt eine Windows-Aufgabe, die jeden Tag zu einem von Ihnen gewählten Zeitpunkt einen Ordner an Ihren Sicherungsspeicherort kopiert. Läuft auch, wenn Sie nicht angemeldet sind.",
+   "Vorhandene Dateien im Backup werden aktualisiert und niemals gelöscht. Stellen Sie sicher, dass das Sicherungslaufwerk zu diesem Zeitpunkt angeschlossen ist.",
+   "Ordner zum Sichern",
+   "In welchem Ordner sichern?",
+   "Um wie viel Uhr? (24 Stunden, etwa 21:30)"
+  ],
+  "Show the scheduled backup": [
+   "Zeigt die geplante Sicherung an",
+   "Zeigt die tägliche Sicherungsaufgabe an, einschließlich des Zeitpunkts ihrer nächsten Ausführung und ob die letzte Ausführung funktioniert hat.",
+   ""
+  ],
+  "Remove the scheduled backup": [
+   "Entfernen Sie die geplante Sicherung",
+   "Löscht die tägliche Sicherungsaufgabe. Ihre gesicherten Dateien bleiben dort, wo sie sind.",
+   ""
+  ],
+  "Show file extensions and hidden files": [
+   "Dateierweiterungen und versteckte Dateien anzeigen",
+   "Lässt den Explorer dazu führen, dass echte Dateiendungen wie .pdf oder .exe und versteckte Dateien angezeigt werden. Hilft Ihnen, gefälschte Dateien wie „invoice.pdf.exe“ zu erkennen.",
+   "Die Taskleiste flackert für einen Moment."
+  ],
+  "Hide hidden files again": [
+   "Versteckte Dateien wieder ausblenden",
+   "Kehrt zur Standardeinstellung des Explorers zurück und verbirgt System- und versteckte Dateien. Dateierweiterungen bleiben sichtbar.",
+   "Die Taskleiste flackert für einen Moment."
+  ],
+  "Open my workspace": [
+   "Öffne meinen Arbeitsbereich",
+   "Öffnet alle von Ihnen aufgelisteten Apps, Ordner und Websites auf einmal. Speichern Sie es als .bat-Datei, um Ihren Arbeitstag mit einem Doppelklick zu beginnen.",
+   "Trennen Sie die Elemente durch ein Semikolon. Websites benötigen die vollständige Adresse, z. B. https://example.com",
+   "Apps, Ordner oder Websites, getrennt durch ;"
+  ],
+  "Add a quick note": [
+   "Fügen Sie eine kurze Notiz hinzu",
+   "Fügt eine Zeile mit Datum und Uhrzeit zu Quick-Notes.txt auf Ihrem Desktop hinzu.",
+   "",
+   "Ihre Notiz"
+  ],
+  "Open my quick notes": [
+   "Öffne meine Kurznotizen",
+   "Öffnet die Quick-Notes.txt-Datei von Ihrem Desktop.",
+   ""
+  ],
+  "Remind me in a few minutes": [
+   "Erinnere mich in ein paar Minuten daran",
+   "Startet einen Ruhe-Timer und zeigt ein Meldungsfeld an, wenn die Zeit abgelaufen ist. Sie können Cmdchest in der Zwischenzeit weiterhin verwenden.",
+   "",
+   "Erinnern Sie mich in wie vielen Minuten?"
+  ],
+  "Keep the PC awake": [
+   "Halten Sie den PC wach",
+   "Verhindert, dass der Bildschirm gesperrt wird und der PC für eine bestimmte Zeit in den Ruhezustand wechselt, beispielsweise während eines langen Downloads oder einer Präsentation. Schließen Sie das Fenster, um es zu stoppen.",
+   "Läuft in einem eigenen Fenster. Schließen Sie das Fenster, um den PC wieder in den Ruhezustand zu versetzen.",
+   "Wie viele Minuten lang den PC wach halten?"
+  ],
+  "Copy the current date and time": [
+   "Kopieren Sie das aktuelle Datum und die aktuelle Uhrzeit",
+   "Kopiert Datum und Uhrzeit, z. B. 04.10.2026, 14:30 Uhr, in die Zwischenablage, sodass Sie sie an einer beliebigen Stelle einfügen können.",
+   ""
+  ],
+  "Switch Windows to dark mode": [
+   "Schalten Sie Windows in den Dunkelmodus",
+   "Aktiviert das dunkle Design für Windows und Apps. Nachts angenehmer für die Augen.",
+   ""
+  ],
+  "Switch Windows to light mode": [
+   "Schalten Sie Windows in den Lichtmodus",
+   "Schaltet das Lichtdesign für Windows und Apps wieder ein.",
+   ""
+  ],
+  "Snipping Tool": [
+   "Schneidwerkzeug",
+   "Machen Sie einen Screenshot eines Bereichs, eines Fensters oder des gesamten Bildschirms.",
+   ""
+  ],
+  "Calculator": [
+   "Rechner",
+   "Öffnet den Windows-Rechner.",
+   ""
+  ],
+  "Notepad": [
+   "Notizblock",
+   "Öffnet eine leere Textdatei für schnelle Notizen.",
+   ""
+  ],
+  "Clipboard history settings": [
+   "Einstellungen für den Zwischenablageverlauf",
+   "Aktivieren Sie den Verlauf der Zwischenablage und drücken Sie dann Windows + V, um alles einzufügen, was Sie kürzlich kopiert haben.",
+   ""
+  ],
+  "All Windows settings in one folder": [
+   "Alle Windows-Einstellungen in einem Ordner",
+   "Öffnet den versteckten Ordner „God Mode“, der alle Windows-Einstellungen an einem durchsuchbaren Ort auflistet.",
+   ""
+  ],
+  "Open Documents": [
+   "Dokumente öffnen",
+   "Öffnet Ihren Ordner „Dokumente“.",
+   ""
+  ],
+  "Open Desktop": [
+   "Öffnen Sie den Desktop",
+   "Öffnet Ihren Desktop-Ordner.",
+   ""
+  ],
+  "Open the Temp folder": [
+   "Öffnen Sie den Temp-Ordner",
+   "Öffnet den Ordner, in dem Programme temporäre Dateien speichern.",
+   ""
+  ],
+  "Security checkup": [
+   "Sicherheitscheck",
+   "Überprüft die wichtigsten Schutzmaßnahmen auf einmal: Virenschutz, Firewall, UAC, Remotedesktop, Gastkonto, Verschlüsselung und Update-Alter. Jede Zeile ist mit „OK“ oder „Einen Blick wert“ gekennzeichnet.",
+   "Liest nur Einstellungen. Es wird nichts geändert."
+  ],
+  "Scheduled tasks to review": [
+   "Geplante Aufgaben zur Überprüfung",
+   "Listet automatische Aufgaben auf, die nicht von Microsoft stammen. Hier versteckt sich oft Schadsoftware, sodass alles, was Sie nicht erkennen, einen Blick wert ist.",
+   ""
+  ],
+  "Recent failed sign-ins": [
+   "Kürzlich fehlgeschlagene Anmeldungen",
+   "Zeigt die letzten 20 Male an, bei denen jemand auf diesem PC ein falsches Passwort eingegeben hat, mit dem Kontonamen und der Quelle.",
+   ""
+  ],
+  "Defender exclusions": [
+   "Ausschlüsse von Verteidigern",
+   "Zeigt Ordner, Dateitypen und Programme an, die Windows Defender ignorieren soll. Manchmal fügt sich hier Malware hinzu.",
+   ""
+  ],
+  "Turn on virus protection": [
+   "Aktivieren Sie den Virenschutz",
+   "Schaltet den Echtzeitschutz von Windows Defender wieder ein.",
+   "Tut nichts, wenn ein anderes Antivirenprogramm oder eine Unternehmensrichtlinie den Schutz verwaltet."
+  ],
+  "Turn on the firewall": [
+   "Schalten Sie die Firewall ein",
+   "Aktiviert die Windows-Firewall für alle Netzwerktypen.",
+   ""
+  ],
+  "Scan a file or folder for viruses": [
+   "Scannen Sie eine Datei oder einen Ordner auf Viren",
+   "Fordert Windows Defender auf, eine Datei oder einen Ordner zu scannen, beispielsweise einen Download, bei dem Sie sich nicht sicher sind.",
+   "",
+   "Vollständiger Pfad der Datei oder des Ordners"
+  ],
+  "Check a file's digital signature": [
+   "Überprüfen Sie die digitale Signatur einer Datei",
+   "Zeigt an, ob ein Programm von einem bekannten Herausgeber signiert ist und nach der Signierung nicht geändert wurde.",
+   "Der Status „Gültig“ bedeutet, dass die Signatur intakt ist. NotSigned ist bei kleinen Werkzeugen üblich und stellt keinen Gefahrennachweis dar.",
+   "Vollständiger Pfad der Datei"
+  ],
+  "Block a program from the internet": [
+   "Blockieren Sie ein Programm aus dem Internet",
+   "Fügt eine Firewall-Regel hinzu, die verhindert, dass ein Programm Daten sendet.",
+   "Das Programm funktioniert möglicherweise nicht mehr richtig, wenn es das Internet benötigt.",
+   "Vollständiger Pfad des Programms (.exe)"
+  ],
+  "List programs I blocked": [
+   "Von mir blockierte Programme auflisten",
+   "Zeigt die Programme an, die mit dem obigen Tool blockiert wurden.",
+   ""
+  ],
+  "Unblock all programs I blocked": [
+   "Entsperren Sie alle Programme, die ich blockiert habe",
+   "Entfernt jeden mit Cmdchest erstellten Firewall-Block.",
+   ""
+  ],
+  "Turn off Remote Desktop": [
+   "Deaktivieren Sie Remotedesktop",
+   "Verhindert, dass andere Computer über Remotedesktop eine Verbindung zu diesem PC herstellen. Sicherer, wenn Sie es nie verwenden.",
+   ""
+  ],
+  "Generate a strong password": [
+   "Generieren Sie ein sicheres Passwort",
+   "Erstellt ein zufälliges Passwort, das schwer zu erraten ist, und kopiert es in die Zwischenablage. Verwirrende Zeichen wie 0 und O werden weggelassen.",
+   "Fügen Sie es sofort in Ihren Passwort-Manager ein. Es wird nirgendwo gespeichert.",
+   "Wie viele Zeichen? (mindestens 8)"
+  ],
+  "Clear the clipboard": [
+   "Leeren Sie die Zwischenablage",
+   "Löscht alles, was Sie zuletzt kopiert haben, z. B. ein Passwort.",
+   ""
+  ],
+  "Clear the recent files list": [
+   "Löschen Sie die Liste der zuletzt verwendeten Dateien",
+   "Entfernt die Liste der zuletzt geöffneten Dateien, die Windows für Ihr Konto speichert.",
+   ""
+  ],
+  "Wipe free space on a drive": [
+   "Löschen Sie den freien Speicherplatz auf einem Laufwerk",
+   "Überschreibt den leeren Speicherplatz eines Laufwerks, sodass zuvor gelöschte Dateien nicht mehr wiederhergestellt werden können. Ihre normalen Dateien werden nicht berührt.",
+   "Dauert bei großen Laufwerken sehr lange und verlangsamt den PC mittlerweile. Danach können gelöschte Dateien nicht wiederhergestellt werden.",
+   "Welcher Laufwerksbuchstabe? (zum Beispiel C)"
+  ],
+  "List preinstalled apps": [
+   "Vorinstallierte Apps auflisten",
+   "Listet die für Ihr Konto installierten Store-Apps mit ihren genauen Namen auf. Verwenden Sie es, bevor Sie etwas entfernen.",
+   ""
+  ],
+  "Remove promo and sponsored apps": [
+   "Entfernen Sie Werbe- und gesponserte Apps",
+   "Entfernt Spiele, soziale und Streaming-Apps, die Windows als Werbung installiert (Candy Crush, TikTok, Facebook, Netflix und ähnliches) für Ihr Konto.",
+   "Es wird nur Ihr eigenes Konto geändert. Sie können jedes davon im Microsoft Store zurückholen."
+  ],
+  "Remove rarely used Microsoft apps": [
+   "Entfernen Sie selten verwendete Microsoft-Apps",
+   "Entfernt Microsoft-Apps, die die meisten Leute nie öffnen: Nachrichten, Wetter, Tipps, Office Hub, Solitaire, Feedback Hub, Karten, Skype, 3D-Tools, Clipchamp und Teams (persönlich).",
+   "Es wird nur Ihr eigenes Konto geändert. Fotos, Rechner, Notizblock, Paint, der Store und die Xbox bleiben erhalten."
+  ],
+  "Remove one app by name": [
+   "Entfernen Sie eine App nach Namen",
+   "Entfernt jede installierte Store-App, deren Name Ihren Text enthält, zum Beispiel Weather oder Clipchamp.",
+   "Überprüfen Sie den Namen mit „Vorinstallierte Apps zuerst auflisten“. Ein kurzer Text kann zu mehr als einer App passen.",
+   "Teil des App-Namens (zum Beispiel Clipchamp)"
+  ],
+  "Reinstall built-in apps": [
+   "Integrierte Apps neu installieren",
+   "Registriert die Windows-Apps für jeden Benutzer neu. Bringt entfernte Apps zurück und behebt oft ein defektes Startmenü, Einstellungen oder Store.",
+   "Roter Fehlertext ist hier normal. Manche Pakete können einfach nicht erneut registriert werden."
+  ],
+  "Uninstall OneDrive": [
+   "Deinstallieren Sie OneDrive",
+   "Entfernt die OneDrive-App. Dateien, die bereits in Ihren OneDrive-Ordner heruntergeladen wurden, bleiben auf diesem PC.",
+   "Dateien, die nur in der Cloud vorhanden sind, befinden sich NICHT auf diesem PC. Stellen Sie sicher, dass die Synchronisierung abgeschlossen ist und zunächst offline verfügbar ist."
+  ],
+  "Install OneDrive again": [
+   "Installieren Sie OneDrive erneut",
+   "Installiert das aktuelle OneDrive über den Windows-Paketmanager.",
+   "Benötigt den Windows-Paketmanager (Winget) und Internet."
+  ],
+  "Turn down telemetry": [
+   "Deaktivieren Sie die Telemetrie",
+   "Stoppt den Connected User Experiences (DiagTrack)-Dienst, senkt die Diagnosedatenrichtlinie und deaktiviert geplante Microsoft-Datenerfassungsaufgaben.",
+   "Windows Home und Pro behalten immer ein Minimum an erforderlichen Diagnosedaten. Dadurch kann es nicht vollständig entfernt werden."
+  ],
+  "Restore telemetry defaults": [
+   "Telemetrie-Standardeinstellungen wiederherstellen",
+   "Kehrt die Telemetrie zurück: Dienste, Richtlinien und geplante Aufgaben werden auf die Windows-Standardeinstellungen zurückgesetzt.",
+   ""
+  ],
+  "Turn off ads and suggestions": [
+   "Deaktivieren Sie Anzeigen und Vorschläge",
+   "Stoppt beworbene Apps und Vorschläge in „Start“, „Einstellungen“ und auf dem Sperrbildschirm, unbeaufsichtigte App-Installationen und Ihre Werbe-ID.",
+   "Gilt für Ihr Konto. Melden Sie sich ab und wieder an, um alle Änderungen zu sehen."
+  ],
+  "Restore ads and suggestions": [
+   "Anzeigen und Vorschläge wiederherstellen",
+   "Umkehrt Anzeigen und Vorschläge deaktivieren.",
+   ""
+  ],
+  "Turn off activity history": [
+   "Aktivitätsverlauf deaktivieren",
+   "Verhindert, dass Windows die von Ihnen verwendeten Apps, Dateien und Websites (die Zeitleiste und den Aktivitäts-Feed) aufzeichnet und hochlädt.",
+   ""
+  ],
+  "Restore activity history": [
+   "Aktivitätsverlauf wiederherstellen",
+   "Umkehrt Aktivitätsverlauf deaktivieren.",
+   ""
+  ],
+  "Turn off Bing web results in Start": [
+   "Deaktivieren Sie die Bing-Webergebnisse in Start",
+   "Hält die Start- und Windows-Suche lokal: keine Webergebnisse, keine Bing-Vorschläge.",
+   "Die Taskleiste flackert, während der Explorer neu startet."
+  ],
+  "Restore Bing web results in Start": [
+   "Stellen Sie die Bing-Webergebnisse in Start wieder her",
+   "Umkehrt: Deaktivieren Sie die Bing-Webergebnisse in Start.",
+   ""
+  ],
+  "Turn off Windows Recall": [
+   "Deaktivieren Sie Windows Recall",
+   "Verhindert, dass Windows Recall Snapshots Ihres Bildschirms speichert: Legt die Richtlinie fest und schaltet die Recall-Funktion aus.",
+   "Existiert nur unter Windows 11 24H2 oder neuer. Ein Fehler, den Recall nicht kennt, bedeutet nur, dass Ihr PC ihn nicht hat."
+  ],
+  "Bring Windows Recall back": [
+   "Bringen Sie Windows Recall zurück",
+   "Umkehrt Deaktivieren Sie Windows Recall.",
+   ""
+  ],
+  "Turn off Microsoft Copilot": [
+   "Schalten Sie Microsoft Copilot aus",
+   "Legt die Richtlinie fest, die Copilot deaktiviert und die Copilot-App von Ihrem Konto entfernt.",
+   "Microsoft ändert von Zeit zu Zeit die Funktionsweise von Copilot, sodass bei sehr neuen Builds ein Teil davon möglicherweise keine Auswirkungen hat."
+  ],
+  "Bring Microsoft Copilot back": [
+   "Bringen Sie Microsoft Copilot zurück",
+   "Umkehrt: Deaktivieren Sie Microsoft Copilot. Die App selbst kommt aus dem Microsoft Store zurück.",
+   ""
+  ],
+  "Turn off Widgets": [
+   "Schalten Sie Widgets aus",
+   "Schaltet das Widgets-Bedienfeld und seinen Newsfeed aus, wodurch auch die Hintergrundprozesse gestoppt werden.",
+   "Starten Sie Windows neu, damit die Änderung überall wirksam wird."
+  ],
+  "Turn Widgets back on": [
+   "Schalten Sie Widgets wieder ein",
+   "Umkehrt Widgets deaktivieren.",
+   ""
+  ],
+  "Turn off Game Bar recording": [
+   "Deaktivieren Sie die Aufnahme in der Game Bar",
+   "Schaltet die Hintergrundspielaufzeichnung und die Aufnahmeüberlagerung aus. Kann bei einigen Spielen das Ruckeln reduzieren.",
+   "Ihre Xbox Game Bar-Verknüpfung (Windows + G) funktioniert möglicherweise nicht mehr."
+  ],
+  "Turn Game Bar recording back on": [
+   "Schalten Sie die Game Bar-Aufzeichnung wieder ein",
+   "Umkehrt: Deaktivieren Sie die Aufnahme in der Spielleiste.",
+   ""
+  ],
+  "Stop sharing updates with other PCs": [
+   "Hören Sie auf, Updates mit anderen PCs zu teilen",
+   "Deaktiviert die Peer-to-Peer-Aktualisierungsfreigabe (Übermittlungsoptimierung), sodass Ihr PC keine Windows-Updates mehr über Ihre Internetverbindung an Fremde hochlädt.",
+   ""
+  ],
+  "Allow update sharing again": [
+   "Erlauben Sie die Aktualisierungsfreigabe erneut",
+   "Umkehrt: Stoppen Sie das Teilen von Updates mit anderen PCs.",
+   ""
+  ],
+  "Privacy essentials (all in one)": [
+   "Datenschutz-Grundlagen (alles in einem)",
+   "Wendet fünf Datenschutzoptimierungen zusammen an: Telemetrie deaktiviert, keine Werbung und Vorschläge, kein Aktivitätsverlauf, kein Bing in Start, keine Aktualisierungsfreigabe.",
+   "Es wird nichts aus Windows entfernt. Für jede Optimierung gibt es ein eigenes Rückgängigmachen, und „Alles wiederherstellen“ unten macht alle fünf rückgängig."
+  ],
+  "Restore privacy defaults": [
+   "Datenschutzstandards wiederherstellen",
+   "Kehrt die wichtigsten Datenschutzfunktionen (alles in einem) auf einmal um.",
+   ""
+  ],
+  "Classic right-click menu (Windows 11)": [
+   "Klassisches Rechtsklick-Menü (Windows 11)",
+   "Zeigt sofort das vollständige Kontextmenü im alten Stil an, ohne dass zusätzlich auf „Weitere Optionen anzeigen“ geklickt werden muss.",
+   "Nur Windows 11. Die Taskleiste flackert, während der Explorer neu startet."
+  ],
+  "Modern right-click menu (Windows 11)": [
+   "Modernes Rechtsklick-Menü (Windows 11)",
+   "Kehrt das klassische Rechtsklick-Menü um: zurück zum kurzen Windows 11-Menü.",
+   ""
+  ],
+  "Taskbar icons on the left": [
+   "Taskleistensymbole auf der linken Seite",
+   "Verschiebt die Startschaltfläche und die Taskleistensymbole an den linken Rand, wie bei Windows 10.",
+   "Nur Windows 11."
+  ],
+  "Taskbar icons in the center": [
+   "Taskleistensymbole in der Mitte",
+   "Kehrt die Taskleistensymbole auf der linken Seite um.",
+   ""
+  ],
+  "Clean up the taskbar": [
+   "Bereinigen Sie die Taskleiste",
+   "Blendet das Suchfeld und die Schaltfläche „Aufgabenansicht“ aus, um Platz in der Taskleiste freizugeben.",
+   "Sie können weiterhin suchen, indem Sie die Windows-Taste drücken und etwas eingeben."
+  ],
+  "Show Search and Task View again": [
+   "Such- und Aufgabenansicht erneut anzeigen",
+   "Bereinigt die Taskleiste.",
+   ""
+  ],
+  "Explorer opens to This PC": [
+   "Der Explorer wird mit „Dieser PC“ geöffnet",
+   "Lässt den Datei-Explorer auf „Dieser PC“ (Ihre Laufwerke) und nicht auf „Zuhause“ starten.",
+   ""
+  ],
+  "Explorer opens to Home": [
+   "Der Explorer öffnet sich zur Startseite",
+   "Der Reverses Explorer öffnet sich für „Dieser PC“.",
+   ""
+  ],
+  "Turn off transparency effects": [
+   "Deaktivieren Sie Transparenzeffekte",
+   "Schaltet die durchsichtige Unschärfe auf Start, Taskleiste und Windows aus. Bei schwacher Grafik etwas schneller.",
+   ""
+  ],
+  "Turn transparency effects back on": [
+   "Transparenzeffekte wieder aktivieren",
+   "Umkehrt Transparenzeffekte deaktivieren.",
+   ""
+  ],
+  "Stop the Sticky Keys popup": [
+   "Stoppen Sie das Sticky Keys-Popup",
+   "Stoppt das „Sticky Keys“-Popup, das erscheint, wenn Sie fünfmal die Umschalttaste drücken, ein häufiges Ärgernis in Spielen.",
+   "Melden Sie sich ab und wieder an, um sich zu bewerben."
+  ],
+  "Restore the Sticky Keys shortcut": [
+   "Stellen Sie die Sticky Keys-Verknüpfung wieder her",
+   "Kehrt um, stoppt das Sticky Keys-Popup.",
+   ""
+  ],
+  "Turn off mouse acceleration": [
+   "Schalten Sie die Mausbeschleunigung aus",
+   "Deaktiviert „Zeigerpräzision verbessern“, sodass sich der Cursor unabhängig von der Wischgeschwindigkeit um die gleiche Entfernung bewegt. Beliebt für Gaming und Design.",
+   "Melden Sie sich ab und wieder an, um sich zu bewerben."
+  ],
+  "Turn mouse acceleration back on": [
+   "Schalten Sie die Mausbeschleunigung wieder ein",
+   "Umkehrt Mausbeschleunigung ausschalten.",
+   ""
+  ],
+  "Turn off Fast Startup": [
+   "Deaktivieren Sie den Schnellstart",
+   "Macht das Herunterfahren zu einem echten Herunterfahren. Behebt seltsame Probleme nach dem Herunterfahren, Updates, die nie abgeschlossen werden, und Dual-Boot-Probleme.",
+   "Kaltstarts können einige Sekunden langsamer sein."
+  ],
+  "Turn Fast Startup back on": [
+   "Schalten Sie den Schnellstart wieder ein",
+   "Umkehrt: Schalten Sie den Schnellstart aus.",
+   ""
+  ],
+  "Allow very long file paths": [
+   "Erlauben Sie sehr lange Dateipfade",
+   "Hebt die alte Pfadbeschränkung von 260 Zeichen für Apps auf, die dies unterstützen. Hilfreich für Entwickler und tiefe Ordnerbäume.",
+   "Dokumentiert von Microsoft. Apps müssen sich anmelden, um davon zu profitieren."
+  ],
+  "Go back to short file paths": [
+   "Gehen Sie zurück zu kurzen Dateipfaden",
+   "Umkehrungen Ermöglichen sehr lange Dateipfade.",
+   ""
+  ],
+  "Enable Ultimate Performance power plan": [
+   "Aktivieren Sie den Ultimate Performance-Energieplan",
+   "Fügt den versteckten Ultimate Performance-Plan hinzu und wechselt zu diesem. Es hält die CPU auf Hochtouren und reduziert Mikroverzögerungen.",
+   "Verbraucht mehr Strom und Wärme. Wird auf einigen Laptops nicht angeboten. Gehen Sie zurück mit dem Energieplan: Ausgewogen."
+  ],
+  "Restart a service": [
+   "Starten Sie einen Dienst neu",
+   "Stoppt und startet einen Windows-Dienst. Die klassische Lösung für eine Funktion, die nicht mehr funktioniert.",
+   "Programme, die vom Dienst abhängig sind, können für einen Moment pausieren.",
+   "Dienstname (zum Beispiel Spooler, wuauserv, bthserv)"
+  ],
+  "Stop a service": [
+   "Stoppen Sie einen Dienst",
+   "Stoppt einen laufenden Windows-Dienst, bis er erneut gestartet wird oder der PC neu startet.",
+   "Durch das Stoppen von Systemdiensten können Funktionen beschädigt werden. Verwenden Sie „Ausgeführte Dienste auflisten“, um Namen zu überprüfen.",
+   "Dienstname (zum Beispiel Spooler, wuauserv, bthserv)"
+  ],
+  "Start a service": [
+   "Starten Sie einen Dienst",
+   "Startet einen gestoppten Windows-Dienst.",
+   "",
+   "Dienstname (zum Beispiel Spooler, wuauserv, bthserv)"
+  ],
+  "Disable a service": [
+   "Deaktivieren Sie einen Dienst",
+   "Stoppt einen Dienst UND verhindert, dass er mit Windows gestartet wird. Verwenden Sie dies, um zu verhindern, dass etwas läuft, was Sie nie brauchen.",
+   "Das Deaktivieren des falschen Dienstes kann dazu führen, dass Windows-Funktionen nicht mehr funktionieren. Notieren Sie sich den Namen, damit Sie ihn in den Diensten wieder auf „Automatisch“ setzen können.",
+   "Dienstname (zum Beispiel Spooler, wuauserv, bthserv)"
+  ],
+  "List running services": [
+   "Laufende Dienste auflisten",
+   "Listet die Dienste auf, die gerade ausgeführt werden.",
+   ""
+  ],
+  "End a program by name": [
+   "Beenden Sie ein Programm mit Namen",
+   "Schließt zwangsweise jede laufende Kopie eines Programms, beispielsweise eine, die eingefroren ist.",
+   "Nicht gespeicherte Arbeit in diesem Programm geht verloren.",
+   "Name der Programmdatei (zum Beispiel notepad.exe)"
+  ],
+  "End programs that are not responding": [
+   "Beenden Sie Programme, die nicht reagieren",
+   "Schließt jedes Programm, das Windows als nicht reagierend markiert hat, zwangsweise.",
+   "Nicht gespeicherte Arbeit in diesen Programmen geht verloren."
+  ],
+  "Run a scheduled task now": [
+   "Führen Sie jetzt eine geplante Aufgabe aus",
+   "Startet sofort eine der von Windows geplanten Aufgaben, beispielsweise Ihr tägliches Backup.",
+   "Verwenden Sie den genauen Aufgabennamen aus dem Taskplaner.",
+   "Aufgabenname (zum Beispiel Cmdchest Tägliches Backup)"
+  ],
+  "Show the PATH entries": [
+   "Zeigt die PATH-Einträge an",
+   "Zeigt jeden Ordner in Ihrem PATH an, einen pro Zeile. Nützlich, wenn ein Befehl nicht gefunden wird.",
+   ""
+  ],
+  "Add a folder to my PATH": [
+   "Füge einen Ordner zu meinem PATH hinzu",
+   "Fügt einen Ordner zum PATH Ihres Kontos hinzu, sodass Sie seine Programme von jedem Terminalfenster aus ausführen können.",
+   "Betrifft nur Ihr Konto. Öffnen Sie anschließend ein neues Terminal.",
+   "Ordner zum Hinzufügen"
+  ],
+  "Use Cloudflare DNS (1.1.1.1)": [
+   "Verwenden Sie Cloudflare DNS (1.1.1.1)",
+   "Schaltet Ihre aktiven Verbindungen auf Cloudflare DNS um. Oftmals schneller und privater als das DNS Ihres Anbieters.",
+   "Gehen Sie zurück mit Automatisches DNS verwenden."
+  ],
+  "Use Google DNS (8.8.8.8)": [
+   "Verwenden Sie Google DNS (8.8.8.8)",
+   "Schaltet Ihre aktiven Verbindungen auf Google Public DNS um.",
+   "Gehen Sie zurück mit Automatisches DNS verwenden."
+  ],
+  "Use Quad9 DNS (9.9.9.9)": [
+   "Verwenden Sie Quad9 DNS (9.9.9.9)",
+   "Schaltet Ihre aktiven Verbindungen auf Quad9 um, wodurch bekannte schädliche Websites blockiert werden.",
+   "Gehen Sie zurück mit Automatisches DNS verwenden."
+  ],
+  "Use automatic DNS": [
+   "Verwenden Sie automatisches DNS",
+   "Gibt Ihrem Router oder Provider die Kontrolle über DNS bei allen aktiven Verbindungen zurück.",
+   ""
+  ],
+  "Wi-Fi history report": [
+   "Bericht zum WLAN-Verlauf",
+   "Erstellt einen detaillierten Bericht über Ihre WLAN-Verbindungen und Ausfälle der letzten Tage und öffnet ihn in Ihrem Browser.",
+   "Nur Laptops und PCs mit WLAN."
+  ],
+  "Nearby Wi-Fi networks": [
+   "WLAN-Netzwerke in der Nähe",
+   "Listet die WLAN-Netzwerke in Reichweite mit Signalstärke und Kanal auf. Praktisch, um einen kostenlosen Kanal zu finden.",
+   ""
+  ],
+  "Test if a port is open": [
+   "Testen Sie, ob ein Port geöffnet ist",
+   "Überprüft, ob ein Computer oder Server Verbindungen an einem bestimmten Port akzeptiert, beispielsweise 443 für sichere Websites.",
+   "",
+   "Adresse oder Website",
+   "Portnummer"
+  ],
+  "Quick download speed test": [
+   "Schneller Download-Geschwindigkeitstest",
+   "Lädt eine 25 MB große Testdatei herunter und zeigt Ihnen Ihre ungefähre Download-Geschwindigkeit an.",
+   "Verbraucht etwa 25 MB Daten und kontaktiert speed.cloudflare.com."
+  ],
+  "Network adapter speeds": [
+   "Geschwindigkeiten der Netzwerkadapter",
+   "Listet Ihre Netzwerkadapter mit Status, Verbindungsgeschwindigkeit und MAC-Adresse auf.",
+   ""
+  ],
+  "Restart network adapters": [
+   "Netzwerkadapter neu starten",
+   "Schaltet jeden aktiven Netzwerkadapter aus und wieder ein. Behebt eine Verbindung, die zwar besteht, aber hängen bleibt.",
+   "Ihre Verbindung wird für einige Sekunden unterbrochen."
+  ],
+  "Export saved Wi-Fi networks": [
+   "Exportieren Sie gespeicherte WLAN-Netzwerke",
+   "Speichert jedes WLAN-Profil, einschließlich Passwörter, als Dateien auf Ihrem Desktop. Ein praktisches Backup vor der Neuinstallation von Windows.",
+   "Die Dateien enthalten Ihre WLAN-Passwörter im Klartext. Halten Sie sie privat und löschen Sie sie, wenn Sie fertig sind."
+  ],
+  "Sync the clock": [
+   "Synchronisieren Sie die Uhr",
+   "Fordert einen Internet-Zeitserver auf, die Uhr Ihres PCs zu korrigieren. Behebt Zertifikats- und Anmeldefehler, die durch eine falsche Uhrzeit verursacht wurden.",
+   ""
+  ],
+  "Open the hosts file": [
+   "Öffnen Sie die Hosts-Datei",
+   "Öffnet die Hosts-Datei im Editor. Es ordnet Website-Namen Adressen zu und wird häufig zum Blockieren von Websites verwendet.",
+   "Erstellen Sie zunächst ein Backup. Eine falsche Zeile kann dazu führen, dass Websites nicht mehr erreichbar sind."
+  ],
+  "Back up the hosts file": [
+   "Sichern Sie die Hosts-Datei",
+   "Kopiert die Hosts-Datei auf Ihren Desktop.",
+   ""
+  ],
+  "Show the hosts file": [
+   "Zeigen Sie die Hosts-Datei an",
+   "Druckt hier die Hosts-Datei.",
+   ""
+  ],
+  "Block a website on this PC": [
+   "Blockieren Sie eine Website auf diesem PC",
+   "Fügt die Site zur Hosts-Datei hinzu, sodass sie in keinem Browser auf diesem PC geöffnet werden kann. Gut, um Ablenkungen zu vermeiden.",
+   "Betrifft nur diesen PC. Entfernen Sie es erneut mit „Von mir blockierte Websites entsperren“.",
+   "Zu blockierende Website (zum Beispiel example.com)"
+  ],
+  "Unblock sites I blocked": [
+   "Entsperren Sie Websites, die ich blockiert habe",
+   "Entfernt jede Site, die mit Cmdchest blockiert wurde, aus der Hosts-Datei. Ihre eigenen Linien bleiben unberührt.",
+   ""
+  ],
+  "Fix the Microsoft Store": [
+   "Reparieren Sie den Microsoft Store",
+   "Löscht den Store-Cache. Behebt einen Store, der sich nicht öffnen, laden oder herunterladen lässt.",
+   "Für einen Moment erscheint ein leeres Fenster, dann öffnet sich der Store."
+  ],
+  "Repair Start menu and taskbar": [
+   "Reparieren Sie das Startmenü und die Taskleiste",
+   "Registriert die Apps neu, die das Startmenü, die Taskleiste und die Suche zeichnen. Behebt eine nicht reagierende Startschaltfläche oder eine leere Taskleiste.",
+   "Starten Sie anschließend den PC neu."
+  ],
+  "Rebuild icon and thumbnail cache": [
+   "Symbol- und Miniaturbild-Cache neu erstellen",
+   "Löscht den Symbol- und Miniaturbild-Cache, damit Windows sie neu zeichnet. Behebt leere, falsche oder alte Symbole.",
+   "Die Taskleiste flackert und die Vorschau der Ordner wird zunächst langsam neu dargestellt."
+  ],
+  "Rebuild the search index": [
+   "Erstellen Sie den Suchindex neu",
+   "Löscht den Windows-Suchindex, sodass er von Grund auf neu erstellt wird. Behebt eine Suche, die nichts findet oder viel CPU beansprucht.",
+   "Der Wiederaufbau kann Minuten bis Stunden dauern."
+  ],
+  "Fix Bluetooth": [
+   "Bluetooth reparieren",
+   "Startet die Bluetooth-Dienste neu. Behebt Geräte, die keine Verbindung herstellen oder verschwinden.",
+   "Verbundene Bluetooth-Geräte werden für einen Moment getrennt."
+  ],
+  "Boot into Safe Mode on next restart": [
+   "Booten Sie beim nächsten Neustart im abgesicherten Modus",
+   "Lässt Windows das nächste Mal im abgesicherten Modus starten. Nützlich zum Entfernen hartnäckiger Software oder Treiber.",
+   "Windows startet so lange im abgesicherten Modus, bis Sie „Zurück zum normalen Start“ ausführen."
+  ],
+  "Return to normal startup": [
+   "Kehren Sie zum normalen Start zurück",
+   "Entfernt die Einstellung für den abgesicherten Modus, sodass Windows wieder normal startet.",
+   ""
+  ],
+  "Disk reliability counters": [
+   "Zähler für die Festplattenzuverlässigkeit",
+   "Zeigt Temperatur, Verschleiß und Lese-/Schreibfehler an, die das Laufwerk über sich selbst meldet, wenn es dies unterstützt.",
+   ""
+  ],
+  "Memory (RAM) modules": [
+   "Speichermodule (RAM).",
+   "Zeigt jeden Speicherstick an: Größe, Geschwindigkeit, Hersteller und Steckplatz.",
+   ""
+  ],
+  "Motherboard and BIOS": [
+   "Motherboard und BIOS",
+   "Zeigt das Motherboard-Modell, die BIOS-Version und das BIOS-Datum sowie das PC-Modell an.",
+   ""
+  ],
+  "Performance benchmark (WinSAT)": [
+   "Leistungsbenchmark (WinSAT)",
+   "Führt den integrierten Windows-Benchmark für CPU, Arbeitsspeicher, Festplatte und Grafik aus und zeigt dann die Ergebnisse an.",
+   "Benutzen Sie den PC nicht, während er läuft, um genaue Ergebnisse zu erzielen."
+  ],
+  "Export my app list": [
+   "Meine App-Liste exportieren",
+   "Speichert eine Liste Ihrer installierten Apps auf Ihrem Desktop, sodass Sie sie alle auf einem neuen PC neu installieren können.",
+   "Benötigt den Windows-Paketmanager (Winget)."
+  ],
+  "Install apps from a list": [
+   "Installieren Sie Apps aus einer Liste",
+   "Installiert jede App aus einer Liste, die Sie zuvor mit „Meine App-Liste exportieren“ exportiert haben.",
+   "Installiert viele Apps gleichzeitig.",
+   "Vollständiger Pfad der .json-Liste"
+  ],
+  "Install popular free apps": [
+   "Installieren Sie beliebte kostenlose Apps",
+   "Installiert 7-Zip, VLC, Notepad++, PowerToys und Everything Search, fünf kostenlose Tools, die die meisten Leute am Ende wollen.",
+   "Benötigt Winget und Internet."
+  ],
+  "Install Windows Subsystem for Linux": [
+   "Installieren Sie das Windows-Subsystem für Linux",
+   "Installiert WSL mit Ubuntu, sodass Sie Linux-Befehle in Windows ausführen können.",
+   "Braucht danach einen Neustart."
+  ],
+  "Update Windows Subsystem for Linux": [
+   "Aktualisieren Sie das Windows-Subsystem für Linux",
+   "Aktualisiert die WSL-Komponente auf die neueste Version.",
+   ""
+  ],
+  "Turn on Windows Sandbox": [
+   "Aktivieren Sie die Windows-Sandbox",
+   "Ermöglicht einem Wegwerf-Windows das sichere Testen riskanter Dateien.",
+   "Benötigt Windows Pro oder neuer. Anschließend neu starten."
+  ],
+  "Turn on Hyper-V": [
+   "Aktivieren Sie Hyper-V",
+   "Aktiviert virtuelle Microsoft-Maschinen.",
+   "Benötigt Windows Pro oder neuer. Anschließend neu starten."
+  ],
+  "Turn on .NET Framework 3.5": [
+   "Aktivieren Sie .NET Framework 3.5",
+   "Installiert das alte .NET 3.5, das einige ältere Programme und Spiele noch benötigen.",
+   "Benötigt Internetzugang."
+  ],
+  "Sound control panel": [
+   "Sound-Bedienfeld",
+   "Das klassische Klangfenster: Wiedergabe- und Aufnahmegeräte.",
+   ""
+  ],
+  "Mouse settings": [
+   "Mauseinstellungen",
+   "Das klassische Mausfenster: Tasten, Zeigergeschwindigkeit und Scrollen.",
+   ""
+  ],
+  "Internet options": [
+   "Internetoptionen",
+   "Das klassische Fenster „Internetoptionen“: Proxy, Zertifikate und alte Browsereinstellungen.",
+   ""
+  ],
+  "Local Users and Groups": [
+   "Lokale Benutzer und Gruppen",
+   "Lokale Benutzerkonten erstellen, deaktivieren oder zurücksetzen. Nicht verfügbar unter Windows Home.",
+   ""
+  ],
+  "Local Security Policy": [
+   "Lokale Sicherheitsrichtlinie",
+   "Erweiterte Passwort-, Audit- und Sicherheitsregeln. Nicht verfügbar unter Windows Home.",
+   "Falsche Richtlinien können dazu führen, dass Sie von Funktionen oder Konten ausgeschlossen werden."
+  ],
+  "Windows Firewall (advanced)": [
+   "Windows-Firewall (erweitert)",
+   "Die detaillierte Firewall-Konsole mit ein- und ausgehenden Regeln.",
+   ""
+  ],
+  "Performance Monitor": [
+   "Leistungsmonitor",
+   "Live-Diagramme und Protokolle von CPU-, Speicher-, Festplatten- und Netzwerkzählern.",
+   ""
+  ],
+  "Resource Monitor": [
+   "Ressourcenmonitor",
+   "Sehen Sie, welches Programm gerade CPU, Speicher, Festplatte und Netzwerk beansprucht.",
+   ""
+  ],
+  "Remote Desktop Connection": [
+   "Remotedesktopverbindung",
+   "Stellen Sie über Remotedesktop eine Verbindung zu einem anderen PC her.",
+   ""
+  ],
+  "Automatic sign-in settings": [
+   "Automatische Anmeldeeinstellungen",
+   "Stellen Sie Windows so ein, dass es sich ohne Passwort anmeldet, oder verwalten Sie Benutzerkonten.",
+   "Durch die automatische Anmeldung kann jeder, der über einen PC verfügt, Ihr Konto eröffnen."
+  ],
+  "Malicious Software Removal Tool": [
+   "Tool zum Entfernen bösartiger Software",
+   "Microsofts eigener Malware-Scanner, der mit Windows-Updates geliefert wird.",
+   ""
+  ],
+  "Turn off old SMBv1 file sharing": [
+   "Deaktivieren Sie die alte SMBv1-Dateifreigabe",
+   "Deaktiviert das veraltete SMBv1-Protokoll, das alte Ransomware zur Verbreitung verwendete.",
+   "Sehr alte Geräte wie alte NAS-Boxen oder Scanner stellen möglicherweise keine Verbindung mehr her."
+  ],
+  "Turn on ransomware protection": [
+   "Aktivieren Sie den Ransomware-Schutz",
+   "Aktiviert den kontrollierten Ordnerzugriff, der verhindert, dass unbekannte Programme Ihre Dokumente, Bilder und Ihren Desktop ändern.",
+   "Ein vertrauenswürdiges Programm, das blockiert wird, muss in der Windows-Sicherheit zugelassen werden."
+  ],
+  "Turn off ransomware protection": [
+   "Deaktivieren Sie den Ransomware-Schutz",
+   "Umkehrt: Aktivieren Sie den Ransomware-Schutz.",
+   ""
+  ],
+  "Block potentially unwanted apps": [
+   "Blockieren Sie potenziell unerwünschte Apps",
+   "Bewirkt, dass Defender bei Downloads und Installationen Adware und gebündelte Junk-Software blockiert.",
+   ""
+  ],
+  "Create a Cmdchest shortcut on the Desktop": [
+   "Erstellen Sie eine Cmdchest-Verknüpfung auf dem Desktop",
+   "Fügt ein Cmdchest-Symbol auf Ihrem Desktop ein, das das Tool startet (es fragt selbst nach Administratorrechten).",
+   ""
+  ],
+  "Display": [
+   "Anzeige",
+   "Bildschirmauflösung, Skalierung, Nachtlicht und mehrere Monitore.",
+   ""
+  ],
+  "Sound": [
+   "Ton",
+   "Lautstärke, Ausgabe- und Eingabegeräte.",
+   ""
+  ],
+  "Bluetooth and devices": [
+   "Bluetooth und Geräte",
+   "Koppeln Sie Bluetooth-Geräte, verwalten Sie Drucker, Maus und Touchpad.",
+   ""
+  ],
+  "Default apps": [
+   "Standard-Apps",
+   "Wählen Sie aus, welche App die einzelnen Dateitypen und Links öffnet.",
+   ""
+  ],
+  "Privacy and security": [
+   "Privatsphäre und Sicherheit",
+   "Berechtigungen für Kamera, Mikrofon, Standort und mehr.",
+   ""
+  ],
+  "Accounts": [
+   "Konten",
+   "Ihr Konto, Anmeldeoptionen und andere Benutzer.",
+   ""
+  ],
+  "Date and time": [
+   "Datum und Uhrzeit",
+   "Zeitzone, Uhr und automatische Zeit.",
+   ""
+  ],
+  "Game Mode": [
+   "Spielmodus",
+   "Priorisiert Spiele für ein flüssigeres Spiel.",
+   ""
+  ],
+  "Accessibility": [
+   "Barrierefreiheit",
+   "Textgröße, Lupe, Erzähler, Bildunterschriften und mehr.",
+   ""
+  ],
+  "Power and battery": [
+   "Strom und Batterie",
+   "Sleep-Timer, Batteriesparmodus und Energiemodus.",
+   ""
+  ],
+  "Night light": [
+   "Nachtlicht",
+   "Erwärmt die Bildschirmfarben am Abend.",
+   ""
+  ],
+  "Taskbar settings": [
+   "Taskleisteneinstellungen",
+   "Wählen Sie aus, was in der Taskleiste angezeigt wird und wo sie sich befindet.",
+   ""
+  ],
+  "About this PC": [
+   "Über diesen PC",
+   "Windows-Version, Edition, Gerätename und Spezifikationen.",
+   ""
+  ]
+ }
+}

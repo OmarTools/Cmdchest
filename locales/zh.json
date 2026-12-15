@@ -1,0 +1,1720 @@
+{
+ "code": "zh",
+ "name": "简体中文",
+ "ui": {
+  "show_comm": "显示社区工具",
+  "btn_save": "保存日志",
+  "risk_caution": "注意事项",
+  "mode_launch": "打开应用程序",
+  "more_tip": "更多选择",
+  "st_running": "运行：{0}",
+  "st_opened": "开业：{0}",
+  "menu_copy": "复制命令",
+  "chip_comm": "社区",
+  "bat_none": "您还没有收藏夹。有些工具先点击☆，然后导出。",
+  "bad_time": "请以 HH:mm 形式输入时间，例如 21:30。",
+  "run": "▶ 奔跑",
+  "add_intro": "它保存在这台电脑上并显示在“我的命令”下。",
+  "ready_out": "Cmdchest 已准备就绪。此处显示实时工具的结果。提示：在尝试任何标记为“有风险”的操作之前，创建一个还原点（Windows 修复）。",
+  "custom_desc": "你自己的命令。",
+  "del_confirm": "从命令中删除“{0}”？",
+  "leg_risky": "有风险：可能会破坏 Windows 或丢失数据（始终先询问）",
+  "copied_cmd": "命令已复制到剪贴板",
+  "add_need": "需要名称和命令。",
+  "btn_stop": "■ 停止",
+  "menu_src": "打开项目页面",
+  "admin_cancel": "管理员请求已取消",
+  "copied_out": "输出复制到剪贴板",
+  "app_tag": "一键修复和管理 Windows",
+  "add_desc": "它有什么作用？",
+  "bad_chars": "请删除特殊字符，例如& | < > ^% 和引号。",
+  "confirm_t": "请确认",
+  "log_saved": "日志保存至 {0}",
+  "admin_off": "● 非管理员。在您以管理员权限重新启动之前，大多数修复工具都会失败。",
+  "search_desc": "{0} 个工具在所有类别中匹配“{1}”。",
+  "mode_window": "打开自己的窗口",
+  "st_exit": "⚠ 已完成，退出代码 {0}：{1}",
+  "mode_live": "实时输出",
+  "empty_search": "没有任何内容与该搜索匹配。尝试使用更简单的词，例如“wifi”、“磁盘”或“慢速”。",
+  "comm_src": "社区调整。资料来源：{0}.不是微软制作的。",
+  "add_btn": "＋ 添加我自己的命令",
+  "bat_saved": "已保存：{0}",
+  "dlg_cancel": "取消",
+  "leg_caution": "注意：更改设置或删除临时数据",
+  "risk_safe": "安全",
+  "leg_safe": "安全：仅读取信息或打开工具",
+  "comm_confirm": "这是社区调整。它以 Microsoft 未正式支持的方式改变了 Windows。如果该选项打开，则首先创建一个还原点。",
+  "dlg_ok": "继续",
+  "admin_btn": "以管理员身份重新启动",
+  "search_title": "搜索结果",
+  "confirm_q": "Run it now?",
+  "search_hint": "搜索所有工具（尝试：wifi、慢速、磁盘）",
+  "custom_note": "Your own command.它完全按照您键入的方式运行。",
+  "busy_msg": "另一个工具仍在运行。等待它完成或先按“停止”。",
+  "empty_custom": "这里还什么都没有。 Click \"Add my own command\" in the left bar to create one.",
+  "fill_all": "请填写每个字段。",
+  "dlg_intro": "填写详细信息，然后继续。 {0}",
+  "confirm_chk": "运行更改之前询问",
+  "st_nostart": "无法启动命令",
+  "undo_line": "撤消方式：{0}",
+  "st_window": "在自己的窗口中启动：{0}",
+  "status_ready": "准备好了。选择一个工具并按运行。",
+  "bad_number": "请输入一个整数。",
+  "bad_drive": "请输入单个驱动器号，例如 C。",
+  "admin_on": "● 以管理员身份运行",
+  "add_cmd": "命令",
+  "add_mode": "如何运行它：cmd、ps (PowerShell) 或 window",
+  "fav_tip": "固定到收藏夹",
+  "menu_bat": "另存为 .bat 文件...",
+  "bat_done": "已将 {0} 个工具导出到 {1}",
+  "btn_copyout": "Copy output",
+  "menu_delete": "Delete this command",
+  "empty_fav": "还没有收藏夹。单击任何工具上的 ☆ 将其固定在此处。",
+  "empty_hidden": "社区工具是隐藏的。 Turn on \"Show community tools\" in the left bar to see them.",
+  "open": "打开",
+  "risk_danger": "有风险",
+  "export_btn": "⬇ 将收藏夹导出为 .bat",
+  "add_title": "Add your own command",
+  "rp_chk": "在社区调整之前创建一个还原点",
+  "st_finished": "✔ 完成：{0}",
+  "add_name": "名称",
+  "btn_clear": "清除",
+  "st_stopped": "■ 停止：{0}"
+ },
+ "cats": {
+  "quick": {
+   "t": "快速修复",
+   "d": "从这里开始。 One-click fixes for the most common Windows problems."
+  },
+  "fav": {
+   "t": "收藏夹",
+   "d": "Your pinned tools.单击任何工具上的星号将其固定在此处。您还可以将它们导出为一个 .bat 菜单。"
+  },
+  "all": {
+   "t": "所有工具",
+   "d": "所有内容都在一个列表中。使用搜索框缩小范围。"
+  },
+  "repair": {
+   "t": "Windows repair",
+   "d": "Fix corrupted system files, check the Windows image and inspect boot settings."
+  },
+  "disk": {
+   "t": "磁盘和存储",
+   "d": "Check drives for errors, see free space and find what is eating your storage."
+  },
+  "net": {
+   "t": "网络和互联网",
+   "d": "Diagnose and repair Wi-Fi, DNS and connection problems."
+  },
+  "clean": {
+   "t": "Cleanup and speed",
+   "d": "释放空间并找出导致电脑速度变慢的原因。"
+  },
+  "tweaks": {
+   "t": "Windows tweaks",
+   "d": "Customize Windows: classic right-click menu, taskbar layout, gaming tweaks and power plans. Community tweaks are marked, and every one has an undo."
+  },
+  "upd": {
+   "t": "Windows更新",
+   "d": "检查、检查和修复 Windows 更新。"
+  },
+  "sec": {
+   "t": "安全和隐私",
+   "d": "运行安全检查、扫描恶意软件、检查防火墙和帐户、阻止程序并保护您的隐私。"
+  },
+  "debloat": {
+   "t": "Debloat and privacy",
+   "d": "删除预装的垃圾并关闭遥测、广告、Recall 和 Copilot。社区脚本已标记并且可以隐藏。每个更改都有一个撤消。"
+  },
+  "info": {
+   "t": "System info and health",
+   "d": "查看您拥有哪些硬件、其运行状况如何以及最近出了什么问题。"
+  },
+  "tools": {
+   "t": "Windows tools",
+   "d": "Shortcuts to the built-in admin tools, so you do not have to hunt for them."
+  },
+  "settings": {
+   "t": "Settings shortcuts",
+   "d": "直接进入您最常使用的 Windows 设置页面的快捷方式。"
+  },
+  "ctrl": {
+   "t": "Services and control",
+   "d": "控制服务和程序，并管理您的路径。"
+  },
+  "files": {
+   "t": "Files and folders",
+   "d": "对文件夹进行排序和整理，查找重复文件和旧文件，批量重命名、压缩和备份（甚至按计划）。"
+  },
+  "prod": {
+   "t": "生产力",
+   "d": "一键打开您的工作区、记下笔记、设置计时器并更快地使用日常工具。"
+  },
+  "power": {
+   "t": "Power and session",
+   "d": "关闭、重新启动、睡眠或锁定。其中大多数会关闭您的应用程序，因此请先保存您的工作。"
+  },
+  "apps": {
+   "t": "应用程序（winget）",
+   "d": "使用 Windows 包管理器更新和安装应用程序。"
+  },
+  "custom": {
+   "t": "My commands",
+   "d": "您自己添加的命令。使用左侧栏中的“添加我自己的命令”。"
+  }
+ },
+ "items": {
+  "Full Windows repair": [
+   "Full Windows repair",
+   "分两步修复 Windows：首先修复 Windows 映像，然后修复每个受保护的系统文件。当 Windows 崩溃、应用程序行为异常或功能停止工作时，最好的第一步就是采取行动。",
+   "与互联网连接时效果最佳。保持电脑接通电源，并且在运行时不要将其关闭。"
+  ],
+  "Scan and repair system files (SFC)": [
+   "扫描并修复系统文件（SFC）",
+   "检查每个受保护的 Windows 文件并用干净的副本替换损坏的文件。",
+   ""
+  ],
+  "Verify system files only (SFC)": [
+   "仅验证系统文件 (SFC)",
+   "检查受保护的文件是否损坏，但不进行任何更改。适合快速健康检查。",
+   ""
+  ],
+  "Quick image check (DISM)": [
+   "Quick image check (DISM)",
+   "快速检查 Windows 是否已将其组件存储标记为已损坏。",
+   ""
+  ],
+  "Deep image scan (DISM)": [
+   "Deep image scan (DISM)",
+   "彻底扫描 Windows 组件存储是否有损坏，但不修复任何内容。",
+   ""
+  ],
+  "Repair Windows image (DISM)": [
+   "修复 Windows 映像 (DISM)",
+   "从 Windows 更新下载损坏组件的干净副本并修复映像。当 SFC 无法修复所有问题时运行此命令。",
+   "需要互联网连接。"
+  ],
+  "Analyze component store": [
+   "Analyze component store",
+   "显示 WinSxS 文件夹的实际大小以及是否值得进行清理。",
+   ""
+  ],
+  "Clean up old Windows components": [
+   "清理旧的 Windows 组件",
+   "删除更新留下的过时版本的 Windows 组件，以释放磁盘空间。",
+   ""
+  ],
+  "Deep component cleanup (ResetBase)": [
+   "深度组件清理（ResetBase）",
+   "与上面的清理类似，但删除所有被取代的组件以最大程度地节省空间。",
+   "此后您将无法再卸载已安装的更新。仅当您确实需要空间时才使用它。"
+  ],
+  "Create a restore point": [
+   "创建还原点",
+   "保存 Windows 设置的快照，以便在更改出错时可以回滚。在任何危险之前先做一个。",
+   "Windows 通常每 24 小时允许一个还原点。必须打开系统保护。"
+  ],
+  "Fix printer problems": [
+   "修复打印机问题",
+   "清除卡住的打印队列并重新启动后台打印程序。修复从不打印或阻塞所有其他文档的作业。",
+   "所有等待打印的文档均被取消。"
+  ],
+  "Fix no sound": [
+   "Fix no sound",
+   "重新启动 Windows 音频服务。修复了停止工作的声音或带有红叉的扬声器图标。",
+   "音频播放暂时停止。"
+  ],
+  "Open System Restore": [
+   "打开系统还原",
+   "如果问题出现之前有一个还原点，请将 Windows 回滚到较早的还原点。",
+   ""
+  ],
+  "List restore points": [
+   "列出还原点",
+   "显示此电脑上存在的还原点和卷影副本。",
+   ""
+  ],
+  "Recovery environment status": [
+   "恢复环境状态",
+   "显示是否启用 Windows 恢复环境（蓝色修复菜单）。",
+   ""
+  ],
+  "Show boot configuration": [
+   "Show boot configuration",
+   "列出 Windows 用于启动的启动项。在解决启动问题时很有用。",
+   ""
+  ],
+  "Back up boot configuration": [
+   "备份启动配置",
+   "Saves a copy of the boot configuration to your Desktop, so you can restore it if boot settings are damaged.",
+   "在桌面上创建一个名为 bcd-backup 的文件。"
+  ],
+  "Free space on all drives": [
+   "Free space on all drives",
+   "显示每个驱动器的已用空间和可用空间。",
+   ""
+  ],
+  "Disk health status": [
+   "Disk health status",
+   "询问每个物理磁盘的感觉如何（健康、警告、不健康）。如果您的电脑死机或文件丢失，请检查此项。",
+   ""
+  ],
+  "Scan drive for errors (read-only)": [
+   "扫描驱动器是否有错误（只读）",
+   "在 Windows 继续运行时检查驱动器是否有文件系统错误。一切都没有改变。",
+   "",
+   "Which drive letter? （例如C）"
+  ],
+  "Fix drive errors": [
+   "修复驱动器错误",
+   "查找并修复驱动器上的文件系统错误。如果驱动器正在使用中，Windows 会在下次重新启动时执行此操作。",
+   "当询问安排下次重新启动的检查时，回答 Y。",
+   "Which drive letter? （例如C）"
+  ],
+  "Deep scan for bad sectors": [
+   "深度扫描坏扇区",
+   "Looks for physically damaged areas on the disk and tries to recover readable data.",
+   "可以运行数小时并对出现故障的驱动器施加压力。如果您怀疑驱动器即将失效，请先备份文件。",
+   "哪个驱动器盘符？ （例如C）"
+  ],
+  "Optimize drive (TRIM / defrag)": [
+   "优化驱动器（修剪/碎片整理）",
+   "针对您的驱动器类型运行正确的优化：SSD 的 TRIM、硬盘的碎片整理。",
+   "",
+   "哪个驱动器盘符？ (for example C)"
+  ],
+  "Find the largest files in a folder": [
+   "查找文件夹中最大的文件",
+   "列出文件夹中 20 个最大的文件，以便您可以查看哪些文件正在使用您的空间。",
+   "",
+   "我应该搜索哪个文件夹？"
+  ],
+  "Open Disk Cleanup": [
+   "打开磁盘清理",
+   "用于删除临时文件、缩略图、旧更新等的经典 Windows 工具。",
+   ""
+  ],
+  "Open Disk Management": [
+   "打开磁盘管理",
+   "创建、缩小、格式化或重命名分区。",
+   ""
+  ],
+  "Open Storage settings": [
+   "打开存储设置",
+   "Windows 10/11 存储概述以及用于自动清理的 Storage Sense。",
+   ""
+  ],
+  "Fix internet problems": [
+   "修复互联网问题",
+   "清除 DNS 缓存并重置 Winsock、TCP/IP 和代理设置。修复了大多数“已连接但没有互联网”的问题。",
+   "之后重新启动电脑。您手动设置的自定义 IP 地址或代理设置将被重置。"
+  ],
+  "Show network configuration": [
+   "显示网络配置",
+   "显示每个适配器的 IP 地址、网关、DNS 服务器和 MAC 地址。",
+   ""
+  ],
+  "Show my public IP address": [
+   "显示我的公共 IP 地址",
+   "询问 Web 服务您的互联网连接使用哪个公共 IP 地址。",
+   "联系 api.ipify.org。"
+  ],
+  "Clear DNS cache": [
+   "清除 DNS 缓存",
+   "忘记存储的网站地址，以便 Windows 重新查找它们。当网站无法加载或指向错误位置时提供帮助。",
+   ""
+  ],
+  "Release and renew IP address": [
+   "释放和更新IP地址",
+   "将您的 IP 地址返回给路由器并请求一个新地址。",
+   "您的连接中断了几秒钟。"
+  ],
+  "Reset Winsock and TCP/IP": [
+   "重置 Winsock 和 TCP/IP",
+   "将核心 Windows 网络堆栈重置为其默认值。当恶意软件或 VPN 软件导致互联网出现故障时使用。",
+   "之后重新启动电脑。手动设置的 IP 地址被重置。"
+  ],
+  "Reset proxy settings": [
+   "重置代理设置",
+   "删除可能阻止互联网访问的剩余系统代理。",
+   ""
+  ],
+  "Test connection (ping)": [
+   "测试连接（ping）",
+   "向服务器发送一些测试数据包并显示其是否应答以及应答速度。",
+   "",
+   "哪个地址或网站？"
+  ],
+  "Trace route": [
+   "追踪路线",
+   "显示您和服务器之间的每个跃点。帮助找到连接减慢或停止的位置。",
+   "",
+   "哪个地址或网站？"
+  ],
+  "Look up a DNS name": [
+   "查找 DNS 名称",
+   "检查网站名称解析为哪个 IP 地址。",
+   "",
+   "哪个网站？"
+  ],
+  "Active connections": [
+   "活跃连接数",
+   "列出打开的网络连接以及哪个程序（进程 ID）拥有每个连接。",
+   ""
+  ],
+  "Saved Wi-Fi networks": [
+   "已保存的 Wi-Fi 网络",
+   "列出该电脑之前连接过的每个 Wi-Fi 网络。",
+   ""
+  ],
+  "Show a saved Wi-Fi password": [
+   "显示已保存的 Wi-Fi 密码",
+   "显示您所使用的 Wi-Fi 网络的存储密码。",
+   "密码以纯文本形式显示，因此请确保没有人看到。",
+   "Wi-Fi 网络名称（与列出的完全相同）"
+  ],
+  "Open network settings": [
+   "打开网络设置",
+   "Windows 网络和互联网设置。",
+   ""
+  ],
+  "Open network adapters": [
+   "打开网络适配器",
+   "经典的适配器列表，您可以在其中禁用和重新启用适配器。",
+   ""
+  ],
+  "Clear temporary files": [
+   "清除临时文件",
+   "从您的用户配置文件和 Windows 中删除临时文件。正在使用的文件将被跳过。",
+   "首先关闭您的应用程序，以便减少锁定的文件。"
+  ],
+  "Empty Recycle Bin": [
+   "清空回收站",
+   "永久删除所有驱动器上回收站中的所有内容。",
+   "删除的文件之后无法恢复。"
+  ],
+  "Restart Explorer": [
+   "重新启动资源管理器",
+   "重新启动任务栏和桌面。修复冻结的任务栏、开始菜单或桌面，无需重新启动。",
+   "屏幕闪烁了片刻。"
+  ],
+  "Set up Disk Cleanup profile": [
+   "设置磁盘清理配置文件",
+   "打开磁盘清理，以便您可以勾选应清理的内容。您的选择将保存为配置文件 1。",
+   ""
+  ],
+  "Run saved Disk Cleanup profile": [
+   "运行保存的磁盘清理配置文件",
+   "运行您在“设置磁盘清理配置文件”中选择的清理，不询问任何问题。",
+   "首先运行上面的设置工具。"
+  ],
+  "Apps using the most memory": [
+   "使用内存最多的应用程序",
+   "列出目前使用 RAM 最多的 10 个程序。",
+   ""
+  ],
+  "Apps using the most CPU": [
+   "使用 CPU 最多的应用",
+   "列出使用最多处理器时间的 10 个程序。",
+   ""
+  ],
+  "Programs that start with Windows": [
+   "以 Windows 开头的程序",
+   "列出启动时启动的应用程序。更少的启动应用程序意味着更快的启动速度。",
+   ""
+  ],
+  "Manage startup apps": [
+   "管理启动应用程序",
+   "Windows 设置页面，您可以在其中打开或关闭启动应用程序。",
+   ""
+  ],
+  "Turn hibernation off": [
+   "关闭休眠功能",
+   "删除休眠文件，释放数GB。同时关闭快速启动。",
+   "您将失去休眠和快速启动功能，直到重新打开它。"
+  ],
+  "Turn hibernation on": [
+   "打开休眠功能",
+   "带回休眠和快速启动。",
+   ""
+  ],
+  "Power plan: High performance": [
+   "电源计划：高性能",
+   "切换到保持 CPU 快速运行的计划。在笔记本电脑上使用更多电量。",
+   "一些较新的笔记本电脑不提供此计划。"
+  ],
+  "Power plan: Balanced": [
+   "电源计划：平衡",
+   "切换回平衡速度和电池的默认计划。",
+   ""
+  ],
+  "Fix Windows Update": [
+   "修复 Windows 更新",
+   "停止更新服务，重命名更新缓存文件夹以便 Windows 重建它们，然后重新启动服务。修复卡住或失败的更新。",
+   "之后更新历史记录可能看起来是空的。在再次检查更新之前重新启动。"
+  ],
+  "Open Windows Update": [
+   "打开 Windows 更新",
+   "正常的 Windows 更新页面。",
+   ""
+  ],
+  "Start an update scan": [
+   "开始更新扫描",
+   "要求 Windows 立即查找新更新。",
+   "此命令未记录在案，并且在某些 Windows 版本上不执行任何操作。"
+  ],
+  "Installed updates": [
+   "已安装的更新",
+   "列出 15 个最近安装的更新。",
+   ""
+  ],
+  "Recent update errors": [
+   "最近更新错误",
+   "显示 Windows 更新日志中的最后 20 个事件，这通常会揭示更新失败的原因。",
+   ""
+  ],
+  "Update service status": [
+   "更新服务状态",
+   "检查Windows Update 服务是否正在运行。",
+   ""
+  ],
+  "Update virus definitions": [
+   "更新病毒定义",
+   "下载最新的 Microsoft Defender 签名。",
+   ""
+  ],
+  "Quick virus scan": [
+   "快速病毒扫描",
+   "扫描恶意软件通常隐藏的地方。需要几分钟。",
+   ""
+  ],
+  "Full virus scan": [
+   "全面病毒扫描",
+   "使用 Microsoft Defender 扫描每个驱动器上的每个文件。",
+   "电脑在扫描时可能会感觉速度变慢。"
+  ],
+  "Defender status": [
+   "后卫状态",
+   "显示保护是否开启以及上次更新和扫描的时间。",
+   ""
+  ],
+  "Threats found so far": [
+   "目前发现的威胁",
+   "列出 Defender 过去检测到的威胁。",
+   ""
+  ],
+  "Firewall status": [
+   "防火墙状态",
+   "显示每种网络类型的 Windows 防火墙是否打开。",
+   ""
+  ],
+  "Reset firewall to defaults": [
+   "将防火墙重置为默认值",
+   "删除每个自定义防火墙规则并恢复出厂设置。",
+   "由应用程序、游戏或服务器创建的规则将丢失，并且它们可能会停止工作，直到您再次允许它们。"
+  ],
+  "Disk encryption (BitLocker)": [
+   "磁盘加密 (BitLocker)",
+   "显示哪些驱动器已加密。",
+   ""
+  ],
+  "Windows activation": [
+   "Windows激活",
+   "显示 Windows 是否已激活。",
+   ""
+  ],
+  "User accounts": [
+   "用户帐户",
+   "列出这台电脑上的本地用户帐户。",
+   ""
+  ],
+  "Who is an administrator": [
+   "谁是管理员",
+   "列出具有管理员权限的帐户。任何你不认识的东西都值得仔细观察。",
+   ""
+  ],
+  "Programs listening on the network": [
+   "在网络上监听的程序",
+   "列出等待传入连接的开放端口以及每个端口后面的程序。",
+   ""
+  ],
+  "Open Windows Security": [
+   "打开Windows安全",
+   "Windows 安全应用程序具有病毒防护、防火墙和设备安全功能。",
+   ""
+  ],
+  "PC summary": [
+   "电脑总结",
+   "Windows 版本、处理器、内存、显卡以及 PC 运行的时间。",
+   ""
+  ],
+  "Full system report": [
+   "完整的系统报告",
+   "详细的 Windows 和硬件报告（安装日期、补丁、网卡等）。",
+   ""
+  ],
+  "Battery health report": [
+   "电池健康报告",
+   "在桌面上创建电池报告并将其打开。将设计容量与满充电容量进行比较以查看磨损情况。",
+   "仅限笔记本电脑和平板电脑。"
+  ],
+  "Energy efficiency report": [
+   "能源效率报告",
+   "监视 PC 60 秒并将有关电源问题的报告写入您的桌面。",
+   "让电脑在运行时处于空闲状态。"
+  ],
+  "What keeps the PC awake": [
+   "是什么让电脑保持清醒",
+   "列出阻止电脑进入睡眠状态的应用和驱动程序。",
+   ""
+  ],
+  "What woke the PC up": [
+   "是什么唤醒了电脑",
+   "显示上次将电脑从睡眠状态唤醒的原因。",
+   ""
+  ],
+  "Devices with problems": [
+   "有问题的设备",
+   "列出 Windows 报告为无法正常工作的硬件。",
+   ""
+  ],
+  "Installed drivers": [
+   "安装的驱动程序",
+   "列出此电脑上加载的每个驱动程序。",
+   ""
+  ],
+  "Recent critical errors": [
+   "最近的严重错误",
+   "显示系统日志中的最后 20 个关键事件和错误事件。",
+   ""
+  ],
+  "Installed programs": [
+   "已安装的程序",
+   "列出此电脑上安装的桌面程序。",
+   ""
+  ],
+  "Reliability Monitor": [
+   "可靠性监测仪",
+   "崩溃和故障的时间表，非常适合找出问题何时开始。",
+   ""
+  ],
+  "Memory test (RAM)": [
+   "内存测试（RAM）",
+   "重新启动电脑并测试内存是否有错误。",
+   "Windows 询问是立即重新启动还是稍后重新启动。"
+  ],
+  "System Information": [
+   "系统信息",
+   "经典的详细硬件和软件概述。",
+   ""
+  ],
+  "DirectX / graphics diagnostics": [
+   "DirectX/图形诊断",
+   "显示图形驱动程序和 DirectX 详细信息。",
+   ""
+  ],
+  "Task Manager": [
+   "任务管理器",
+   "查看正在运行的应用程序、CPU、内存和磁盘使用情况，并结束卡住的程序。",
+   ""
+  ],
+  "Services": [
+   "服务",
+   "启动、停止和配置后台服务。",
+   ""
+  ],
+  "Device Manager": [
+   "设备管理器",
+   "更新、禁用或回滚驱动程序。",
+   ""
+  ],
+  "Event Viewer": [
+   "事件查看器",
+   "PC 上发生的所有事情的详细日志。",
+   ""
+  ],
+  "Task Scheduler": [
+   "任务调度程序",
+   "查看和编辑自动运行的任务。",
+   ""
+  ],
+  "Computer Management": [
+   "电脑管理",
+   "将磁盘、用户、服务和共享文件夹集中在一处。",
+   ""
+  ],
+  "Installed apps": [
+   "已安装的应用程序",
+   "卸载或更改程序。",
+   ""
+  ],
+  "Windows features": [
+   "Windows 功能",
+   "打开和关闭可选的 Windows 功能，例如 Hyper-V 或 .NET。",
+   ""
+  ],
+  "Environment variables": [
+   "环境变量",
+   "编辑 PATH 和其他环境变量。",
+   ""
+  ],
+  "Startup folder": [
+   "启动文件夹",
+   "放置在此文件夹中的程序将在您登录 Windows 时启动。",
+   ""
+  ],
+  "Power options": [
+   "电源选项",
+   "睡眠、屏幕和电源按钮设置。",
+   ""
+  ],
+  "System properties": [
+   "系统属性",
+   "计算机名称、远程访问和性能设置。",
+   ""
+  ],
+  "Group Policy Editor": [
+   "组策略编辑器",
+   "高级 Windows 策略。在 Windows Home 上不可用。",
+   "错误的策略可能会锁定功能或设置。"
+  ],
+  "Registry Editor": [
+   "注册表编辑器",
+   "Windows 低级设置数据库。",
+   "错误的更改可能会导致 Windows 停止运行。在更改密钥之前导出它。"
+  ],
+  "Cancel scheduled shutdown": [
+   "取消预定关机",
+   "停止倒计时的关闭或重新启动。",
+   ""
+  ],
+  "Shut down after a delay": [
+   "延迟后关闭",
+   "在您选择的秒数后关闭电脑。用上面的工具取消即可。",
+   "保存您的工作。计时器结束时应用程序将关闭。",
+   "多少秒后关机？ （3600 = 1 小时）"
+  ],
+  "Lock the PC": [
+   "锁定电脑",
+   "立即锁定屏幕。",
+   ""
+  ],
+  "Sign out": [
+   "退出",
+   "退出 Windows 并关闭您的应用程序。",
+   "未保存的工作将会丢失。"
+  ],
+  "Sleep": [
+   "睡眠",
+   "让电脑进入睡眠状态。",
+   ""
+  ],
+  "Restart now": [
+   "立即重新启动",
+   "立即重新启动电脑。",
+   "未保存的工作将会丢失。"
+  ],
+  "Shut down now": [
+   "立即关闭",
+   "立即关闭电脑。",
+   "未保存的工作将会丢失。"
+  ],
+  "Restart into recovery options": [
+   "重新启动进入恢复选项",
+   "重新启动进入带有安全模式、启动修复和系统还原的蓝色菜单。",
+   "强制应用程序关闭。未保存的工作将会丢失。"
+  ],
+  "Restart into BIOS / UEFI": [
+   "重新启动进入 BIOS/UEFI",
+   "在支持它的电脑上直接重新启动进入固件设置。",
+   "未保存的工作将会丢失。"
+  ],
+  "Check for app updates": [
+   "检查应用程序更新",
+   "列出已安装的具有较新版本的应用程序。",
+   "需要 Windows 包管理器 (winget)。"
+  ],
+  "Update all apps": [
+   "更新所有应用程序",
+   "默默地更新 winget 知道的每个应用程序，无需询问。",
+   "打开的应用程序可能会被关闭或跳过。"
+  ],
+  "List installed apps": [
+   "列出已安装的应用程序",
+   "显示 winget 可以在此电脑上看到的每个应用程序。",
+   ""
+  ],
+  "Search for an app": [
+   "搜索应用程序",
+   "按名称搜索 winget 目录。",
+   "",
+   "您在寻找什么应用程序？"
+  ],
+  "Install an app": [
+   "安装应用程序",
+   "通过 ID 从 winget 目录安装应用程序（使用上面的搜索工具查找 ID）。",
+   "",
+   "应用程序 ID（例如 7zip.7zip）"
+  ],
+  "Back up Documents": [
+   "备份文档",
+   "将“文档”文件夹复制到其他位置，例如外部驱动器。现有文件不会被删除。",
+   "结果代码低于 8 表示备份有效。",
+   "备份到哪个文件夹？"
+  ],
+  "Mirror a folder": [
+   "镜像文件夹",
+   "使目标成为源的精确副本，并删除目标中不存在于源中的任何内容。",
+   "此处错误的文件夹可能会删除数据。仔细检查目的地。",
+   "源文件夹",
+   "目标文件夹"
+  ],
+  "Sort Downloads into folders": [
+   "将下载内容排序到文件夹中",
+   "将下载文件夹中的文件移动到图像、文档、视频、音乐、档案和安装程序中。",
+   "文件移动，没有删除任何内容。具有其他扩展名的文件保留在原来的位置。"
+  ],
+  "Check a file hash (SHA-256)": [
+   "检查文件哈希 (SHA-256)",
+   "计算文件指纹，以确认下载的真实性。",
+   "",
+   "文件的完整路径"
+  ],
+  "Open the Downloads folder": [
+   "打开下载文件夹",
+   "打开您的下载文件夹。",
+   ""
+  ],
+  "Size of each subfolder": [
+   "每个子文件夹的大小",
+   "显示每个子文件夹占用的空间，最大的在前。查找驱动器内容的最快方法。",
+   "",
+   "我应该测量哪个文件夹？"
+  ],
+  "Sort a folder by file type": [
+   "按文件类型对文件夹进行排序",
+   "将任何文件夹的文件移动到图像、文档、视频、音乐、档案、安装程序和代码子文件夹中。其他类型的文件保留在原处。",
+   "仅移动直接位于文件夹内的文件。什么都没有被删除。",
+   "我应该排序哪个文件夹？"
+  ],
+  "Sort files into folders by month": [
+   "按月份将文件分类到文件夹中",
+   "将文件夹中的文件分组到按上次更改月份命名的子文件夹中，例如 2026-10。非常适合照片和屏幕截图。",
+   "仅移动直接位于文件夹内的文件。什么都没有被删除。",
+   "我应该排序哪个文件夹？"
+  ],
+  "Archive old files": [
+   "归档旧文件",
+   "将您多日未触及的文件移动到存档子文件夹中，并按年份排序。保持忙碌的文件夹整洁。",
+   "什么都没有被删除。您可以随时将文件移回原处。",
+   "我应该整理哪个文件夹？",
+   "移动超过多少天的文件？"
+  ],
+  "Find duplicate files": [
+   "查找重复文件",
+   "查找完全相同的文件，即使它们的名称不同，并显示它们浪费了多少空间。一切都没有改变。",
+   "",
+   "我应该扫描哪个文件夹？"
+  ],
+  "Move duplicate files aside": [
+   "将重复的文件移到一边",
+   "保留每个重复项的一份副本，并将多余的副本移至 _Duplicates 子文件夹中，以便您可以在删除任何内容之前查看它们。",
+   "什么都没有被删除。额外的副本最终会出现在 _Duplicates 中。",
+   "我应该清理哪个文件夹？"
+  ],
+  "Find files by name": [
+   "按名称查找文件",
+   "搜索文件夹及其中的所有内容以查找包含文本的文件名。显示前 100 个匹配项。",
+   "",
+   "我应该去哪里看？",
+   "文件名的一部分"
+  ],
+  "Find files not used for a long time": [
+   "查找长期未使用的文件",
+   "列出多天未更改的文件，最旧的在前。在清理之前很有用。",
+   "",
+   "我应该检查哪个文件夹？",
+   "多少天没变了？"
+  ],
+  "Count files by type": [
+   "按类型计数文件",
+   "显示文件夹包含的每种类型的文件数量以及每种类型使用的空间量。",
+   "",
+   "我应该数哪个文件夹？"
+  ],
+  "Add a prefix to file names": [
+   "为文件名添加前缀",
+   "将相同的文本放在文件夹中每个文件的名称前面，例如 2026_ 或 Invoice_。",
+   "仅重命名直接位于文件夹内的文件。",
+   "哪个文件夹？",
+   "要在每个名称开头添加的文本"
+  ],
+  "Replace text in file names": [
+   "替换文件名中的文本",
+   "在文件夹中所有文件的名称中查找一段文本并将其交换为其他内容。将替换项留空以删除文本。",
+   "搜索区分大小写。仅重命名直接位于文件夹内的文件。",
+   "哪个文件夹？",
+   "在名称中查找的文字",
+   "替换为（留空以删除）"
+  ],
+  "Create a dated folder": [
+   "创建一个带日期的文件夹",
+   "创建一个以今天的日期命名的文件夹，例如 2026-10-04，然后打开它。日常工作的一个方便的习惯。",
+   "",
+   "应该在哪里创建它？"
+  ],
+  "Create several folders at once": [
+   "一次创建多个文件夹",
+   "从以逗号分隔的名称列表中一次性创建多个文件夹。",
+   "",
+   "在哪个文件夹中创建它们？",
+   "文件夹名称，以逗号分隔"
+  ],
+  "Remove empty folders": [
+   "删除空文件夹",
+   "删除您选择的文件夹下任何位置的所有没有任何内容的文件夹。",
+   "仅删除空文件夹。文件永远不会被触及。",
+   "我应该清理哪个文件夹？"
+  ],
+  "Export a folder tree to a text file": [
+   "将文件夹树导出到文本文件",
+   "将每个文件和子文件夹的列表写入桌面上的folder-tree.txt。",
+   "",
+   "哪个文件夹？"
+  ],
+  "Zip a folder": [
+   "压缩文件夹",
+   "将文件夹压缩为 .zip 文件（名称中包含日期）并将其保存在桌面上。",
+   "",
+   "我应该压缩哪个文件夹？"
+  ],
+  "Unzip a file": [
+   "解压缩文件",
+   "将 .zip 文件解压到您选择的文件夹中。",
+   "目的地中同名的文件将被覆盖。",
+   ".zip 文件的完整路径",
+   "解压到哪个文件夹？"
+  ],
+  "Back up a folder with today's date": [
+   "备份包含今天日期的文件夹",
+   "将文件夹复制到备份位置的新的带日期的子文件夹中，以便每个备份都单独保存。",
+   "为您所做的每次备份使用额外的磁盘空间。",
+   "要备份的文件夹",
+   "备份到哪个文件夹？"
+  ],
+  "Schedule a daily backup": [
+   "安排每日备份",
+   "创建一个 Windows 任务，每天在您选择的时间将文件夹复制到您的备份位置。即使您未登录也可以运行。",
+   "备份中的现有文件会被更新，而不会被删除。确保此时备份驱动器已连接。",
+   "要备份的文件夹",
+   "备份到哪个文件夹？",
+   "什么时间？ （24小时制，比如21:30）"
+  ],
+  "Show the scheduled backup": [
+   "显示计划的备份",
+   "显示每日备份任务，包括下次运行时间以及上次运行是否有效。",
+   ""
+  ],
+  "Remove the scheduled backup": [
+   "删除计划备份",
+   "删除每日备份任务。您的备份文件保留在原处。",
+   ""
+  ],
+  "Show file extensions and hidden files": [
+   "显示文件扩展名和隐藏文件",
+   "使资源管理器显示真实的文件结尾（例如 .pdf 或 .exe）以及隐藏文件。帮助您发现虚假文件，例如invoice.pdf.exe。",
+   "任务栏闪烁了一会儿。"
+  ],
+  "Hide hidden files again": [
+   "再次隐藏隐藏文件",
+   "返回到资源管理器的默认设置并隐藏系统和隐藏文件。文件扩展名保持可见。",
+   "任务栏闪烁了一会儿。"
+  ],
+  "Open my workspace": [
+   "打开我的工作区",
+   "一次性打开您列出的所有应用程序、文件夹和网站。将其另存为 .bat 文件，双击即可开始您的工作日。",
+   "用分号分隔项目。网站需要完整地址，例如 https://example.com",
+   "应用程序、文件夹或网站，以 ; 分隔"
+  ],
+  "Add a quick note": [
+   "添加快速注释",
+   "将一行包含日期和时间的内容添加到桌面上的 Quick-Notes.txt。",
+   "",
+   "你的笔记"
+  ],
+  "Open my quick notes": [
+   "打开我的快速笔记",
+   "从桌面打开 Quick-Notes.txt 文件。",
+   ""
+  ],
+  "Remind me in a few minutes": [
+   "几分钟后提醒我",
+   "启动安静计时器并在时间到时显示消息框。同时您可以继续使用 Cmdchest。",
+   "",
+   "多少分钟后提醒我？"
+  ],
+  "Keep the PC awake": [
+   "保持电脑唤醒",
+   "在设定的时间内阻止屏幕锁定和电脑休眠，例如在长时间下载或演示期间。关闭窗口以阻止它。",
+   "在自己的窗口中运行。关闭该窗口以使电脑再次进入睡眠状态。",
+   "使电脑保持唤醒状态多少分钟？"
+  ],
+  "Copy the current date and time": [
+   "复制当前日期和时间",
+   "将日期和时间（例如 2026-10-04 14:30）复制到剪贴板，以便您可以将其粘贴到任何地方。",
+   ""
+  ],
+  "Switch Windows to dark mode": [
+   "将 Windows 切换为深色模式",
+   "打开 Windows 和应用程序的深色主题。晚上眼睛更容易受伤。",
+   ""
+  ],
+  "Switch Windows to light mode": [
+   "将 Windows 切换至灯光模式",
+   "重新打开 Windows 和应用程序的浅色主题。",
+   ""
+  ],
+  "Snipping Tool": [
+   "截图工具",
+   "截取一个区域、一个窗口或整个屏幕的屏幕截图。",
+   ""
+  ],
+  "Calculator": [
+   "计算器",
+   "打开 Windows 计算器。",
+   ""
+  ],
+  "Notepad": [
+   "记事本",
+   "打开一个空白文本文件以进行快速注释。",
+   ""
+  ],
+  "Clipboard history settings": [
+   "剪贴板历史设置",
+   "打开剪贴板历史记录，然后按 Windows + V 粘贴您最近复制的任何内容。",
+   ""
+  ],
+  "All Windows settings in one folder": [
+   "所有 Windows 设置都位于一个文件夹中",
+   "打开隐藏的“上帝模式”文件夹，其中在一个可搜索的位置列出了每个 Windows 设置。",
+   ""
+  ],
+  "Open Documents": [
+   "打开文件",
+   "打开您的文档文件夹。",
+   ""
+  ],
+  "Open Desktop": [
+   "打开桌面",
+   "打开您的桌面文件夹。",
+   ""
+  ],
+  "Open the Temp folder": [
+   "打开临时文件夹",
+   "打开程序保存临时文件的文件夹。",
+   ""
+  ],
+  "Security checkup": [
+   "安全检查",
+   "一次性检查最重要的保护：病毒防护、防火墙、UAC、远程桌面、来宾帐户、加密和更新期限。每行都标记为“OK”或值得一看。",
+   "只读取设置。一切都没有改变。"
+  ],
+  "Scheduled tasks to review": [
+   "待审核的计划任务",
+   "列出非 Microsoft 的自动任务。恶意软件经常隐藏在这里，因此任何您不认识的东西都值得一看。",
+   ""
+  ],
+  "Recent failed sign-ins": [
+   "最近登录失败",
+   "显示最近 20 次有人在此电脑上输入错误密码的情况，以及帐户名及其来源。",
+   ""
+  ],
+  "Defender exclusions": [
+   "后卫除外",
+   "显示 Windows Defender 被告知要忽略的文件夹、文件类型和程序。恶意软件有时会自行添加到此处。",
+   ""
+  ],
+  "Turn on virus protection": [
+   "开启病毒防护",
+   "重新打开 Windows Defender 实时保护。",
+   "如果其他防病毒软件或公司策略管理保护，则不会执行任何操作。"
+  ],
+  "Turn on the firewall": [
+   "打开防火墙",
+   "为所有网络类型打开 Windows 防火墙。",
+   ""
+  ],
+  "Scan a file or folder for viruses": [
+   "扫描文件或文件夹是否有病毒",
+   "要求 Windows Defender 扫描一个文件或文件夹，例如您不确定的下载内容。",
+   "",
+   "文件或文件夹的完整路径"
+  ],
+  "Check a file's digital signature": [
+   "检查文件的数字签名",
+   "显示程序是否由已知发布者签名以及签名后是否未更改。",
+   "状态有效表示签名完好无损。 NotSigned 对于小型工具来说很常见，并且不能证明危险。",
+   "文件的完整路径"
+  ],
+  "Block a program from the internet": [
+   "阻止互联网上的程序",
+   "添加一条防火墙规则，阻止一个程序向外发送数据。",
+   "如果需要互联网，该程序可能会停止正常工作。",
+   "程序的完整路径 (.exe)"
+  ],
+  "List programs I blocked": [
+   "列出我阻止的程序",
+   "显示使用上述工具阻止的程序。",
+   ""
+  ],
+  "Unblock all programs I blocked": [
+   "取消阻止我阻止的所有程序",
+   "删除使用 Cmdchest 创建的所有防火墙块。",
+   ""
+  ],
+  "Turn off Remote Desktop": [
+   "关闭远程桌面",
+   "阻止其他计算机通过远程桌面连接到此电脑。如果您从不使用它，则更安全。",
+   ""
+  ],
+  "Generate a strong password": [
+   "生成强密码",
+   "创建一个难以猜测的随机密码并将其复制到剪贴板。诸如 0 和 O 之类的令人困惑的字符被省略。",
+   "立即将其粘贴到您的密码管理器中。它没有保存在任何地方。",
+   "有多少个字符？ （至少8个）"
+  ],
+  "Clear the clipboard": [
+   "清除剪贴板",
+   "擦除您上次复制的所有内容，例如密码。",
+   ""
+  ],
+  "Clear the recent files list": [
+   "清除最近的文件列表",
+   "删除 Windows 为您的帐户保留的最近打开的文件列表。",
+   ""
+  ],
+  "Wipe free space on a drive": [
+   "擦除驱动器上的可用空间",
+   "覆盖驱动器的空白空间，以便您之前删除的文件无法再恢复。您的普通文件不会受到影响。",
+   "在大驱动器上需要很长时间，同时会降低电脑速度。此后，已删除的文件将无法恢复。",
+   "哪个驱动器盘符？ （例如C）"
+  ],
+  "List preinstalled apps": [
+   "列出预安装的应用程序",
+   "列出为您的帐户安装的应用商店应用程序及其确切名称。在移除任何东西之前使用它。",
+   ""
+  ],
+  "Remove promo and sponsored apps": [
+   "删除促销和赞助应用程序",
+   "删除 Windows 作为广告安装的游戏、社交和流媒体应用程序（Candy Crush、TikTok、Facebook、Netflix 等）。",
+   "仅更改您自己的帐户。您可以从 Microsoft Store 取回其中任何一个。"
+  ],
+  "Remove rarely used Microsoft apps": [
+   "删除很少使用的 Microsoft 应用程序",
+   "删除大多数人从未打开过的 Microsoft 应用程序：新闻、天气、提示、Office 中心、纸牌、反馈中心、地图、Skype、3D 工具、Clipchamp 和 Teams（个人）。",
+   "仅更改您自己的帐户。照片、计算器、记事本、画图、商店和 Xbox 均被保留。"
+  ],
+  "Remove one app by name": [
+   "按名称删除一个应用程序",
+   "删除名称中包含您的文本的每个已安装的应用商店应用程序，例如 Weather 或 Clipchamp。",
+   "首先使用列出预安装的应用程序检查名称。一段简短的文字可以匹配多个应用程序。",
+   "应用程序名称的一部分（例如 Clipchamp）"
+  ],
+  "Reinstall built-in apps": [
+   "重新安装内置应用程序",
+   "为每个用户重新注册 Windows 应用程序。带回已删除的应用程序，并经常修复损坏的“开始”菜单、“设置”或“商店”。",
+   "红色错误文本在这里是正常的。有些包根本无法再次注册。"
+  ],
+  "Uninstall OneDrive": [
+   "卸载 OneDrive",
+   "删除 OneDrive 应用。已下载到 OneDrive 文件夹中的文件保留在此电脑上。",
+   "仅存在于云中的文件不在这台电脑上。确保所有内容都已完成同步并且首先可以离线使用。"
+  ],
+  "Install OneDrive again": [
+   "再次安装 OneDrive",
+   "从 Windows 包管理器安装当前的 OneDrive。",
+   "需要 Windows 包管理器 (winget) 和互联网。"
+  ],
+  "Turn down telemetry": [
+   "关闭遥测",
+   "停止连接用户体验 (DiagTrack) 服务、降低诊断数据策略并禁用 Microsoft 数据收集计划任务。",
+   "Windows Home 和 Pro 始终保留最少的所需诊断数据。这不能完全删除它。"
+  ],
+  "Restore telemetry defaults": [
+   "恢复遥测默认值",
+   "反转关闭遥测：服务、策略和计划任务恢复为 Windows 默认值。",
+   ""
+  ],
+  "Turn off ads and suggestions": [
+   "关闭广告和建议",
+   "停止“开始”、“设置”和锁定屏幕中的推广应用程序和建议、静默应用程序安装以及广告 ID。",
+   "适用于您的帐户。注销并重新登录以查看所有更改。"
+  ],
+  "Restore ads and suggestions": [
+   "恢复广告和建议",
+   "反向关闭广告和建议。",
+   ""
+  ],
+  "Turn off activity history": [
+   "关闭活动历史记录",
+   "阻止 Windows 记录和上传您使用的应用程序、文件和网站（时间轴和活动源）。",
+   ""
+  ],
+  "Restore activity history": [
+   "恢复活动历史记录",
+   "反转 关闭活动历史记录。",
+   ""
+  ],
+  "Turn off Bing web results in Start": [
+   "在“开始”中关闭 Bing 网络结果",
+   "将“开始”和 Windows 搜索保持在本地：没有 Web 结果，没有 Bing 建议。",
+   "资源管理器重新启动时任务栏会闪烁。"
+  ],
+  "Restore Bing web results in Start": [
+   "在“开始”中恢复 Bing 网络结果",
+   "反转 在“开始”中关闭 Bing 网络结果。",
+   ""
+  ],
+  "Turn off Windows Recall": [
+   "关闭 Windows 调用",
+   "阻止 Windows Recall 保存屏幕快照：设置策略并关闭 Recall 功能。",
+   "仅存在于 Windows 11 24H2 或更高版本上。召回未知的错误仅意味着您的电脑没有它。"
+  ],
+  "Bring Windows Recall back": [
+   "恢复 Windows 召回",
+   "反转 关闭 Windows 调用。",
+   ""
+  ],
+  "Turn off Microsoft Copilot": [
+   "关闭 Microsoft Copilot",
+   "设置关闭 Copilot 并从您的帐户中删除 Copilot 应用程序的策略。",
+   "Microsoft 会不时更改 Copilot 的工作方式，因此在非常新的版本中，其中部分内容可能没有效果。"
+  ],
+  "Bring Microsoft Copilot back": [
+   "让 Microsoft Copilot 回归",
+   "反向 关闭 Microsoft Copilot。该应用程序本身来自 Microsoft Store。",
+   ""
+  ],
+  "Turn off Widgets": [
+   "关闭小部件",
+   "关闭小部件面板及其新闻源，这也会停止其后台进程。",
+   "重新启动 Windows 以使更改应用到所有地方。"
+  ],
+  "Turn Widgets back on": [
+   "重新打开小部件",
+   "反转关闭小部件。",
+   ""
+  ],
+  "Turn off Game Bar recording": [
+   "关闭游戏栏录制",
+   "关闭后台游戏录制和捕获叠加。可以减少某些游戏中的卡顿。",
+   "您的 Xbox 游戏栏快捷方式 (Windows + G) 可能会停止工作。"
+  ],
+  "Turn Game Bar recording back on": [
+   "重新打开游戏栏录制",
+   "反向关闭游戏栏录制。",
+   ""
+  ],
+  "Stop sharing updates with other PCs": [
+   "停止与其他电脑共享更新",
+   "关闭点对点更新共享（传递优化），以便您的电脑不再通过 Internet 连接将 Windows 更新上传给陌生人。",
+   ""
+  ],
+  "Allow update sharing again": [
+   "再次允许更新共享",
+   "反转 停止与其他电脑共享更新。",
+   ""
+  ],
+  "Privacy essentials (all in one)": [
+   "隐私要点（合而为一）",
+   "同时应用五项隐私调整：遥测、无广告和建议、无活动历史记录、“开始”中无 Bing、无更新共享。",
+   "Windows 中没有删除任何内容。每个调整都有自己的撤消，“恢复”下面的所有内容会反转所有五个调整。"
+  ],
+  "Restore privacy defaults": [
+   "恢复隐私默认设置",
+   "一次性逆转隐私要素（全部）。",
+   ""
+  ],
+  "Classic right-click menu (Windows 11)": [
+   "经典右键菜单 (Windows 11)",
+   "立即显示完整的旧式上下文菜单，无需额外的“显示更多选项”单击。",
+   "仅限 Windows 11。资源管理器重新启动时任务栏会闪烁。"
+  ],
+  "Modern right-click menu (Windows 11)": [
+   "现代右键菜单 (Windows 11)",
+   "反转经典右键菜单：回到简短的 Windows 11 菜单。",
+   ""
+  ],
+  "Taskbar icons on the left": [
+   "左侧任务栏图标",
+   "将“开始”按钮和任务栏图标移至左侧边缘，如 Windows 10。",
+   "仅限 Windows 11。"
+  ],
+  "Taskbar icons in the center": [
+   "任务栏图标位于中央",
+   "反转左侧的任务栏图标。",
+   ""
+  ],
+  "Clean up the taskbar": [
+   "清理任务栏",
+   "隐藏搜索框和任务视图按钮以释放任务栏空间。",
+   "您仍然可以通过按 Windows 键并键入来进行搜索。"
+  ],
+  "Show Search and Task View again": [
+   "再次显示搜索和任务视图",
+   "反转 清理任务栏。",
+   ""
+  ],
+  "Explorer opens to This PC": [
+   "资源管理器打开此电脑",
+   "使文件资源管理器在此电脑（您的驱动器）而不是主屏幕上启动。",
+   ""
+  ],
+  "Explorer opens to Home": [
+   "资源管理器打开主页",
+   "反转资源管理器打开此电脑。",
+   ""
+  ],
+  "Turn off transparency effects": [
+   "关闭透明效果",
+   "关闭“开始”、任务栏和窗口上的透明模糊。在较弱的图形上速度稍快一些。",
+   ""
+  ],
+  "Turn transparency effects back on": [
+   "重新打开透明度效果",
+   "反转 关闭透明效果。",
+   ""
+  ],
+  "Stop the Sticky Keys popup": [
+   "停止粘滞键弹出窗口",
+   "停止按 Shift 五次时出现的“粘滞键”弹出窗口，这是游戏中常见的烦恼。",
+   "退出并重新登录即可申请。"
+  ],
+  "Restore the Sticky Keys shortcut": [
+   "恢复粘滞键快捷方式",
+   "反转 停止粘滞键弹出窗口。",
+   ""
+  ],
+  "Turn off mouse acceleration": [
+   "关闭鼠标加速",
+   "关闭“增强指针精度”，这样无论您滑动的速度有多快，光标都会移动相同的距离。流行于游戏和设计。",
+   "退出并重新登录即可申请。"
+  ],
+  "Turn mouse acceleration back on": [
+   "重新打开鼠标加速",
+   "反向 关闭鼠标加速。",
+   ""
+  ],
+  "Turn off Fast Startup": [
+   "关闭快速启动",
+   "使关闭成为真正的关闭。修复了关闭后的奇怪问题、永远无法完成的更新以及双启动问题。",
+   "冷启动可能会慢几秒钟。"
+  ],
+  "Turn Fast Startup back on": [
+   "重新打开快速启动",
+   "反向关闭快速启动。",
+   ""
+  ],
+  "Allow very long file paths": [
+   "允许很长的文件路径",
+   "解除了支持它的应用程序的旧 260 个字符路径限制。对开发人员和深层文件夹树很有帮助。",
+   "由微软记录。应用程序必须选择加入才能受益。"
+  ],
+  "Go back to short file paths": [
+   "返回短文件路径",
+   "反向 允许很长的文件路径。",
+   ""
+  ],
+  "Enable Ultimate Performance power plan": [
+   "启用终极性能电源计划",
+   "添加隐藏的终极性能计划并切换到它。它使 CPU 保持全速运行并减少微延迟。",
+   "使用更多的电力和热量。某些笔记本电脑不提供。返回电源计划：平衡。"
+  ],
+  "Restart a service": [
+   "重启一个服务",
+   "停止和启动 Windows 服务。针对停止工作的功能的经典修复。",
+   "依赖于该服务的程序可能会暂停一会儿。",
+   "服务名称（例如 Spooler、wuauserv、bthserv）"
+  ],
+  "Stop a service": [
+   "停止服务",
+   "停止正在运行的 Windows 服务，直到它再次启动或电脑重新启动。",
+   "停止系统服务可能会破坏功能。使用列出正在运行的服务来检查名称。",
+   "服务名称（例如 Spooler、wuauserv、bthserv）"
+  ],
+  "Start a service": [
+   "启动服务",
+   "启动已停止的 Windows 服务。",
+   "",
+   "服务名称（例如 Spooler、wuauserv、bthserv）"
+  ],
+  "Disable a service": [
+   "禁用服务",
+   "停止服务并阻止其从 Windows 启动。用它来阻止你不需要的东西运行。",
+   "禁用错误的服务可能会阻止 Windows 功能运行。记下该名称，以便您可以在“服务”中将其设置回“自动”。",
+   "服务名称（例如 Spooler、wuauserv、bthserv）"
+  ],
+  "List running services": [
+   "列出正在运行的服务",
+   "列出当前正在运行的服务。",
+   ""
+  ],
+  "End a program by name": [
+   "按名称结束程序",
+   "强制关闭程序的每个正在运行的副本，例如冻结的程序副本。",
+   "该程序中未保存的工作将丢失。",
+   "程序文件名（例如notepad.exe）"
+  ],
+  "End programs that are not responding": [
+   "结束没有响应的程序",
+   "强制关闭 Windows 标记为不响应的每个程序。",
+   "这些程序中未保存的工作将会丢失。"
+  ],
+  "Run a scheduled task now": [
+   "立即运行计划任务",
+   "立即启动 Windows 计划任务之一，例如每日备份。",
+   "使用任务计划程序中的确切任务名称。",
+   "任务名称（例如 Cmdchest 每日备份）"
+  ],
+  "Show the PATH entries": [
+   "显示 PATH 条目",
+   "显示 PATH 中的每个文件夹，每行一个。当找不到命令时很有用。",
+   ""
+  ],
+  "Add a folder to my PATH": [
+   "将文件夹添加到我的 PATH",
+   "将文件夹添加到您帐户的路径中，以便您可以从任何终端窗口运行其程序。",
+   "只影响您的帐户。之后打开一个新终端。",
+   "要添加的文件夹"
+  ],
+  "Use Cloudflare DNS (1.1.1.1)": [
+   "使用 Cloudflare DNS (1.1.1.1)",
+   "将您的活动连接切换到 Cloudflare DNS。通常比提供商的 DNS 更快、更私密。",
+   "返回使用自动 DNS。"
+  ],
+  "Use Google DNS (8.8.8.8)": [
+   "使用谷歌 DNS (8.8.8.8)",
+   "将您的活动连接切换到 Google 公共 DNS。",
+   "返回使用自动 DNS。"
+  ],
+  "Use Quad9 DNS (9.9.9.9)": [
+   "使用 Quad9 DNS (9.9.9.9)",
+   "将您的活动连接切换到 Quad9，这会阻止已知的恶意站点。",
+   "返回使用自动 DNS。"
+  ],
+  "Use automatic DNS": [
+   "使用自动 DNS",
+   "将所有活动连接上的 DNS 控制权交还给您的路由器或提供商。",
+   ""
+  ],
+  "Wi-Fi history report": [
+   "Wi-Fi 历史报告",
+   "构建过去几天 Wi-Fi 连接和故障的详细报告，并在浏览器中打开它。",
+   "仅支持 Wi-Fi 的笔记本电脑和个人电脑。"
+  ],
+  "Nearby Wi-Fi networks": [
+   "附近的 Wi-Fi 网络",
+   "列出范围内的 Wi-Fi 网络以及信号强度和信道。方便查找免费频道。",
+   ""
+  ],
+  "Test if a port is open": [
+   "测试端口是否打开",
+   "检查计算机或服务器是否接受特定端口上的连接，例如安全网站的 443。",
+   "",
+   "地址或网站",
+   "端口号"
+  ],
+  "Quick download speed test": [
+   "快速下载速度测试",
+   "下载 25 MB 的测试文件并告诉您大概的下载速度。",
+   "使用约 25 MB 的数据和联系人 speed.cloudflare.com。"
+  ],
+  "Network adapter speeds": [
+   "网络适配器速度",
+   "列出您的网络适配器及其状态、链接速度和 MAC 地址。",
+   ""
+  ],
+  "Restart network adapters": [
+   "重新启动网络适配器",
+   "关闭并再次打开每个活动网络适配器。修复已启动但卡住的连接。",
+   "您的连接中断了几秒钟。"
+  ],
+  "Export saved Wi-Fi networks": [
+   "导出保存的 Wi-Fi 网络",
+   "将每个 Wi-Fi 配置文件（包括密码）保存为桌面上的文件。重新安装 Windows 之前的便捷备份。",
+   "这些文件包含您的纯文本 Wi-Fi 密码。将它们保密并在完成后将其删除。"
+  ],
+  "Sync the clock": [
+   "同步时钟",
+   "要求互联网时间服务器纠正您的电脑时钟。修复了由于时间错误导致的证书和登录错误。",
+   ""
+  ],
+  "Open the hosts file": [
+   "打开主机文件",
+   "在记事本中打开主机文件。它将网站名称映射到地址，通常用于阻止网站。",
+   "先备份一下。错误的线路可能会导致网站无法访问。"
+  ],
+  "Back up the hosts file": [
+   "备份主机文件",
+   "将主机文件复制到桌面。",
+   ""
+  ],
+  "Show the hosts file": [
+   "显示主机文件",
+   "在此处打印主机文件。",
+   ""
+  ],
+  "Block a website on this PC": [
+   "阻止这台电脑上的网站",
+   "将站点添加到主机文件中，以便无法在此电脑上的任何浏览器中打开它。适合减少干扰。",
+   "只影响这台电脑。使用取消阻止我阻止的网站再次将其删除。",
+   "要阻止的网站（例如 example.com）"
+  ],
+  "Unblock sites I blocked": [
+   "取消阻止我阻止的网站",
+   "从主机文件中删除用 Cmdchest 阻止的每个站点。你自己的线路保持不变。",
+   ""
+  ],
+  "Fix the Microsoft Store": [
+   "修复微软商店",
+   "清除商店缓存。修复了无法打开、加载或下载的商店。",
+   "一个空白窗口出现片刻，然后商店打开。"
+  ],
+  "Repair Start menu and taskbar": [
+   "修复开始菜单和任务栏",
+   "重新注册绘制“开始”菜单、任务栏和搜索的应用程序。修复了无响应的“开始”按钮或空白任务栏。",
+   "之后重新启动电脑。"
+  ],
+  "Rebuild icon and thumbnail cache": [
+   "重建图标和缩略图缓存",
+   "删除图标和缩略图缓存，以便 Windows 重新绘制它们。修复空白、错误或旧图标。",
+   "任务栏闪烁，文件夹一开始缓慢地重新绘制预览。"
+  ],
+  "Rebuild the search index": [
+   "重建搜索索引",
+   "删除 Windows 搜索索引，以便从头开始重建。修复了找不到任何内容或占用大量 CPU 的搜索。",
+   "重建可能需要几分钟到几小时。"
+  ],
+  "Fix Bluetooth": [
+   "修复蓝牙",
+   "重新启动蓝牙服务。修复无法连接或消失的设备。",
+   "连接的蓝牙设备暂时断开连接。"
+  ],
+  "Boot into Safe Mode on next restart": [
+   "下次重新启动时启动至安全模式",
+   "使 Windows 下次以安全模式启动。对于删除顽固的软件或驱动程序很有用。",
+   "Windows 会一直启动到安全模式，直到您运行“返回正常启动”。"
+  ],
+  "Return to normal startup": [
+   "返回正常启动",
+   "删除安全模式设置，以便 Windows 再次正常启动。",
+   ""
+  ],
+  "Disk reliability counters": [
+   "磁盘可靠性计数器",
+   "显示驱动器在支持时报告的温度、磨损和读/写错误。",
+   ""
+  ],
+  "Memory (RAM) modules": [
+   "内存 (RAM) 模块",
+   "显示每个记忆棒：尺寸、速度、制造商和插槽。",
+   ""
+  ],
+  "Motherboard and BIOS": [
+   "主板和BIOS",
+   "显示主板型号、BIOS 版本和日期以及 PC 型号。",
+   ""
+  ],
+  "Performance benchmark (WinSAT)": [
+   "性能基准 (WinSAT)",
+   "运行 CPU、内存、磁盘和显卡的内置 Windows 基准测试，然后显示分数。",
+   "为了获得准确的分数，请勿在运行时使用电脑。"
+  ],
+  "Export my app list": [
+   "导出我的应用程序列表",
+   "将已安装应用程序的列表保存到桌面，以便您可以在新电脑上重新安装它们。",
+   "需要 Windows 包管理器 (winget)。"
+  ],
+  "Install apps from a list": [
+   "从列表中安装应用程序",
+   "安装您之前使用导出我的应用程序列表导出的列表中的每个应用程序。",
+   "一次安装许多应用程序。",
+   ".json 列表的完整路径"
+  ],
+  "Install popular free apps": [
+   "安装流行的免费应用程序",
+   "安装 7-Zip、VLC、Notepad++、PowerToys 和 Everything search，这是大多数人最终想要的五种免费工具。",
+   "需要 winget 和互联网。"
+  ],
+  "Install Windows Subsystem for Linux": [
+   "安装适用于 Linux 的 Windows 子系统",
+   "使用 Ubuntu 安装 WSL，以便您可以在 Windows 中运行 Linux 命令。",
+   "之后需要重新启动。"
+  ],
+  "Update Windows Subsystem for Linux": [
+   "更新适用于 Linux 的 Windows 子系统",
+   "将 WSL 组件更新到最新版本。",
+   ""
+  ],
+  "Turn on Windows Sandbox": [
+   "打开 Windows 沙箱",
+   "使一次性 Windows 能够安全地测试有风险的文件。",
+   "需要 Windows Pro 或更高版本。之后重新启动。"
+  ],
+  "Turn on Hyper-V": [
+   "打开 Hyper-V",
+   "启用 Microsoft 虚拟机。",
+   "需要 Windows Pro 或更高版本。之后重新启动。"
+  ],
+  "Turn on .NET Framework 3.5": [
+   "打开.NET Framework 3.5",
+   "安装一些旧程序和游戏仍然需要的旧 .NET 3.5。",
+   "需要互联网接入。"
+  ],
+  "Sound control panel": [
+   "声音控制面板",
+   "经典声音窗口：播放和录音设备。",
+   ""
+  ],
+  "Mouse settings": [
+   "鼠标设置",
+   "经典的鼠标窗口：按钮、指针速度和滚动。",
+   ""
+  ],
+  "Internet options": [
+   "互联网选项",
+   "经典的“Internet 选项”窗口：代理、证书和旧浏览器设置。",
+   ""
+  ],
+  "Local Users and Groups": [
+   "本地用户和组",
+   "创建、禁用或重置本地用户帐户。在 Windows Home 上不可用。",
+   ""
+  ],
+  "Local Security Policy": [
+   "本地安全策略",
+   "高级密码、审核和安全规则。在 Windows Home 上不可用。",
+   "错误的政策可能会导致您无法使用功能或帐户。"
+  ],
+  "Windows Firewall (advanced)": [
+   "Windows 防火墙（高级）",
+   "带有入站和出站规则的详细防火墙控制台。",
+   ""
+  ],
+  "Performance Monitor": [
+   "性能监视器",
+   "CPU、内存、磁盘和网络计数器的实时图表和日志。",
+   ""
+  ],
+  "Resource Monitor": [
+   "资源监控器",
+   "查看当前哪个程序使用 CPU、内存、磁盘和网络。",
+   ""
+  ],
+  "Remote Desktop Connection": [
+   "远程桌面连接",
+   "使用远程桌面连接到另一台电脑。",
+   ""
+  ],
+  "Automatic sign-in settings": [
+   "自动登录设置",
+   "将 Windows 设置为无需密码即可登录，或管理用户帐户。",
+   "自动登录让任何拥有 PC 的人都可以打开您的帐户。"
+  ],
+  "Malicious Software Removal Tool": [
+   "恶意软件删除工具",
+   "Microsoft 自己的恶意软件扫描程序随 Windows 更新一起提供。",
+   ""
+  ],
+  "Turn off old SMBv1 file sharing": [
+   "关闭旧的 SMBv1 文件共享",
+   "禁用旧勒索软件用来传播的过时 SMBv1 协议。",
+   "非常旧的设备，例如古老的 NAS 盒或扫描仪，可能会停止连接。"
+  ],
+  "Turn on ransomware protection": [
+   "开启勒索软件防护",
+   "打开受控文件夹访问，阻止未知程序更改您的文档、图片和桌面。",
+   "被阻止的受信任程序必须在 Windows 安全中得到允许。"
+  ],
+  "Turn off ransomware protection": [
+   "关闭勒索软件保护",
+   "反向打开勒索软件防护。",
+   ""
+  ],
+  "Block potentially unwanted apps": [
+   "阻止可能不需要的应用程序",
+   "使 Defender 在下载和安装期间阻止广告软件和捆绑的垃圾软件。",
+   ""
+  ],
+  "Create a Cmdchest shortcut on the Desktop": [
+   "在桌面上创建 Cmdchest 快捷方式",
+   "在桌面上放置一个 Cmdchest 图标来启动该工具（它本身需要管理员权限）。",
+   ""
+  ],
+  "Display": [
+   "显示",
+   "屏幕分辨率、比例、夜灯和多个显示器。",
+   ""
+  ],
+  "Sound": [
+   "声音",
+   "音量、输出和输入设备。",
+   ""
+  ],
+  "Bluetooth and devices": [
+   "蓝牙和设备",
+   "配对蓝牙设备，管理打印机、鼠标和触摸板。",
+   ""
+  ],
+  "Default apps": [
+   "默认应用程序",
+   "选择哪个应用程序打开每种类型的文件和链接。",
+   ""
+  ],
+  "Privacy and security": [
+   "隐私和安全",
+   "相机、麦克风、位置等权限。",
+   ""
+  ],
+  "Accounts": [
+   "账户",
+   "您的帐户、登录选项和其他用户。",
+   ""
+  ],
+  "Date and time": [
+   "日期和时间",
+   "时区、时钟和自动时间。",
+   ""
+  ],
+  "Game Mode": [
+   "游戏模式",
+   "优先考虑游戏以获得更流畅的游戏体验。",
+   ""
+  ],
+  "Accessibility": [
+   "无障碍",
+   "文本大小、放大镜、旁白、字幕等。",
+   ""
+  ],
+  "Power and battery": [
+   "电源和电池",
+   "睡眠定时器、省电模式和电源模式。",
+   ""
+  ],
+  "Night light": [
+   "夜灯",
+   "晚上使屏幕颜色变暖。",
+   ""
+  ],
+  "Taskbar settings": [
+   "任务栏设置",
+   "选择任务栏显示的内容及其所在位置。",
+   ""
+  ],
+  "About this PC": [
+   "关于这台电脑",
+   "Windows 版本、版本、设备名称和规格。",
+   ""
+  ]
+ }
+}

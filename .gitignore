@@ -1,0 +1,9 @@
+build/strings.json
+build/translate.log
+build/*.log
+*.tmp
+Thumbs.db
+.DS_Store
+build/__pycache__/
+build/selftest_*.txt
+build/readme.log

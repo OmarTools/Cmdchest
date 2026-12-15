@@ -1,0 +1,1720 @@
+{
+ "code": "id",
+ "name": "Bahasa Indonesia",
+ "ui": {
+  "show_comm": "Tampilkan alat komunitas",
+  "btn_save": "Simpan catatan",
+  "risk_caution": "Perhatian",
+  "mode_launch": "Membuka aplikasi",
+  "more_tip": "Opsi lainnya",
+  "st_running": "Berjalan: {0}",
+  "st_opened": "Dibuka: {0}",
+  "menu_copy": "Salin perintah",
+  "chip_comm": "Komunitas",
+  "bat_none": "Anda belum memiliki favorit. Klik ☆ pada beberapa alat terlebih dahulu, lalu ekspor.",
+  "bad_time": "Silakan masukkan waktu sebagai HH:mm, misalnya 21:30.",
+  "run": "▶ Jalankan",
+  "add_intro": "Itu disimpan di PC ini dan ditampilkan di bawah \"Perintah saya\".",
+  "ready_out": "Cmdchest sudah siap. Hasil alat live muncul di sini. Tip: buat titik pemulihan (perbaikan Windows) sebelum mencoba apa pun yang bertanda Berisiko.",
+  "custom_desc": "Perintah Anda sendiri.",
+  "del_confirm": "Hapus \"{0}\" dari perintah Anda?",
+  "leg_risky": "Berisiko: dapat mengganggu Windows atau kehilangan data (selalu bertanya terlebih dahulu)",
+  "copied_cmd": "Perintah disalin ke clipboard",
+  "add_need": "Diperlukan nama dan perintah.",
+  "btn_stop": "■ Berhenti",
+  "menu_src": "Buka halaman proyek",
+  "admin_cancel": "Permintaan administrator dibatalkan",
+  "copied_out": "Output disalin ke clipboard",
+  "app_tag": "Perbaiki dan kelola Windows dengan satu klik",
+  "add_desc": "Apa fungsinya?",
+  "bad_chars": "Harap hapus karakter khusus seperti & | < > ^ % dan tanda kutip.",
+  "confirm_t": "Mohon konfirmasi",
+  "log_saved": "Log disimpan ke {0}",
+  "admin_off": "● Bukan administrator. Sebagian besar alat perbaikan akan gagal sampai Anda memulai ulang dengan hak admin.",
+  "search_desc": "{0} alat cocok dengan \"{1}\" di setiap kategori.",
+  "mode_window": "Membuka jendelanya sendiri",
+  "st_exit": "⚠ Selesai dengan kode keluar {0}: {1}",
+  "mode_live": "Keluaran langsung",
+  "empty_search": "Tidak ada yang cocok dengan pencarian itu. Coba kata yang lebih sederhana, seperti \"wifi\", \"disk\", atau \"lambat\".",
+  "comm_src": "Perubahan komunitas. Sumber: {0}. Tidak dibuat oleh Microsoft.",
+  "add_btn": "＋ Tambahkan perintah saya sendiri",
+  "bat_saved": "Disimpan: {0}",
+  "dlg_cancel": "Batalkan",
+  "leg_caution": "Perhatian: mengubah pengaturan atau menghapus data sementara",
+  "risk_safe": "Aman",
+  "leg_safe": "Aman: hanya membaca informasi atau membuka alat",
+  "comm_confirm": "Ini adalah perubahan komunitas. Ini mengubah Windows dengan cara yang tidak didukung secara resmi oleh Microsoft. Titik pemulihan dibuat terlebih dahulu jika opsi itu aktif.",
+  "dlg_ok": "Lanjutkan",
+  "admin_btn": "Mulai ulang sebagai administrator",
+  "search_title": "Hasil pencarian",
+  "confirm_q": "Jalankan sekarang?",
+  "search_hint": "Cari semua alat (coba: wifi, lambat, disk)",
+  "custom_note": "Perintah Anda sendiri. Ini berjalan persis seperti Anda mengetiknya.",
+  "busy_msg": "Alat lain masih berjalan. Tunggu hingga selesai atau tekan Stop terlebih dahulu.",
+  "empty_custom": "Belum ada apa pun di sini. Klik \"Tambahkan perintah saya sendiri\" di bilah kiri untuk membuatnya.",
+  "fill_all": "Silakan isi setiap kolom.",
+  "dlg_intro": "Isi detailnya, lalu lanjutkan. {0}",
+  "confirm_chk": "Tanyakan sebelum menjalankan perubahan",
+  "st_nostart": "Tidak dapat memulai perintah",
+  "undo_line": "Batalkan dengan: {0}",
+  "st_window": "Dimulai di jendelanya sendiri: {0}",
+  "status_ready": "Siap. Pilih alat dan tekan Jalankan.",
+  "bad_number": "Silakan masukkan bilangan bulat.",
+  "bad_drive": "Silakan masukkan satu huruf drive, seperti C.",
+  "admin_on": "● Berjalan sebagai administrator",
+  "add_cmd": "Perintah",
+  "add_mode": "Cara menjalankannya: cmd, ps (PowerShell) atau window",
+  "fav_tip": "Sematkan ke Favorit",
+  "menu_bat": "Simpan sebagai file .bat...",
+  "bat_done": "Mengekspor {0} alat ke {1}",
+  "btn_copyout": "Salin keluaran",
+  "menu_delete": "Hapus perintah ini",
+  "empty_fav": "Belum ada favorit. Klik ☆ pada alat apa pun untuk menyematkannya di sini.",
+  "empty_hidden": "Alat komunitas disembunyikan. Aktifkan \"Tampilkan alat komunitas\" di bilah kiri untuk melihatnya.",
+  "open": "Buka",
+  "risk_danger": "Berisiko",
+  "export_btn": "⬇ Ekspor favorit sebagai .bat",
+  "add_title": "Tambahkan perintah Anda sendiri",
+  "rp_chk": "Buat titik pemulihan sebelum komunitas melakukan penyesuaian",
+  "st_finished": "✔ Selesai: {0}",
+  "add_name": "Nama",
+  "btn_clear": "Jelas",
+  "st_stopped": "■ Berhenti: {0}"
+ },
+ "cats": {
+  "quick": {
+   "t": "Perbaikan cepat",
+   "d": "Mulai di sini. Perbaikan sekali klik untuk masalah Windows yang paling umum."
+  },
+  "fav": {
+   "t": "Favorit",
+   "d": "Alat yang Anda sematkan. Klik bintang pada alat apa pun untuk menyematkannya di sini. Anda juga dapat mengekspornya sebagai satu menu .bat."
+  },
+  "all": {
+   "t": "Semua alat",
+   "d": "Semuanya dalam satu daftar. Gunakan kotak pencarian untuk mempersempitnya."
+  },
+  "repair": {
+   "t": "Perbaikan jendela",
+   "d": "Perbaiki file sistem yang rusak, periksa image Windows dan periksa pengaturan boot."
+  },
+  "disk": {
+   "t": "Disk dan penyimpanan",
+   "d": "Periksa kesalahan pada drive, lihat ruang kosong, dan temukan apa yang memakan penyimpanan Anda."
+  },
+  "net": {
+   "t": "Jaringan dan internet",
+   "d": "Mendiagnosis dan memperbaiki masalah Wi-Fi, DNS, dan koneksi."
+  },
+  "clean": {
+   "t": "Pembersihan dan kecepatan",
+   "d": "Kosongkan ruang dan cari tahu apa yang memperlambat PC."
+  },
+  "tweaks": {
+   "t": "Perubahan Windows",
+   "d": "Sesuaikan Windows: menu klik kanan klasik, tata letak bilah tugas, penyesuaian game, dan paket daya. Perubahan komunitas ditandai, dan setiap perubahan dapat dibatalkan."
+  },
+  "upd": {
+   "t": "Pembaruan Windows",
+   "d": "Periksa, periksa, dan perbaiki Pembaruan Windows."
+  },
+  "sec": {
+   "t": "Keamanan dan privasi",
+   "d": "Jalankan pemeriksaan keamanan, pindai malware, tinjau firewall dan akun, blokir program, dan lindungi privasi Anda."
+  },
+  "debloat": {
+   "t": "Debloat dan privasi",
+   "d": "Hapus sampah yang sudah diinstal sebelumnya dan matikan telemetri, iklan, Recall, dan Copilot. Skrip komunitas ditandai dan dapat disembunyikan. Setiap perubahan pasti ada pembatalannya."
+  },
+  "info": {
+   "t": "Info sistem dan kesehatan",
+   "d": "Lihat perangkat keras apa yang Anda miliki, seberapa sehat perangkat tersebut, dan apa yang salah baru-baru ini."
+  },
+  "tools": {
+   "t": "Alat Windows",
+   "d": "Pintasan ke alat admin bawaan, jadi Anda tidak perlu mencarinya."
+  },
+  "settings": {
+   "t": "Pintasan pengaturan",
+   "d": "Pintasan langsung ke halaman Pengaturan Windows yang paling sering Anda gunakan."
+  },
+  "ctrl": {
+   "t": "Layanan dan kontrol",
+   "d": "Kontrol layanan dan program, dan kelola PATH Anda."
+  },
+  "files": {
+   "t": "File dan folder",
+   "d": "Sortir dan rapikan folder, temukan duplikat dan file lama, ganti nama secara massal, zip, dan buat cadangan (bahkan sesuai jadwal)."
+  },
+  "prod": {
+   "t": "Produktivitas",
+   "d": "Buka ruang kerja Anda dalam satu klik, buat catatan, atur pengatur waktu, dan akses alat sehari-hari dengan lebih cepat."
+  },
+  "power": {
+   "t": "Kekuasaan dan sesi",
+   "d": "Matikan, mulai ulang, tidur atau kunci. Sebagian besar menutup aplikasi Anda, jadi simpan pekerjaan Anda terlebih dahulu."
+  },
+  "apps": {
+   "t": "Aplikasi (sayap)",
+   "d": "Perbarui dan instal aplikasi dengan manajer paket Windows."
+  },
+  "custom": {
+   "t": "Perintahku",
+   "d": "Perintah yang Anda tambahkan sendiri. Gunakan \"Tambahkan perintah saya sendiri\" di bilah kiri."
+  }
+ },
+ "items": {
+  "Full Windows repair": [
+   "Perbaikan Windows penuh",
+   "Memperbaiki Windows dalam dua langkah: pertama image Windows, lalu setiap file sistem yang dilindungi. Langkah pertama yang terbaik ketika Windows mogok, aplikasi mengalami gangguan, atau fitur berhenti berfungsi.",
+   "Bekerja paling baik dengan akses internet. Jaga agar PC tetap terhubung dan jangan mematikannya saat sedang berjalan."
+  ],
+  "Scan and repair system files (SFC)": [
+   "Pindai dan perbaiki file sistem (SFC)",
+   "Memeriksa setiap file Windows yang dilindungi dan mengganti file yang rusak dengan salinan bersih.",
+   ""
+  ],
+  "Verify system files only (SFC)": [
+   "Verifikasi file sistem saja (SFC)",
+   "Memeriksa file yang dilindungi apakah ada kerusakan tetapi tidak mengubah apa pun. Baik untuk pemeriksaan kesehatan cepat.",
+   ""
+  ],
+  "Quick image check (DISM)": [
+   "Pemeriksaan gambar cepat (DISM)",
+   "Periksa dengan cepat apakah Windows telah menandai penyimpanan komponennya sebagai rusak.",
+   ""
+  ],
+  "Deep image scan (DISM)": [
+   "Pemindaian gambar dalam (DISM)",
+   "Memindai penyimpanan komponen Windows secara menyeluruh untuk mencari kerusakan tanpa memperbaiki apa pun.",
+   ""
+  ],
+  "Repair Windows image (DISM)": [
+   "Perbaiki gambar Windows (DISM)",
+   "Mengunduh salinan bersih komponen yang rusak dari Pembaruan Windows dan memperbaiki gambar. Jalankan ini ketika SFC tidak dapat memperbaiki semuanya.",
+   "Membutuhkan koneksi internet."
+  ],
+  "Analyze component store": [
+   "Analisis penyimpanan komponen",
+   "Menunjukkan seberapa besar sebenarnya folder WinSxS dan apakah pembersihan bermanfaat.",
+   ""
+  ],
+  "Clean up old Windows components": [
+   "Bersihkan komponen Windows lama",
+   "Menghapus versi komponen Windows yang ketinggalan jaman yang ditinggalkan oleh pembaruan, untuk mengosongkan ruang disk.",
+   ""
+  ],
+  "Deep component cleanup (ResetBase)": [
+   "Pembersihan komponen mendalam (ResetBase)",
+   "Seperti pembersihan di atas, namun menghapus setiap komponen yang digantikan untuk penghematan ruang maksimum.",
+   "Setelah ini Anda tidak dapat lagi menghapus pembaruan yang sudah diinstal. Gunakan hanya saat Anda benar-benar membutuhkan ruang tersebut."
+  ],
+  "Create a restore point": [
+   "Buat titik pemulihan",
+   "Menyimpan cuplikan pengaturan Windows Anda sehingga Anda dapat memutar kembali jika terjadi kesalahan. Buatlah satu sebelum melakukan sesuatu yang berisiko.",
+   "Windows biasanya mengizinkan satu titik pemulihan per 24 jam. Perlindungan Sistem harus diaktifkan."
+  ],
+  "Fix printer problems": [
+   "Perbaiki masalah pencetak",
+   "Menghapus antrian cetak yang macet dan memulai ulang Print Spooler. Memperbaiki pekerjaan yang tidak pernah dicetak atau memblokir setiap dokumen lainnya.",
+   "Semua dokumen yang menunggu untuk dicetak dibatalkan."
+  ],
+  "Fix no sound": [
+   "Perbaiki tidak ada suara",
+   "Mulai ulang layanan Windows Audio. Memperbaiki suara yang berhenti berfungsi atau ikon speaker dengan tanda silang merah.",
+   "Pemutaran audio berhenti sejenak."
+  ],
+  "Open System Restore": [
+   "Buka Pemulihan Sistem",
+   "Kembalikan Windows ke titik pemulihan sebelumnya, jika Anda memilikinya sebelum masalah dimulai.",
+   ""
+  ],
+  "List restore points": [
+   "Daftar titik pemulihan",
+   "Menampilkan titik pemulihan dan salinan bayangan yang ada di PC ini.",
+   ""
+  ],
+  "Recovery environment status": [
+   "Status lingkungan pemulihan",
+   "Menunjukkan apakah Lingkungan Pemulihan Windows (menu perbaikan berwarna biru) diaktifkan.",
+   ""
+  ],
+  "Show boot configuration": [
+   "Tampilkan konfigurasi boot",
+   "Mencantumkan entri boot yang digunakan Windows untuk memulai. Berguna saat memecahkan masalah startup.",
+   ""
+  ],
+  "Back up boot configuration": [
+   "Cadangkan konfigurasi boot",
+   "Menyimpan salinan konfigurasi boot ke Desktop Anda, sehingga Anda dapat memulihkannya jika pengaturan boot rusak.",
+   "Membuat file bernama bcd-backup di Desktop Anda."
+  ],
+  "Free space on all drives": [
+   "Ruang kosong di semua drive",
+   "Menunjukkan ruang yang digunakan dan kosong untuk setiap drive.",
+   ""
+  ],
+  "Disk health status": [
+   "Status kesehatan disk",
+   "Menanyakan setiap disk fisik bagaimana rasanya (Sehat, Peringatan, Tidak Sehat). Periksa ini jika PC Anda macet atau file hilang.",
+   ""
+  ],
+  "Scan drive for errors (read-only)": [
+   "Pindai drive untuk mencari kesalahan (hanya baca)",
+   "Memeriksa drive untuk kesalahan sistem file saat Windows terus berjalan. Tidak ada yang berubah.",
+   "",
+   "Huruf drive yang mana? (misalnya C)"
+  ],
+  "Fix drive errors": [
+   "Perbaiki kesalahan drive",
+   "Menemukan dan memperbaiki kesalahan sistem file pada drive. Jika drive sedang digunakan, Windows menawarkan untuk melakukannya saat restart berikutnya.",
+   "Jawab Y ketika diminta menjadwalkan pengecekan untuk restart berikutnya.",
+   "Huruf drive yang mana? (misalnya C)"
+  ],
+  "Deep scan for bad sectors": [
+   "Pemindaian mendalam untuk bad sector",
+   "Mencari area yang rusak secara fisik pada disk dan mencoba memulihkan data yang dapat dibaca.",
+   "Dapat berjalan berjam-jam dan menekan drive yang gagal. Jika Anda mencurigai drive sedang sekarat, buat cadangan file Anda terlebih dahulu.",
+   "Huruf drive yang mana? (misalnya C)"
+  ],
+  "Optimize drive (TRIM / defrag)": [
+   "Optimalkan drive (TRIM / defrag)",
+   "Menjalankan pengoptimalan yang tepat untuk jenis drive Anda: TRIM untuk SSD, defragmentasi untuk hard disk.",
+   "",
+   "Huruf drive yang mana? (misalnya C)"
+  ],
+  "Find the largest files in a folder": [
+   "Temukan file terbesar dalam sebuah folder",
+   "Mencantumkan 20 file terbesar dalam sebuah folder, sehingga Anda dapat melihat apa yang menggunakan ruang Anda.",
+   "",
+   "Folder mana yang harus saya cari?"
+  ],
+  "Open Disk Cleanup": [
+   "Buka Pembersihan Disk",
+   "Alat Windows klasik untuk menghapus file sementara, thumbnail, pembaruan lama, dan banyak lagi.",
+   ""
+  ],
+  "Open Disk Management": [
+   "Buka Manajemen Disk",
+   "Membuat, mengecilkan, memformat, atau mengganti nama partisi.",
+   ""
+  ],
+  "Open Storage settings": [
+   "Buka pengaturan Penyimpanan",
+   "Ikhtisar penyimpanan Windows 10/11 dengan Storage Sense untuk pembersihan otomatis.",
+   ""
+  ],
+  "Fix internet problems": [
+   "Perbaiki masalah internet",
+   "Menghapus cache DNS dan mengatur ulang pengaturan Winsock, TCP/IP dan proxy. Memperbaiki sebagian besar masalah \"terhubung tetapi tidak ada internet\".",
+   "Nyalakan kembali PC setelahnya. Alamat IP khusus atau pengaturan proxy yang Anda atur secara manual akan diatur ulang."
+  ],
+  "Show network configuration": [
+   "Tampilkan konfigurasi jaringan",
+   "Menampilkan alamat IP, gateway, server DNS, dan alamat MAC Anda untuk setiap adaptor.",
+   ""
+  ],
+  "Show my public IP address": [
+   "Tampilkan alamat IP publik saya",
+   "Menanyakan layanan web alamat IP publik mana yang digunakan koneksi internet Anda.",
+   "Kontak api.ipify.org."
+  ],
+  "Clear DNS cache": [
+   "Hapus cache DNS",
+   "Lupa alamat situs web yang disimpan sehingga Windows mencarinya dengan segar. Membantu ketika situs tidak dapat dimuat atau menunjuk ke tempat yang salah.",
+   ""
+  ],
+  "Release and renew IP address": [
+   "Lepaskan dan perbarui alamat IP",
+   "Memberikan alamat IP Anda kembali ke router dan meminta yang baru.",
+   "Koneksi Anda terputus selama beberapa detik."
+  ],
+  "Reset Winsock and TCP/IP": [
+   "Setel ulang Winsock dan TCP/IP",
+   "Mereset tumpukan jaringan inti Windows ke defaultnya. Gunakan ketika internet gagal setelah malware atau perangkat lunak VPN.",
+   "Nyalakan kembali PC setelahnya. Alamat IP yang ditetapkan secara manual akan diatur ulang."
+  ],
+  "Reset proxy settings": [
+   "Setel ulang pengaturan proksi",
+   "Menghapus sisa proksi sistem yang dapat memblokir akses internet.",
+   ""
+  ],
+  "Test connection (ping)": [
+   "Uji koneksi (ping)",
+   "Mengirimkan beberapa paket pengujian ke server dan menunjukkan apakah server tersebut menjawab dan seberapa cepat.",
+   "",
+   "Alamat atau situs web yang mana?"
+  ],
+  "Trace route": [
+   "Lacak rute",
+   "Menampilkan setiap lompatan antara Anda dan server. Membantu menemukan di mana koneksi melambat atau berhenti.",
+   "",
+   "Alamat atau situs web yang mana?"
+  ],
+  "Look up a DNS name": [
+   "Cari nama DNS",
+   "Memeriksa alamat IP mana yang ditetapkan oleh nama situs web.",
+   "",
+   "Situs web yang mana?"
+  ],
+  "Active connections": [
+   "Koneksi aktif",
+   "Mencantumkan koneksi jaringan terbuka dan program mana (ID proses) yang memiliki masing-masing koneksi.",
+   ""
+  ],
+  "Saved Wi-Fi networks": [
+   "Jaringan Wi-Fi yang disimpan",
+   "Mencantumkan setiap jaringan Wi-Fi yang pernah terhubung dengan PC ini sebelumnya.",
+   ""
+  ],
+  "Show a saved Wi-Fi password": [
+   "Tampilkan kata sandi Wi-Fi yang disimpan",
+   "Mengungkapkan kata sandi tersimpan dari jaringan Wi-Fi yang Anda gunakan.",
+   "Kata sandi muncul dalam teks biasa, jadi pastikan tidak ada yang melihat.",
+   "Nama jaringan Wi-Fi (persis seperti yang tercantum)"
+  ],
+  "Open network settings": [
+   "Buka pengaturan jaringan",
+   "Pengaturan jaringan dan internet Windows.",
+   ""
+  ],
+  "Open network adapters": [
+   "Buka adaptor jaringan",
+   "Daftar adaptor klasik, tempat Anda dapat menonaktifkan dan mengaktifkannya kembali.",
+   ""
+  ],
+  "Clear temporary files": [
+   "Hapus file sementara",
+   "Menghapus file sementara dari profil pengguna Anda dan Windows. File yang sedang digunakan dilewati.",
+   "Tutup aplikasi Anda terlebih dahulu agar lebih sedikit file yang terkunci."
+  ],
+  "Empty Recycle Bin": [
+   "Kosongkan Tempat Sampah",
+   "Menghapus secara permanen semua yang ada di Recycle Bin di semua drive.",
+   "File yang terhapus tidak dapat dipulihkan setelahnya."
+  ],
+  "Restart Explorer": [
+   "Mulai ulang Penjelajah",
+   "Mulai ulang bilah tugas dan desktop. Memperbaiki bilah tugas, menu Mulai, atau desktop yang macet tanpa melakukan boot ulang.",
+   "Layar berkedip sejenak."
+  ],
+  "Set up Disk Cleanup profile": [
+   "Siapkan profil Pembersihan Disk",
+   "Membuka Disk Cleanup sehingga Anda dapat mencentang apa yang harus dibersihkan. Pilihan Anda disimpan sebagai profil 1.",
+   ""
+  ],
+  "Run saved Disk Cleanup profile": [
+   "Jalankan profil Pembersihan Disk yang disimpan",
+   "Menjalankan pembersihan yang Anda pilih di \"Siapkan profil Pembersihan Disk\", tanpa ada pertanyaan.",
+   "Jalankan alat setup di atas terlebih dahulu."
+  ],
+  "Apps using the most memory": [
+   "Aplikasi yang menggunakan memori paling banyak",
+   "Daftar 10 program yang menggunakan RAM paling banyak saat ini.",
+   ""
+  ],
+  "Apps using the most CPU": [
+   "Aplikasi yang menggunakan CPU paling banyak",
+   "Daftar 10 program yang menggunakan waktu prosesor paling banyak.",
+   ""
+  ],
+  "Programs that start with Windows": [
+   "Program yang dimulai dengan Windows",
+   "Mencantumkan aplikasi yang diluncurkan saat startup. Lebih sedikit aplikasi startup berarti boot lebih cepat.",
+   ""
+  ],
+  "Manage startup apps": [
+   "Kelola aplikasi startup",
+   "Halaman pengaturan Windows tempat Anda mengaktifkan atau menonaktifkan aplikasi startup.",
+   ""
+  ],
+  "Turn hibernation off": [
+   "Matikan hibernasi",
+   "Menghapus file hibernasi, mengosongkan beberapa GB. Juga mematikan Fast Startup.",
+   "Anda kehilangan hibernasi dan Fast Startup hingga Anda menyalakannya kembali."
+  ],
+  "Turn hibernation on": [
+   "Aktifkan hibernasi",
+   "Menghadirkan kembali hibernasi dan Fast Startup.",
+   ""
+  ],
+  "Power plan: High performance": [
+   "Paket daya: Performa tinggi",
+   "Beralih ke paket yang menjaga CPU tetap cepat. Menggunakan lebih banyak daya pada laptop.",
+   "Beberapa laptop baru tidak menawarkan paket ini."
+  ],
+  "Power plan: Balanced": [
+   "Rencana daya: Seimbang",
+   "Beralih kembali ke paket default yang menyeimbangkan kecepatan dan baterai.",
+   ""
+  ],
+  "Fix Windows Update": [
+   "Perbaiki Pembaruan Windows",
+   "Menghentikan layanan pembaruan, mengganti nama folder cache pembaruan sehingga Windows membangunnya kembali, lalu memulai ulang layanan. Memperbaiki pembaruan yang macet atau gagal.",
+   "Riwayat pembaruan mungkin terlihat kosong setelahnya. Mulai ulang sebelum Anda memeriksa pembaruan lagi."
+  ],
+  "Open Windows Update": [
+   "Buka Pembaruan Windows",
+   "Halaman Pembaruan Windows normal.",
+   ""
+  ],
+  "Start an update scan": [
+   "Mulai pemindaian pembaruan",
+   "Meminta Windows untuk mencari pembaruan baru sekarang.",
+   "Perintah ini tidak berdokumen dan tidak melakukan apa pun pada beberapa versi Windows."
+  ],
+  "Installed updates": [
+   "Pembaruan yang diinstal",
+   "Mencantumkan 15 pembaruan terbaru yang diinstal.",
+   ""
+  ],
+  "Recent update errors": [
+   "Kesalahan pembaruan terkini",
+   "Menampilkan 20 peristiwa terakhir dari log Pembaruan Windows, yang biasanya mengungkapkan alasan kegagalan pembaruan.",
+   ""
+  ],
+  "Update service status": [
+   "Perbarui status layanan",
+   "Memeriksa apakah layanan Pembaruan Windows sedang berjalan.",
+   ""
+  ],
+  "Update virus definitions": [
+   "Perbarui definisi virus",
+   "Mengunduh tanda tangan Microsoft Defender terbaru.",
+   ""
+  ],
+  "Quick virus scan": [
+   "Pemindaian virus cepat",
+   "Memindai tempat-tempat yang biasanya disembunyikan oleh malware. Membutuhkan waktu beberapa menit.",
+   ""
+  ],
+  "Full virus scan": [
+   "Pemindaian virus lengkap",
+   "Memindai setiap file di setiap drive dengan Microsoft Defender.",
+   "PC mungkin terasa lebih lambat saat memindai."
+  ],
+  "Defender status": [
+   "Status pembela",
+   "Menunjukkan apakah perlindungan aktif dan kapan terakhir diperbarui dan dipindai.",
+   ""
+  ],
+  "Threats found so far": [
+   "Ancaman ditemukan sejauh ini",
+   "Mencantumkan ancaman yang terdeteksi oleh Defender di masa lalu.",
+   ""
+  ],
+  "Firewall status": [
+   "Status firewall",
+   "Menunjukkan apakah Windows Firewall aktif untuk setiap jenis jaringan.",
+   ""
+  ],
+  "Reset firewall to defaults": [
+   "Setel ulang firewall ke default",
+   "Menghapus setiap aturan firewall khusus dan memulihkan pengaturan pabrik.",
+   "Aturan yang dibuat oleh aplikasi, game, atau server akan hilang, dan aturan tersebut mungkin berhenti berfungsi hingga Anda mengizinkannya lagi."
+  ],
+  "Disk encryption (BitLocker)": [
+   "Enkripsi disk (BitLocker)",
+   "Menunjukkan drive mana yang dienkripsi.",
+   ""
+  ],
+  "Windows activation": [
+   "Aktivasi Windows",
+   "Menunjukkan apakah Windows diaktifkan.",
+   ""
+  ],
+  "User accounts": [
+   "Akun pengguna",
+   "Mencantumkan akun pengguna lokal di PC ini.",
+   ""
+  ],
+  "Who is an administrator": [
+   "Siapa administratornya",
+   "Mencantumkan akun dengan hak administrator. Apa pun yang tidak Anda kenali perlu dilihat lebih dekat.",
+   ""
+  ],
+  "Programs listening on the network": [
+   "Program mendengarkan di jaringan",
+   "Mencantumkan port terbuka yang menunggu koneksi masuk dan program di balik masing-masing port.",
+   ""
+  ],
+  "Open Windows Security": [
+   "Buka Keamanan Windows",
+   "Aplikasi Keamanan Windows dengan perlindungan virus, firewall, dan keamanan perangkat.",
+   ""
+  ],
+  "PC summary": [
+   "Ringkasan PC",
+   "Versi Windows, prosesor, memori, kartu grafis dan berapa lama PC telah berjalan.",
+   ""
+  ],
+  "Full system report": [
+   "Laporan sistem lengkap",
+   "Laporan rinci Windows dan perangkat keras (tanggal pemasangan, patch, kartu jaringan, dan lainnya).",
+   ""
+  ],
+  "Battery health report": [
+   "Laporan kesehatan baterai",
+   "Membuat laporan baterai di Desktop Anda dan membukanya. Bandingkan kapasitas desain dengan kapasitas pengisian penuh untuk melihat keausan.",
+   "Hanya laptop dan tablet."
+  ],
+  "Energy efficiency report": [
+   "Laporan efisiensi energi",
+   "Mengawasi PC selama 60 detik dan menulis laporan tentang masalah daya ke Desktop Anda.",
+   "Biarkan PC menganggur saat sedang berjalan."
+  ],
+  "What keeps the PC awake": [
+   "Apa yang membuat PC tetap terjaga",
+   "Mencantumkan aplikasi dan driver yang menghentikan PC dari mode tidur.",
+   ""
+  ],
+  "What woke the PC up": [
+   "Apa yang membangunkan PC",
+   "Menunjukkan apa yang terakhir kali membangunkan PC dari mode tidur.",
+   ""
+  ],
+  "Devices with problems": [
+   "Perangkat bermasalah",
+   "Mencantumkan perangkat keras yang menurut laporan Windows tidak berfungsi dengan benar.",
+   ""
+  ],
+  "Installed drivers": [
+   "Driver yang diinstal",
+   "Mencantumkan setiap driver yang dimuat di PC ini.",
+   ""
+  ],
+  "Recent critical errors": [
+   "Kesalahan kritis baru-baru ini",
+   "Menampilkan 20 peristiwa kritis dan kesalahan terakhir dari log Sistem.",
+   ""
+  ],
+  "Installed programs": [
+   "Program yang diinstal",
+   "Mencantumkan program desktop yang diinstal pada PC ini.",
+   ""
+  ],
+  "Reliability Monitor": [
+   "Pemantau Keandalan",
+   "Garis waktu terjadinya kerusakan dan kegagalan, bagus untuk mengetahui kapan masalah dimulai.",
+   ""
+  ],
+  "Memory test (RAM)": [
+   "Tes memori (RAM)",
+   "Nyalakan kembali PC dan uji memori Anda untuk menemukan kesalahan.",
+   "Windows menanyakan apakah akan memulai ulang sekarang atau nanti."
+  ],
+  "System Information": [
+   "Sistem Informasi",
+   "Ikhtisar rinci perangkat keras dan perangkat lunak klasik.",
+   ""
+  ],
+  "DirectX / graphics diagnostics": [
+   "Diagnostik DirectX / grafis",
+   "Menampilkan driver grafis dan detail DirectX.",
+   ""
+  ],
+  "Task Manager": [
+   "Manajer Tugas",
+   "Lihat aplikasi yang berjalan, penggunaan CPU, memori dan disk, dan akhiri program yang macet.",
+   ""
+  ],
+  "Services": [
+   "Layanan",
+   "Mulai, hentikan, dan konfigurasikan layanan latar belakang.",
+   ""
+  ],
+  "Device Manager": [
+   "Manajer Perangkat",
+   "Perbarui, nonaktifkan, atau putar kembali driver.",
+   ""
+  ],
+  "Event Viewer": [
+   "Peraga Peristiwa",
+   "Log terperinci dari segala sesuatu yang terjadi pada PC.",
+   ""
+  ],
+  "Task Scheduler": [
+   "Penjadwal Tugas",
+   "Lihat dan edit tugas yang berjalan secara otomatis.",
+   ""
+  ],
+  "Computer Management": [
+   "Manajemen Komputer",
+   "Disk, pengguna, layanan, dan folder bersama di satu tempat.",
+   ""
+  ],
+  "Installed apps": [
+   "Aplikasi yang diinstal",
+   "Copot pemasangan atau ubah program.",
+   ""
+  ],
+  "Windows features": [
+   "Fitur Windows",
+   "Mengaktifkan dan menonaktifkan fitur Windows opsional seperti Hyper-V atau .NET.",
+   ""
+  ],
+  "Environment variables": [
+   "Variabel lingkungan",
+   "Edit PATH dan variabel lingkungan lainnya.",
+   ""
+  ],
+  "Startup folder": [
+   "Folder permulaan",
+   "Program yang ditempatkan di folder ini dimulai dengan login Windows Anda.",
+   ""
+  ],
+  "Power options": [
+   "Opsi daya",
+   "Pengaturan tidur, layar, dan tombol daya.",
+   ""
+  ],
+  "System properties": [
+   "Properti sistem",
+   "Nama komputer, akses jarak jauh, dan pengaturan kinerja.",
+   ""
+  ],
+  "Group Policy Editor": [
+   "Editor Kebijakan Grup",
+   "Kebijakan Windows tingkat lanjut. Tidak tersedia di Windows Home.",
+   "Kebijakan yang salah dapat mengunci fitur atau pengaturan."
+  ],
+  "Registry Editor": [
+   "Penyunting Registri",
+   "Basis data pengaturan tingkat rendah Windows.",
+   "Perubahan yang salah dapat menghentikan kerja Windows. Ekspor kunci sebelum Anda mengubahnya."
+  ],
+  "Cancel scheduled shutdown": [
+   "Batalkan penghentian terjadwal",
+   "Menghentikan shutdown atau restart yang sedang menghitung mundur.",
+   ""
+  ],
+  "Shut down after a delay": [
+   "Matikan setelah penundaan",
+   "Matikan PC setelah jumlah detik yang Anda pilih. Batalkan dengan alat di atas.",
+   "Simpan pekerjaan Anda. Aplikasi ditutup ketika penghitung waktu berakhir.",
+   "Matikan dalam berapa detik? (3600 = 1 jam)"
+  ],
+  "Lock the PC": [
+   "Kunci PC",
+   "Mengunci layar segera.",
+   ""
+  ],
+  "Sign out": [
+   "Keluar",
+   "Keluar dari Windows dan tutup aplikasi Anda.",
+   "Pekerjaan yang belum disimpan akan hilang."
+  ],
+  "Sleep": [
+   "Tidur",
+   "Menidurkan PC.",
+   ""
+  ],
+  "Restart now": [
+   "Mulai ulang sekarang",
+   "Segera restart PC.",
+   "Pekerjaan yang belum disimpan akan hilang."
+  ],
+  "Shut down now": [
+   "Matikan sekarang",
+   "Segera matikan PC.",
+   "Pekerjaan yang belum disimpan akan hilang."
+  ],
+  "Restart into recovery options": [
+   "Mulai ulang ke opsi pemulihan",
+   "Mulai ulang ke menu biru dengan Safe Mode, Startup Repair, dan System Restore.",
+   "Memaksa aplikasi untuk ditutup. Pekerjaan yang belum disimpan akan hilang."
+  ],
+  "Restart into BIOS / UEFI": [
+   "Mulai ulang ke BIOS / UEFI",
+   "Restart langsung ke pengaturan firmware, pada PC yang mendukungnya.",
+   "Pekerjaan yang belum disimpan akan hilang."
+  ],
+  "Check for app updates": [
+   "Periksa pembaruan aplikasi",
+   "Mencantumkan aplikasi terinstal yang memiliki versi lebih baru.",
+   "Membutuhkan Manajer Paket Windows (winget)."
+  ],
+  "Update all apps": [
+   "Perbarui semua aplikasi",
+   "Memperbarui setiap aplikasi yang diketahui oleh winget, secara diam-diam, tanpa bertanya.",
+   "Aplikasi yang terbuka mungkin ditutup atau dilewati."
+  ],
+  "List installed apps": [
+   "Daftar aplikasi yang diinstal",
+   "Menunjukkan setiap aplikasi yang dapat dilihat oleh winget di PC ini.",
+   ""
+  ],
+  "Search for an app": [
+   "Cari aplikasi",
+   "Mencari katalog winget berdasarkan nama.",
+   "",
+   "Aplikasi apa yang kamu cari?"
+  ],
+  "Install an app": [
+   "Instal aplikasi",
+   "Menginstal aplikasi dari katalog winget berdasarkan ID-nya (temukan ID dengan alat pencarian di atas).",
+   "",
+   "ID Aplikasi (misalnya 7zip.7zip)"
+  ],
+  "Back up Documents": [
+   "Cadangkan Dokumen",
+   "Menyalin folder Dokumen Anda ke tempat lain, misalnya drive eksternal. File yang ada tidak dihapus.",
+   "Kode hasil di bawah 8 berarti pencadangan berhasil.",
+   "Cadangkan ke folder mana?"
+  ],
+  "Mirror a folder": [
+   "Cerminkan folder",
+   "Menjadikan tujuan sebagai salinan persis dari sumbernya dan MENGHAPUS apa pun di tujuan yang tidak ada dalam sumbernya.",
+   "Folder yang salah di sini dapat menghapus data. Periksa kembali tujuannya.",
+   "Folder sumber",
+   "Folder tujuan"
+  ],
+  "Sort Downloads into folders": [
+   "Urutkan Unduhan ke dalam folder",
+   "Memindahkan file di folder Unduhan Anda ke dalam Gambar, Dokumen, Video, Musik, Arsip, dan Penginstal.",
+   "File dipindahkan, tidak ada yang terhapus. File dengan ekstensi lain tetap berada di tempatnya."
+  ],
+  "Check a file hash (SHA-256)": [
+   "Periksa hash file (SHA-256)",
+   "Menghitung sidik jari file, untuk mengonfirmasi keaslian unduhan.",
+   "",
+   "Jalur lengkap file"
+  ],
+  "Open the Downloads folder": [
+   "Buka folder Unduhan",
+   "Buka folder Unduhan Anda.",
+   ""
+  ],
+  "Size of each subfolder": [
+   "Ukuran setiap subfolder",
+   "Menunjukkan berapa banyak ruang yang dibutuhkan setiap subfolder, yang terbesar terlebih dahulu. Cara tercepat untuk menemukan apa yang mengisi drive.",
+   "",
+   "Folder mana yang harus saya ukur?"
+  ],
+  "Sort a folder by file type": [
+   "Urutkan folder berdasarkan jenis file",
+   "Memindahkan file dari folder mana pun ke dalam subfolder Gambar, Dokumen, Video, Musik, Arsip, Penginstal, dan Kode. File jenis lain tetap berada di tempatnya.",
+   "Hanya file yang berada langsung di dalam folder yang dipindahkan. Tidak ada yang dihapus.",
+   "Folder mana yang harus saya urutkan?"
+  ],
+  "Sort files into folders by month": [
+   "Urutkan file ke dalam folder berdasarkan bulan",
+   "Mengelompokkan file dalam folder ke dalam subfolder yang diberi nama berdasarkan bulan terakhir diubah, misalnya 2026-10. Bagus untuk foto dan tangkapan layar.",
+   "Hanya file yang berada langsung di dalam folder yang dipindahkan. Tidak ada yang dihapus.",
+   "Folder mana yang harus saya urutkan?"
+  ],
+  "Archive old files": [
+   "Arsipkan file lama",
+   "Memindahkan file yang belum Anda sentuh selama beberapa hari ke dalam subfolder Arsip, diurutkan berdasarkan tahun. Menjaga folder yang sibuk tetap rapi.",
+   "Tidak ada yang dihapus. Anda dapat memindahkan file kembali kapan saja.",
+   "Folder mana yang harus saya rapikan?",
+   "Pindahkan file yang lebih lama dari berapa hari?"
+  ],
+  "Find duplicate files": [
+   "Temukan file duplikat",
+   "Menemukan file yang sama persis, meskipun namanya berbeda, dan menunjukkan berapa banyak ruang yang terbuang. Tidak ada yang berubah.",
+   "",
+   "Folder mana yang harus saya pindai?"
+  ],
+  "Move duplicate files aside": [
+   "Pindahkan file duplikat ke samping",
+   "Menyimpan satu salinan dari setiap duplikat dan memindahkan salinan tambahan ke dalam subfolder _Duplikat, sehingga Anda dapat meninjaunya sebelum menghapus apa pun.",
+   "Tidak ada yang dihapus. Salinan tambahan berakhir di _Duplikat.",
+   "Folder mana yang harus saya bersihkan?"
+  ],
+  "Find files by name": [
+   "Temukan file berdasarkan nama",
+   "Mencari folder dan semua yang ada di dalamnya untuk mencari nama file yang berisi teks Anda. Menampilkan 100 pertandingan pertama.",
+   "",
+   "Di mana saya harus mencari?",
+   "Bagian dari nama file"
+  ],
+  "Find files not used for a long time": [
+   "Temukan file yang sudah lama tidak digunakan",
+   "Mencantumkan file yang belum diubah selama beberapa hari, yang terlama terlebih dahulu. Berguna sebelum pembersihan.",
+   "",
+   "Folder mana yang harus saya periksa?",
+   "Tidak berubah selama berapa hari?"
+  ],
+  "Count files by type": [
+   "Hitung file berdasarkan jenisnya",
+   "Menunjukkan berapa banyak file dari setiap jenis yang disimpan oleh folder dan berapa banyak ruang yang digunakan setiap jenis.",
+   "",
+   "Folder mana yang harus saya hitung?"
+  ],
+  "Add a prefix to file names": [
+   "Tambahkan awalan ke nama file",
+   "Letakkan teks yang sama di depan nama setiap file dalam folder, misalnya 2026_ atau Invoice_.",
+   "Hanya file yang berada langsung di dalam folder yang diganti namanya.",
+   "Folder yang mana?",
+   "Teks untuk ditambahkan di awal setiap nama"
+  ],
+  "Replace text in file names": [
+   "Ganti teks dalam nama file",
+   "Menemukan sepotong teks dalam nama semua file dalam folder dan menukarnya dengan yang lain. Biarkan penggantinya kosong untuk menghapus teks.",
+   "Pencarian ini peka huruf besar-kecil. Hanya file yang berada langsung di dalam folder yang diganti namanya.",
+   "Folder yang mana?",
+   "Teks untuk ditemukan di nama",
+   "Ganti dengan (biarkan kosong untuk menghapus)"
+  ],
+  "Create a dated folder": [
+   "Buat folder bertanggal",
+   "Membuat folder dengan nama tanggal hari ini, seperti 04-10-2026, dan membukanya. Kebiasaan berguna untuk pekerjaan sehari-hari.",
+   "",
+   "Di mana hal itu harus dibuat?"
+  ],
+  "Create several folders at once": [
+   "Buat beberapa folder sekaligus",
+   "Membuat banyak folder sekaligus dari daftar nama yang dipisahkan dengan koma.",
+   "",
+   "Buat di dalam folder mana?",
+   "Nama folder, dipisahkan dengan koma"
+  ],
+  "Remove empty folders": [
+   "Hapus folder kosong",
+   "Menghapus setiap folder yang tidak berisi apa pun, di mana pun di bawah folder yang Anda pilih.",
+   "Hanya folder kosong yang dihapus. File tidak pernah disentuh.",
+   "Folder mana yang harus saya bersihkan?"
+  ],
+  "Export a folder tree to a text file": [
+   "Ekspor pohon folder ke file teks",
+   "Menulis daftar setiap file dan subfolder ke folder-tree.txt di Desktop Anda.",
+   "",
+   "Folder yang mana?"
+  ],
+  "Zip a folder": [
+   "Zip folder",
+   "Kompres folder menjadi file .zip dengan tanggal di namanya dan simpan di Desktop Anda.",
+   "",
+   "Folder mana yang harus saya zip?"
+  ],
+  "Unzip a file": [
+   "Buka zip file",
+   "Ekstrak file .zip ke dalam folder pilihan Anda.",
+   "File dengan nama yang sama di tujuan akan ditimpa.",
+   "Jalur lengkap file .zip",
+   "Ekstrak ke folder mana?"
+  ],
+  "Back up a folder with today's date": [
+   "Cadangkan folder dengan tanggal hari ini",
+   "Menyalin folder ke dalam subfolder bertanggal baru di lokasi pencadangan Anda, sehingga setiap cadangan disimpan secara terpisah.",
+   "Menggunakan ruang disk ekstra untuk setiap cadangan yang Anda buat.",
+   "Folder untuk dicadangkan",
+   "Cadangkan ke folder mana?"
+  ],
+  "Schedule a daily backup": [
+   "Jadwalkan pencadangan harian",
+   "Membuat tugas Windows yang menyalin folder ke lokasi cadangan Anda setiap hari pada waktu yang Anda pilih. Berjalan bahkan ketika Anda tidak masuk.",
+   "File yang ada di cadangan diperbarui, tidak pernah dihapus. Pastikan drive cadangan terhubung pada saat itu.",
+   "Folder untuk dicadangkan",
+   "Cadangkan ke folder mana?",
+   "Jam berapa? (24 jam, seperti 21:30)"
+  ],
+  "Show the scheduled backup": [
+   "Tampilkan pencadangan terjadwal",
+   "Menampilkan tugas pencadangan harian, termasuk waktu pencadangan berikutnya dan apakah pencadangan terakhir berhasil.",
+   ""
+  ],
+  "Remove the scheduled backup": [
+   "Hapus cadangan terjadwal",
+   "Menghapus tugas pencadangan harian. File cadangan Anda tetap berada di tempatnya.",
+   ""
+  ],
+  "Show file extensions and hidden files": [
+   "Tampilkan ekstensi file dan file tersembunyi",
+   "Membuat Explorer menampilkan akhiran file nyata seperti .pdf atau .exe dan file tersembunyi. Membantu Anda mengenali file palsu seperti invoice.pdf.exe.",
+   "Bilah tugas berkedip sejenak."
+  ],
+  "Hide hidden files again": [
+   "Sembunyikan kembali file tersembunyi",
+   "Kembali ke default Explorer dan menyembunyikan sistem dan file tersembunyi. Ekstensi file tetap terlihat.",
+   "Bilah tugas berkedip sejenak."
+  ],
+  "Open my workspace": [
+   "Buka ruang kerja saya",
+   "Membuka semua aplikasi, folder, dan situs web yang Anda daftarkan, sekaligus. Simpan sebagai file .bat untuk memulai hari kerja Anda dengan klik dua kali.",
+   "Pisahkan item dengan titik koma. Situs web memerlukan alamat lengkap, seperti https://example.com",
+   "Aplikasi, folder, atau situs web, dipisahkan oleh ;"
+  ],
+  "Add a quick note": [
+   "Tambahkan catatan singkat",
+   "Menambahkan satu baris dengan tanggal dan waktu ke Quick-Notes.txt di Desktop Anda.",
+   "",
+   "Catatan Anda"
+  ],
+  "Open my quick notes": [
+   "Buka catatan singkat saya",
+   "Membuka file Quick-Notes.txt dari Desktop Anda.",
+   ""
+  ],
+  "Remind me in a few minutes": [
+   "Ingatkan saya dalam beberapa menit",
+   "Memulai pengatur waktu tenang dan menampilkan kotak pesan ketika waktunya habis. Anda dapat tetap menggunakan Cmdchest sementara itu.",
+   "",
+   "Ingatkan saya dalam berapa menit?"
+  ],
+  "Keep the PC awake": [
+   "Jaga agar PC tetap terjaga",
+   "Menghentikan penguncian layar dan PC dari mode tidur selama waktu tertentu, misalnya selama pengunduhan atau presentasi yang lama. Tutup jendela untuk menghentikannya.",
+   "Berjalan di jendelanya sendiri. Tutup jendela itu agar PC tertidur lagi.",
+   "Biarkan PC tetap aktif selama berapa menit?"
+  ],
+  "Copy the current date and time": [
+   "Salin tanggal dan waktu saat ini",
+   "Menyalin tanggal dan waktu, seperti 04-10-2026 14:30, ke papan klip sehingga Anda dapat menempelkannya di mana saja.",
+   ""
+  ],
+  "Switch Windows to dark mode": [
+   "Alihkan Windows ke mode gelap",
+   "Mengaktifkan tema gelap untuk Windows dan aplikasi. Lebih nyaman di mata di malam hari.",
+   ""
+  ],
+  "Switch Windows to light mode": [
+   "Alihkan Windows ke mode terang",
+   "Mengaktifkan kembali tema terang untuk Windows dan aplikasi.",
+   ""
+  ],
+  "Snipping Tool": [
+   "Alat Pemotong",
+   "Ambil tangkapan layar suatu area, jendela, atau seluruh layar.",
+   ""
+  ],
+  "Calculator": [
+   "Kalkulator",
+   "Membuka kalkulator Windows.",
+   ""
+  ],
+  "Notepad": [
+   "buku catatan",
+   "Membuka file teks kosong untuk catatan cepat.",
+   ""
+  ],
+  "Clipboard history settings": [
+   "Pengaturan riwayat papan klip",
+   "Aktifkan riwayat papan klip, lalu tekan Windows + V untuk menempelkan apa pun yang Anda salin baru-baru ini.",
+   ""
+  ],
+  "All Windows settings in one folder": [
+   "Semua pengaturan Windows dalam satu folder",
+   "Membuka folder \"Mode Dewa\" tersembunyi yang mencantumkan setiap pengaturan Windows di satu tempat yang dapat dicari.",
+   ""
+  ],
+  "Open Documents": [
+   "Buka Dokumen",
+   "Membuka folder Dokumen Anda.",
+   ""
+  ],
+  "Open Desktop": [
+   "Buka Desktop",
+   "Buka folder Desktop Anda.",
+   ""
+  ],
+  "Open the Temp folder": [
+   "Buka folder Temp",
+   "Membuka folder tempat program menyimpan file sementara.",
+   ""
+  ],
+  "Security checkup": [
+   "Pemeriksaan keamanan",
+   "Memeriksa perlindungan paling penting sekaligus: perlindungan virus, firewall, UAC, Remote Desktop, akun Tamu, enkripsi, dan usia pembaruan. Setiap baris ditandai OK atau layak untuk dilihat.",
+   "Hanya membaca pengaturan. Tidak ada yang berubah."
+  ],
+  "Scheduled tasks to review": [
+   "Tugas terjadwal untuk ditinjau",
+   "Mencantumkan tugas otomatis yang tidak berasal dari Microsoft. Malware sering kali bersembunyi di sini, jadi apa pun yang tidak Anda kenali layak untuk dilihat.",
+   ""
+  ],
+  "Recent failed sign-ins": [
+   "Proses masuk yang gagal baru-baru ini",
+   "Menampilkan 20 kali terakhir seseorang salah mengetik kata sandi di PC ini, dengan nama akun dan dari mana asalnya.",
+   ""
+  ],
+  "Defender exclusions": [
+   "Pengecualian pembela",
+   "Menampilkan folder, jenis file, dan program yang diminta untuk diabaikan oleh Windows Defender. Malware terkadang menambahkan dirinya sendiri di sini.",
+   ""
+  ],
+  "Turn on virus protection": [
+   "Aktifkan perlindungan virus",
+   "Mengaktifkan kembali perlindungan real-time Windows Defender.",
+   "Tidak melakukan apa pun jika antivirus lain atau kebijakan perusahaan mengatur perlindungan."
+  ],
+  "Turn on the firewall": [
+   "Nyalakan firewallnya",
+   "Mengaktifkan Windows Firewall untuk semua jenis jaringan.",
+   ""
+  ],
+  "Scan a file or folder for viruses": [
+   "Pindai file atau folder dari virus",
+   "Meminta Windows Defender untuk memindai satu file atau folder, misalnya unduhan yang Anda tidak yakin.",
+   "",
+   "Jalur lengkap file atau folder"
+  ],
+  "Check a file's digital signature": [
+   "Periksa tanda tangan digital file",
+   "Menunjukkan apakah suatu program ditandatangani oleh penerbit yang dikenal dan tidak diubah setelah penandatanganan.",
+   "Status Valid artinya tanda tangan masih utuh. NotSigned umum digunakan untuk peralatan berukuran kecil dan bukan merupakan bukti bahaya.",
+   "Jalur lengkap file"
+  ],
+  "Block a program from the internet": [
+   "Blokir program dari internet",
+   "Menambahkan aturan firewall yang menghentikan satu program mengirimkan data keluar.",
+   "Program ini mungkin berhenti bekerja dengan baik jika memerlukan internet.",
+   "Jalur lengkap program (.exe)"
+  ],
+  "List programs I blocked": [
+   "Daftar program yang saya blokir",
+   "Menampilkan program yang diblokir dengan alat di atas.",
+   ""
+  ],
+  "Unblock all programs I blocked": [
+   "Buka blokir semua program yang saya blokir",
+   "Menghapus setiap blok firewall yang dibuat dengan Cmdchest.",
+   ""
+  ],
+  "Turn off Remote Desktop": [
+   "Matikan Desktop Jarak Jauh",
+   "Menghentikan komputer lain agar tidak terhubung ke PC ini dengan Remote Desktop. Lebih aman jika Anda tidak pernah menggunakannya.",
+   ""
+  ],
+  "Generate a strong password": [
+   "Hasilkan kata sandi yang kuat",
+   "Membuat kata sandi acak yang sulit ditebak dan menyalinnya ke clipboard. Karakter yang membingungkan seperti 0 dan O tidak disertakan.",
+   "Tempelkan ke pengelola kata sandi Anda segera. Itu tidak disimpan di mana pun.",
+   "Berapa banyak karakter? (minimal 8)"
+  ],
+  "Clear the clipboard": [
+   "Kosongkan papan klip",
+   "Menghapus apa pun yang terakhir Anda salin, seperti kata sandi.",
+   ""
+  ],
+  "Clear the recent files list": [
+   "Hapus daftar file terbaru",
+   "Menghapus daftar file yang baru dibuka yang disimpan Windows untuk akun Anda.",
+   ""
+  ],
+  "Wipe free space on a drive": [
+   "Hapus ruang kosong di drive",
+   "Menimpa ruang kosong pada drive sehingga file yang Anda hapus sebelumnya tidak dapat dipulihkan lagi. File normal Anda tidak disentuh.",
+   "Membutuhkan waktu lama pada drive besar dan sementara itu memperlambat PC. Setelah ini, file yang terhapus tidak dapat dipulihkan.",
+   "Huruf drive yang mana? (misalnya C)"
+  ],
+  "List preinstalled apps": [
+   "Daftar aplikasi yang sudah diinstal sebelumnya",
+   "Mencantumkan aplikasi Store yang diinstal untuk akun Anda, dengan nama persisnya. Gunakan sebelum menghapus apa pun.",
+   ""
+  ],
+  "Remove promo and sponsored apps": [
+   "Hapus promo dan aplikasi bersponsor",
+   "Menghapus game, aplikasi sosial, dan streaming yang dipasang Windows sebagai iklan (Candy Crush, TikTok, Facebook, Netflix, dan sejenisnya) untuk akun Anda.",
+   "Hanya akun Anda sendiri yang diubah. Anda bisa mendapatkannya kembali dari Microsoft Store."
+  ],
+  "Remove rarely used Microsoft apps": [
+   "Hapus aplikasi Microsoft yang jarang digunakan",
+   "Menghapus aplikasi Microsoft yang tidak pernah dibuka kebanyakan orang: Berita, Cuaca, Tips, hub Office, Solitaire, Hub Umpan Balik, Peta, Skype, alat 3D, Clipchamp, dan Teams (pribadi).",
+   "Hanya akun Anda sendiri yang diubah. Foto, Kalkulator, Notepad, Paint, Store, dan Xbox disimpan."
+  ],
+  "Remove one app by name": [
+   "Hapus satu aplikasi berdasarkan nama",
+   "Menghapus setiap aplikasi Store terinstal yang namanya berisi teks Anda, misalnya Weather atau Clipchamp.",
+   "Periksa namanya dengan Daftar aplikasi pra-instal terlebih dahulu. Teks singkat dapat cocok dengan lebih dari satu aplikasi.",
+   "Bagian dari nama aplikasi (misalnya Clipchamp)"
+  ],
+  "Reinstall built-in apps": [
+   "Instal ulang aplikasi bawaan",
+   "Mendaftarkan ulang aplikasi Windows untuk setiap pengguna. Membawa kembali aplikasi yang dihapus dan sering kali memperbaiki menu Mulai, Pengaturan, atau Toko yang rusak.",
+   "Teks kesalahan berwarna merah normal di sini. Beberapa paket tidak dapat didaftarkan lagi."
+  ],
+  "Uninstall OneDrive": [
+   "Copot pemasangan OneDrive",
+   "Menghapus aplikasi OneDrive. File yang sudah diunduh di folder OneDrive Anda tetap ada di PC ini.",
+   "File yang hanya ada di cloud TIDAK ada di PC ini. Pastikan semuanya sudah selesai disinkronkan dan tersedia secara offline terlebih dahulu."
+  ],
+  "Install OneDrive again": [
+   "Instal OneDrive lagi",
+   "Menginstal OneDrive saat ini dari manajer paket Windows.",
+   "Membutuhkan Windows Package Manager (winget) dan internet."
+  ],
+  "Turn down telemetry": [
+   "Matikan telemetri",
+   "Menghentikan layanan Pengalaman Pengguna Terhubung (DiagTrack), menurunkan kebijakan data diagnostik, dan menonaktifkan tugas terjadwal pengumpulan data Microsoft.",
+   "Windows Home dan Pro selalu menyimpan data diagnostik minimum yang diperlukan. Ini tidak dapat menghapusnya sepenuhnya."
+  ],
+  "Restore telemetry defaults": [
+   "Pulihkan default telemetri",
+   "Membalikkan Matikan telemetri: layanan, kebijakan, dan tugas terjadwal kembali ke default Windows.",
+   ""
+  ],
+  "Turn off ads and suggestions": [
+   "Matikan iklan dan saran",
+   "Menghentikan aplikasi dan saran yang dipromosikan di Mulai, Pengaturan dan layar kunci, pemasangan aplikasi senyap, dan ID iklan Anda.",
+   "Berlaku untuk akun Anda. Keluar dan masuk kembali untuk melihat semua perubahan."
+  ],
+  "Restore ads and suggestions": [
+   "Pulihkan iklan dan saran",
+   "Membalikkan Matikan iklan dan saran.",
+   ""
+  ],
+  "Turn off activity history": [
+   "Matikan riwayat aktivitas",
+   "Menghentikan Windows merekam dan mengunggah aplikasi, file, dan situs yang Anda gunakan (Garis Waktu dan umpan aktivitas).",
+   ""
+  ],
+  "Restore activity history": [
+   "Pulihkan riwayat aktivitas",
+   "Membalikkan Matikan riwayat aktivitas.",
+   ""
+  ],
+  "Turn off Bing web results in Start": [
+   "Matikan hasil web Bing di Mulai",
+   "Menjaga pencarian Start dan Windows tetap lokal: tidak ada hasil web, tidak ada saran Bing.",
+   "Bilah tugas berkedip saat Explorer dimulai ulang."
+  ],
+  "Restore Bing web results in Start": [
+   "Pulihkan hasil web Bing di Mulai",
+   "Membalikkan Matikan hasil web Bing di Mulai.",
+   ""
+  ],
+  "Turn off Windows Recall": [
+   "Matikan Windows Ingat",
+   "Menghentikan Windows Recall agar tidak menyimpan cuplikan layar Anda: menetapkan kebijakan dan menonaktifkan fitur Recall.",
+   "Hanya ada di Windows 11 24H2 atau lebih baru. Kesalahan Recall tidak diketahui berarti PC Anda tidak memilikinya."
+  ],
+  "Bring Windows Recall back": [
+   "Kembalikan Windows Recall",
+   "Membalikkan Matikan Windows Recall.",
+   ""
+  ],
+  "Turn off Microsoft Copilot": [
+   "Matikan Microsoft Kopilot",
+   "Menetapkan kebijakan yang menonaktifkan Copilot dan menghapus aplikasi Copilot dari akun Anda.",
+   "Microsoft mengubah cara kerja Copilot dari waktu ke waktu, jadi pada versi yang sangat baru, hal ini mungkin tidak berpengaruh."
+  ],
+  "Bring Microsoft Copilot back": [
+   "Kembalikan Microsoft Copilot",
+   "Membalikkan Matikan Microsoft Copilot. Aplikasinya sendiri berasal dari Microsoft Store.",
+   ""
+  ],
+  "Turn off Widgets": [
+   "Matikan Widget",
+   "Mematikan panel Widget dan umpan beritanya, yang juga menghentikan proses latar belakangnya.",
+   "Mulai ulang Windows agar perubahan diterapkan di mana saja."
+  ],
+  "Turn Widgets back on": [
+   "Aktifkan kembali Widget",
+   "Membalikkan Matikan Widget.",
+   ""
+  ],
+  "Turn off Game Bar recording": [
+   "Matikan rekaman Game Bar",
+   "Menonaktifkan perekaman permainan di latar belakang dan hamparan pengambilan. Dapat mengurangi stutter pada beberapa game.",
+   "Pintasan Xbox Game Bar Anda (Windows + G) mungkin berhenti berfungsi."
+  ],
+  "Turn Game Bar recording back on": [
+   "Aktifkan kembali rekaman Game Bar",
+   "Membalikkan Matikan rekaman Game Bar.",
+   ""
+  ],
+  "Stop sharing updates with other PCs": [
+   "Berhenti berbagi pembaruan dengan PC lain",
+   "Menonaktifkan berbagi pembaruan peer-to-peer (Optimasi Pengiriman), sehingga PC Anda tidak lagi mengunggah pembaruan Windows ke orang asing melalui koneksi internet Anda.",
+   ""
+  ],
+  "Allow update sharing again": [
+   "Izinkan berbagi pembaruan lagi",
+   "Membalikkan Berhenti berbagi pembaruan dengan PC lain.",
+   ""
+  ],
+  "Privacy essentials (all in one)": [
+   "Pentingnya privasi (semuanya dalam satu)",
+   "Menerapkan lima penyesuaian privasi secara bersamaan: telemetri tidak aktif, tidak ada iklan dan saran, tidak ada riwayat aktivitas, tidak ada Bing di Mulai, tidak ada berbagi pembaruan.",
+   "Tidak ada yang dihapus dari Windows. Setiap penyesuaian memiliki pembatalannya sendiri, dan Pulihkan semua yang di bawah akan membalikkan kelimanya."
+  ],
+  "Restore privacy defaults": [
+   "Kembalikan default privasi",
+   "Membalikkan hal-hal penting Privasi (semua dalam satu) sekaligus.",
+   ""
+  ],
+  "Classic right-click menu (Windows 11)": [
+   "Menu klik kanan klasik (Windows 11)",
+   "Langsung menampilkan menu konteks gaya lama secara lengkap, tanpa klik tambahan \"Tampilkan opsi lainnya\".",
+   "Hanya Windows 11. Bilah tugas berkedip saat Explorer dimulai ulang."
+  ],
+  "Modern right-click menu (Windows 11)": [
+   "Menu klik kanan modern (Windows 11)",
+   "Membalikkan menu klik kanan Klasik: kembali ke menu singkat Windows 11.",
+   ""
+  ],
+  "Taskbar icons on the left": [
+   "Ikon bilah tugas di sebelah kiri",
+   "Memindahkan tombol Mulai dan ikon bilah tugas ke tepi kiri, seperti Windows 10.",
+   "Hanya Windows 11."
+  ],
+  "Taskbar icons in the center": [
+   "Ikon bilah tugas di tengah",
+   "Membalikkan ikon Taskbar di sebelah kiri.",
+   ""
+  ],
+  "Clean up the taskbar": [
+   "Bersihkan bilah tugas",
+   "Menyembunyikan kotak Pencarian dan tombol Tampilan Tugas untuk mengosongkan ruang bilah tugas.",
+   "Anda masih dapat mencari dengan menekan tombol Windows dan mengetik."
+  ],
+  "Show Search and Task View again": [
+   "Tampilkan Pencarian dan Tampilan Tugas lagi",
+   "Membalikkan Bersihkan bilah tugas.",
+   ""
+  ],
+  "Explorer opens to This PC": [
+   "Explorer terbuka ke PC ini",
+   "Membuat File Explorer dimulai di PC ini (drive Anda) dan bukan di Rumah.",
+   ""
+  ],
+  "Explorer opens to Home": [
+   "Explorer terbuka ke Beranda",
+   "Reverses Explorer terbuka untuk PC ini.",
+   ""
+  ],
+  "Turn off transparency effects": [
+   "Matikan efek transparansi",
+   "Mematikan keburaman tembus pandang di Mulai, bilah tugas, dan jendela. Sedikit lebih cepat pada grafik lemah.",
+   ""
+  ],
+  "Turn transparency effects back on": [
+   "Aktifkan kembali efek transparansi",
+   "Membalikkan Matikan efek transparansi.",
+   ""
+  ],
+  "Stop the Sticky Keys popup": [
+   "Hentikan popup Sticky Keys",
+   "Menghentikan popup \"Sticky Keys\" yang muncul saat Anda menekan Shift lima kali, sebuah gangguan umum dalam game.",
+   "Keluar dan masuk kembali untuk melamar."
+  ],
+  "Restore the Sticky Keys shortcut": [
+   "Pulihkan pintasan Sticky Keys",
+   "Membalikkan popup Hentikan Tombol Lengket.",
+   ""
+  ],
+  "Turn off mouse acceleration": [
+   "Matikan akselerasi mouse",
+   "Menonaktifkan \"Tingkatkan presisi penunjuk\" sehingga kursor bergerak pada jarak yang sama tidak peduli seberapa cepat Anda menggeser. Populer untuk game dan desain.",
+   "Keluar dan masuk kembali untuk melamar."
+  ],
+  "Turn mouse acceleration back on": [
+   "Aktifkan kembali akselerasi mouse",
+   "Membalikkan Matikan akselerasi mouse.",
+   ""
+  ],
+  "Turn off Fast Startup": [
+   "Matikan Startup Cepat",
+   "Membuat Shut down menjadi shutdown yang sebenarnya. Memperbaiki masalah aneh setelah dimatikan, pembaruan yang tidak pernah selesai, dan masalah dual-boot.",
+   "Sepatu bot dingin bisa lebih lambat beberapa detik."
+  ],
+  "Turn Fast Startup back on": [
+   "Aktifkan kembali Fast Startup",
+   "Membalikkan Matikan Fast Startup.",
+   ""
+  ],
+  "Allow very long file paths": [
+   "Izinkan jalur file yang sangat panjang",
+   "Mencabut batas jalur 260 karakter lama untuk aplikasi yang mendukungnya. Bermanfaat untuk pengembang dan pohon folder dalam.",
+   "Didokumentasikan oleh Microsoft. Aplikasi harus ikut serta untuk mendapatkan manfaat."
+  ],
+  "Go back to short file paths": [
+   "Kembali ke jalur file pendek",
+   "Membalikkan Izinkan jalur file yang sangat panjang.",
+   ""
+  ],
+  "Enable Ultimate Performance power plan": [
+   "Aktifkan paket daya Performa Ultimate",
+   "Menambahkan paket Performa Ultimate yang tersembunyi dan beralih ke paket tersebut. Ini menjaga CPU pada kecepatan penuh dan memotong penundaan mikro.",
+   "Menggunakan lebih banyak tenaga dan panas. Tidak ditawarkan di beberapa laptop. Kembali dengan Paket daya: Seimbang."
+  ],
+  "Restart a service": [
+   "Mulai ulang layanan",
+   "Menghentikan dan memulai layanan Windows. Perbaikan klasik untuk fitur yang berhenti berfungsi.",
+   "Program yang bergantung pada layanan mungkin berhenti sejenak.",
+   "Nama layanan (misalnya Spooler, wuauserv, bthserv)"
+  ],
+  "Stop a service": [
+   "Hentikan layanan",
+   "Menghentikan layanan Windows yang sedang berjalan hingga dimulai kembali atau PC dihidupkan ulang.",
+   "Menghentikan layanan sistem dapat merusak fitur. Gunakan Daftar layanan yang berjalan untuk memeriksa nama.",
+   "Nama layanan (misalnya Spooler, wuauserv, bthserv)"
+  ],
+  "Start a service": [
+   "Mulai layanan",
+   "Memulai layanan Windows yang dihentikan.",
+   "",
+   "Nama layanan (misalnya Spooler, wuauserv, bthserv)"
+  ],
+  "Disable a service": [
+   "Nonaktifkan layanan",
+   "Menghentikan layanan DAN menghentikannya memulai dengan Windows. Gunakan ini untuk menjaga sesuatu yang tidak Anda perlukan agar tidak berjalan.",
+   "Menonaktifkan layanan yang salah dapat menghentikan kerja fitur Windows. Tuliskan namanya sehingga Anda dapat mengaturnya kembali ke Otomatis di Layanan.",
+   "Nama layanan (misalnya Spooler, wuauserv, bthserv)"
+  ],
+  "List running services": [
+   "Daftar layanan yang berjalan",
+   "Mencantumkan layanan yang sedang berjalan saat ini.",
+   ""
+  ],
+  "End a program by name": [
+   "Akhiri program berdasarkan nama",
+   "Menutup paksa setiap salinan program yang sedang berjalan, misalnya program yang dibekukan.",
+   "Pekerjaan yang belum disimpan dalam program itu akan hilang.",
+   "Nama file program (misalnya notepad.exe)"
+  ],
+  "End programs that are not responding": [
+   "Akhiri program yang tidak merespons",
+   "Menutup paksa setiap program yang Windows tandai sebagai tidak merespons.",
+   "Pekerjaan yang belum disimpan dalam program tersebut akan hilang."
+  ],
+  "Run a scheduled task now": [
+   "Jalankan tugas terjadwal sekarang",
+   "Segera memulai salah satu tugas terjadwal Windows, misalnya pencadangan harian Anda.",
+   "Gunakan nama tugas yang tepat dari Penjadwal Tugas.",
+   "Nama tugas (misalnya Cmdchest Pencadangan Harian)"
+  ],
+  "Show the PATH entries": [
+   "Tampilkan entri PATH",
+   "Menampilkan setiap folder di PATH Anda, satu per baris. Berguna ketika suatu perintah tidak ditemukan.",
+   ""
+  ],
+  "Add a folder to my PATH": [
+   "Tambahkan folder ke PATH saya",
+   "Menambahkan folder ke PATH akun Anda, sehingga Anda dapat menjalankan programnya dari jendela terminal mana pun.",
+   "Hanya memengaruhi akun Anda. Buka terminal baru setelahnya.",
+   "Folder untuk ditambahkan"
+  ],
+  "Use Cloudflare DNS (1.1.1.1)": [
+   "Gunakan DNS Cloudflare (1.1.1.1)",
+   "Mengalihkan koneksi aktif Anda ke Cloudflare DNS. Seringkali lebih cepat dan lebih pribadi dibandingkan DNS penyedia Anda.",
+   "Kembali dengan Gunakan DNS otomatis."
+  ],
+  "Use Google DNS (8.8.8.8)": [
+   "Gunakan Google DNS (8.8.8.8)",
+   "Mengalihkan koneksi aktif Anda ke DNS Publik Google.",
+   "Kembali dengan Gunakan DNS otomatis."
+  ],
+  "Use Quad9 DNS (9.9.9.9)": [
+   "Gunakan DNS Quad9 (9.9.9.9)",
+   "Mengalihkan koneksi aktif Anda ke Quad9, yang memblokir situs berbahaya yang diketahui.",
+   "Kembali dengan Gunakan DNS otomatis."
+  ],
+  "Use automatic DNS": [
+   "Gunakan DNS otomatis",
+   "Memberikan kontrol DNS kembali ke router atau penyedia Anda pada semua koneksi aktif.",
+   ""
+  ],
+  "Wi-Fi history report": [
+   "Laporan riwayat Wi-Fi",
+   "Buat laporan terperinci tentang koneksi dan kegagalan Wi-Fi Anda selama beberapa hari terakhir dan membukanya di browser Anda.",
+   "Laptop dan PC dengan Wi-Fi saja."
+  ],
+  "Nearby Wi-Fi networks": [
+   "Jaringan Wi-Fi terdekat",
+   "Mencantumkan jaringan Wi-Fi dalam jangkauan dengan kekuatan sinyal dan saluran. Berguna untuk menemukan saluran gratis.",
+   ""
+  ],
+  "Test if a port is open": [
+   "Uji apakah port terbuka",
+   "Memeriksa apakah komputer atau server menerima koneksi pada port tertentu, misalnya 443 untuk situs web aman.",
+   "",
+   "Alamat atau situs web",
+   "Nomor pelabuhan"
+  ],
+  "Quick download speed test": [
+   "Tes kecepatan unduh cepat",
+   "Mengunduh file uji 25 MB dan memberi tahu Anda perkiraan kecepatan unduh.",
+   "Menggunakan sekitar 25 MB data dan kontak speed.cloudflare.com."
+  ],
+  "Network adapter speeds": [
+   "Kecepatan adaptor jaringan",
+   "Cantumkan adaptor jaringan Anda dengan status, kecepatan tautan, dan alamat MAC.",
+   ""
+  ],
+  "Restart network adapters": [
+   "Mulai ulang adaptor jaringan",
+   "Mematikan dan menghidupkan kembali setiap adaptor jaringan yang aktif. Memperbaiki koneksi yang aktif tetapi macet.",
+   "Koneksi Anda terputus selama beberapa detik."
+  ],
+  "Export saved Wi-Fi networks": [
+   "Ekspor jaringan Wi-Fi yang disimpan",
+   "Menyimpan setiap profil Wi-Fi, termasuk kata sandi, sebagai file di Desktop Anda. Cadangan yang berguna sebelum menginstal ulang Windows.",
+   "File tersebut berisi kata sandi Wi-Fi Anda dalam teks biasa. Jaga kerahasiaannya dan hapus setelah selesai."
+  ],
+  "Sync the clock": [
+   "Sinkronkan jam",
+   "Meminta server waktu internet untuk mengoreksi jam PC Anda. Memperbaiki kesalahan sertifikat dan masuk yang disebabkan oleh waktu yang salah.",
+   ""
+  ],
+  "Open the hosts file": [
+   "Buka file host",
+   "Membuka file host di Notepad. Ini memetakan nama situs web ke alamat dan sering digunakan untuk memblokir situs.",
+   "Ambil cadangan terlebih dahulu. Jalur yang salah dapat membuat situs web tidak dapat dijangkau."
+  ],
+  "Back up the hosts file": [
+   "Cadangkan file host",
+   "Menyalin file host ke Desktop Anda.",
+   ""
+  ],
+  "Show the hosts file": [
+   "Tampilkan file host",
+   "Cetak file host di sini.",
+   ""
+  ],
+  "Block a website on this PC": [
+   "Blokir situs web di PC ini",
+   "Menambahkan situs ke file host sehingga tidak dapat dibuka di browser apa pun di PC ini. Bagus untuk menghilangkan gangguan.",
+   "Hanya mempengaruhi PC ini. Hapus lagi dengan Buka blokir situs yang saya blokir.",
+   "Situs web yang akan diblokir (misalnya example.com)"
+  ],
+  "Unblock sites I blocked": [
+   "Buka blokir situs yang saya blokir",
+   "Menghapus setiap situs yang diblokir dengan Cmdchest dari file host. Kalimat Anda sendiri tetap tidak tersentuh.",
+   ""
+  ],
+  "Fix the Microsoft Store": [
+   "Perbaiki Toko Microsoft",
+   "Menghapus cache Toko. Memperbaiki Toko yang tidak dapat dibuka, dimuat, atau diunduh.",
+   "Jendela kosong muncul sesaat, lalu Store terbuka."
+  ],
+  "Repair Start menu and taskbar": [
+   "Perbaiki menu Mulai dan bilah tugas",
+   "Daftarkan ulang aplikasi yang menampilkan menu Mulai, bilah tugas, dan pencarian. Memperbaiki tombol Mulai yang tidak responsif atau bilah tugas kosong.",
+   "Nyalakan kembali PC setelahnya."
+  ],
+  "Rebuild icon and thumbnail cache": [
+   "Bangun kembali ikon dan cache thumbnail",
+   "Menghapus cache ikon dan thumbnail sehingga Windows menggambar ulangnya. Memperbaiki ikon yang kosong, salah, atau lama.",
+   "Bilah tugas berkedip dan folder menggambar ulang pratinjaunya secara perlahan pada awalnya."
+  ],
+  "Rebuild the search index": [
+   "Bangun kembali indeks pencarian",
+   "Menghapus indeks Pencarian Windows sehingga dibangun kembali dari awal. Memperbaiki pencarian yang tidak menemukan apa pun atau menggunakan banyak CPU.",
+   "Pembangunan kembali dapat memakan waktu beberapa menit hingga beberapa jam."
+  ],
+  "Fix Bluetooth": [
+   "Perbaiki Bluetooth",
+   "Mulai ulang layanan Bluetooth. Memperbaiki perangkat yang tidak dapat terhubung atau hilang.",
+   "Perangkat Bluetooth yang terhubung terputus sejenak."
+  ],
+  "Boot into Safe Mode on next restart": [
+   "Boot ke Safe Mode pada restart berikutnya",
+   "Membuat Windows mulai dalam Mode Aman di lain waktu. Berguna untuk menghapus software atau driver yang membandel.",
+   "Windows terus melakukan booting ke Safe Mode hingga Anda menjalankan Return to normal startup."
+  ],
+  "Return to normal startup": [
+   "Kembali ke permulaan normal",
+   "Menghapus pengaturan Safe Mode sehingga Windows mulai normal kembali.",
+   ""
+  ],
+  "Disk reliability counters": [
+   "Penghitung keandalan disk",
+   "Menunjukkan suhu, keausan, dan kesalahan baca/tulis yang dilaporkan oleh drive itu sendiri, jika drive tersebut mendukungnya.",
+   ""
+  ],
+  "Memory (RAM) modules": [
+   "Modul memori (RAM).",
+   "Menunjukkan setiap memory stick: ukuran, kecepatan, pabrikan dan slot.",
+   ""
+  ],
+  "Motherboard and BIOS": [
+   "Papan Utama dan BIOS",
+   "Menampilkan model motherboard, versi dan tanggal BIOS, serta model PC.",
+   ""
+  ],
+  "Performance benchmark (WinSAT)": [
+   "Tolok ukur kinerja (WinSAT)",
+   "Menjalankan benchmark Windows bawaan untuk CPU, memori, disk, dan grafik, lalu menampilkan skornya.",
+   "Jangan gunakan PC saat sedang berjalan, untuk mendapatkan skor yang akurat."
+  ],
+  "Export my app list": [
+   "Ekspor daftar aplikasi saya",
+   "Menyimpan daftar aplikasi yang Anda instal ke Desktop, sehingga Anda dapat menginstal ulang semuanya di PC baru.",
+   "Membutuhkan Manajer Paket Windows (winget)."
+  ],
+  "Install apps from a list": [
+   "Instal aplikasi dari daftar",
+   "Menginstal setiap aplikasi dari daftar yang Anda ekspor sebelumnya dengan Ekspor daftar aplikasi saya.",
+   "Menginstal banyak aplikasi sekaligus.",
+   "Jalur lengkap daftar .json"
+  ],
+  "Install popular free apps": [
+   "Instal aplikasi gratis yang populer",
+   "Menginstal 7-Zip, VLC, Notepad++, PowerToys, dan pencarian Semuanya, lima alat gratis yang diinginkan kebanyakan orang.",
+   "Membutuhkan winget dan internet."
+  ],
+  "Install Windows Subsystem for Linux": [
+   "Instal Subsistem Windows untuk Linux",
+   "Instal WSL dengan Ubuntu sehingga Anda dapat menjalankan perintah Linux di dalam Windows.",
+   "Perlu restart setelahnya."
+  ],
+  "Update Windows Subsystem for Linux": [
+   "Perbarui Subsistem Windows untuk Linux",
+   "Memperbarui komponen WSL ke versi terbaru.",
+   ""
+  ],
+  "Turn on Windows Sandbox": [
+   "Aktifkan Kotak Pasir Windows",
+   "Memungkinkan Windows sekali pakai dan sekali pakai untuk menguji file berisiko dengan aman.",
+   "Membutuhkan Windows Pro atau lebih baru. Mulai ulang setelahnya."
+  ],
+  "Turn on Hyper-V": [
+   "Nyalakan Hyper-V",
+   "Mengaktifkan mesin virtual Microsoft.",
+   "Membutuhkan Windows Pro atau lebih baru. Mulai ulang setelahnya."
+  ],
+  "Turn on .NET Framework 3.5": [
+   "Aktifkan .NET Framework 3.5",
+   "Menginstal .NET 3.5 lama yang masih diperlukan oleh beberapa program dan game lama.",
+   "Membutuhkan akses internet."
+  ],
+  "Sound control panel": [
+   "Panel kontrol suara",
+   "Jendela suara klasik: perangkat pemutaran dan perekaman.",
+   ""
+  ],
+  "Mouse settings": [
+   "Pengaturan tetikus",
+   "Jendela mouse klasik: tombol, kecepatan penunjuk, dan pengguliran.",
+   ""
+  ],
+  "Internet options": [
+   "Pilihan internet",
+   "Jendela Opsi Internet klasik: proxy, sertifikat, dan pengaturan browser lama.",
+   ""
+  ],
+  "Local Users and Groups": [
+   "Pengguna dan Grup Lokal",
+   "Membuat, menonaktifkan, atau mengatur ulang akun pengguna lokal. Tidak tersedia di Windows Home.",
+   ""
+  ],
+  "Local Security Policy": [
+   "Kebijakan Keamanan Lokal",
+   "Kata sandi tingkat lanjut, audit, dan aturan keamanan. Tidak tersedia di Windows Home.",
+   "Kebijakan yang salah dapat menghalangi Anda mengakses fitur atau akun."
+  ],
+  "Windows Firewall (advanced)": [
+   "Windows Firewall (lanjutan)",
+   "Konsol firewall terperinci dengan aturan masuk dan keluar.",
+   ""
+  ],
+  "Performance Monitor": [
+   "Pemantau Kinerja",
+   "Grafik langsung dan log penghitung CPU, memori, disk, dan jaringan.",
+   ""
+  ],
+  "Resource Monitor": [
+   "Pemantau Sumber Daya",
+   "Lihat program mana yang menggunakan CPU, memori, disk, dan jaringan saat ini.",
+   ""
+  ],
+  "Remote Desktop Connection": [
+   "Koneksi Desktop Jarak Jauh",
+   "Hubungkan ke PC lain dengan Remote Desktop.",
+   ""
+  ],
+  "Automatic sign-in settings": [
+   "Pengaturan masuk otomatis",
+   "Atur Windows untuk masuk tanpa kata sandi, atau kelola akun pengguna.",
+   "Masuk otomatis memungkinkan siapa pun yang memiliki PC membuka akun Anda."
+  ],
+  "Malicious Software Removal Tool": [
+   "Alat Penghapus Perangkat Lunak Berbahaya",
+   "Pemindai malware milik Microsoft yang disertakan dengan pembaruan Windows.",
+   ""
+  ],
+  "Turn off old SMBv1 file sharing": [
+   "Matikan berbagi file SMBv1 lama",
+   "Menonaktifkan protokol SMBv1 usang yang digunakan untuk menyebarkan ransomware lama.",
+   "Perangkat yang sangat tua, seperti kotak NAS atau pemindai kuno, mungkin berhenti terhubung."
+  ],
+  "Turn on ransomware protection": [
+   "Aktifkan perlindungan ransomware",
+   "Mengaktifkan akses folder Terkendali, yang memblokir program tak dikenal mengubah Dokumen, Gambar, dan Desktop Anda.",
+   "Program tepercaya yang diblokir harus diizinkan di Keamanan Windows."
+  ],
+  "Turn off ransomware protection": [
+   "Matikan perlindungan ransomware",
+   "Membalikkan Aktifkan perlindungan ransomware.",
+   ""
+  ],
+  "Block potentially unwanted apps": [
+   "Blokir aplikasi yang mungkin tidak diinginkan",
+   "Membuat Defender memblokir adware dan paket perangkat lunak sampah selama pengunduhan dan pemasangan.",
+   ""
+  ],
+  "Create a Cmdchest shortcut on the Desktop": [
+   "Buat pintasan Cmdchest di Desktop",
+   "Letakkan ikon Cmdchest di Desktop Anda yang memulai alat tersebut (alat ini meminta hak admin dengan sendirinya).",
+   ""
+  ],
+  "Display": [
+   "Tampilan",
+   "Resolusi layar, skala, lampu malam, dan beberapa monitor.",
+   ""
+  ],
+  "Sound": [
+   "Suara",
+   "Perangkat volume, keluaran dan masukan.",
+   ""
+  ],
+  "Bluetooth and devices": [
+   "Bluetooth dan perangkat",
+   "Pasangkan perangkat Bluetooth, kelola printer, mouse, dan touchpad.",
+   ""
+  ],
+  "Default apps": [
+   "Aplikasi bawaan",
+   "Pilih aplikasi mana yang membuka setiap jenis file dan tautan.",
+   ""
+  ],
+  "Privacy and security": [
+   "Privasi dan keamanan",
+   "Izin untuk kamera, mikrofon, lokasi, dan lainnya.",
+   ""
+  ],
+  "Accounts": [
+   "Akun",
+   "Akun Anda, opsi masuk, dan pengguna lain.",
+   ""
+  ],
+  "Date and time": [
+   "Tanggal dan waktu",
+   "Zona waktu, jam dan waktu otomatis.",
+   ""
+  ],
+  "Game Mode": [
+   "Modus Permainan",
+   "Memprioritaskan game untuk permainan yang lebih lancar.",
+   ""
+  ],
+  "Accessibility": [
+   "Aksesibilitas",
+   "Ukuran teks, kaca pembesar, narator, keterangan, dan lainnya.",
+   ""
+  ],
+  "Power and battery": [
+   "Daya dan baterai",
+   "Pengatur waktu tidur, penghemat baterai, dan mode daya.",
+   ""
+  ],
+  "Night light": [
+   "Cahaya malam",
+   "Menghangatkan warna layar di malam hari.",
+   ""
+  ],
+  "Taskbar settings": [
+   "Pengaturan bilah tugas",
+   "Pilih apa yang ditampilkan bilah tugas dan tempatnya.",
+   ""
+  ],
+  "About this PC": [
+   "Tentang PC ini",
+   "Versi Windows, edisi, nama perangkat dan spesifikasi.",
+   ""
+  ]
+ }
+}
