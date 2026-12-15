@@ -66,21 +66,53 @@ def translate_line(line, tl):
     return indent + prefix + t
 
 
+TAGLINES = {
+    "ar": "نقرة واحدة. 297 أداة Windows. 12 لغة.",
+    "es": "Un clic. 297 herramientas de Windows. 12 idiomas.",
+    "fr": "Un clic. 297 outils Windows. 12 langues.",
+    "de": "Ein Klick. 297 Windows-Tools. 12 Sprachen.",
+    "zh": "一次点击。297 个 Windows 工具。12 种语言。",
+    "hi": "एक क्लिक। 297 Windows टूल। 12 भाषाएँ।",
+    "pt": "Um clique. 297 ferramentas do Windows. 12 idiomas.",
+    "ru": "Один клик. 297 инструментов Windows. 12 языков.",
+    "ja": "ワンクリック。297 個の Windows ツール。12 言語。",
+}
+
+
+def fix_bold(line):
+    """Strip stray spaces just inside **bold** spans (machine translation often adds them)."""
+    if line.count("**") < 2:
+        return line
+    parts = line.split("**")
+    for i in range(1, len(parts), 2):
+        parts[i] = parts[i].strip()
+    return "**".join(parts)
+
+
 def main():
     lines = SRC.split("\n")
     for code, tl in LANGS:
-        out = []
+        out, in_fence = [], False
         for ln in lines:
+            if ln.strip().startswith("```"):
+                in_fence = not in_fence
+                out.append(ln)
+                continue
+            if in_fence:
+                out.append(ln)
+                continue
             if needs_translation(ln):
                 try:
-                    out.append(translate_line(ln, tl))
+                    ln = fix_bold(translate_line(ln, tl))
                 except Exception as e:
                     print("warn", code, e)
-                    out.append(ln)
-            else:
-                out.append(ln)
-        (ROOT / f"README.{code}.md").write_text("\n".join(out), encoding="utf-8")
+            out.append(ln)
+        text = "\n".join(out).replace("One click. 297 Windows tools. 12 languages.", TAGLINES[code])
+        (ROOT / f"README.{code}.md").write_text(text, encoding="utf-8")
         print("wrote", f"README.{code}.md", flush=True)
+    # Arabic: replace with a hand-written RTL README built from build/README.ar.src.md
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "build" / "fix_rtl.py")], check=True)
 
 
 if __name__ == "__main__":

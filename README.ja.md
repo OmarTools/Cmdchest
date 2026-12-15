@@ -4,7 +4,7 @@
 
 <h1 align="center">Cmdchest</h1>
 
-<p align="center"><strong>One click. 297 Windows tools. 12 languages.</strong><br>
+<p align="center"><strong>ワンクリック。297 個の Windows ツール。12 言語。</strong><br>
 PC の修復、クリーニング、セキュリティ保護、調整を行うネイティブ Windows ツールボックスです。インストール、テレメトリ、推測は必要ありません。</p>
 
 <p align="center">
@@ -81,11 +81,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -STA -File .\Cmdchest.ps1
 ## 作り方
 
 ```
-Cmdchest.exe (C# ランチャー、埋め込みアイコン + バージョン情報)
-   └─ ペイロードを %LOCALAPPDATA%\Cmdchest\app に 1 回抽出します
-        §─ Cmdchest.ps1 PowerShell + WPF アプリケーション (UI、カタログ、ランナー)
-        §─ locales/*.json 翻訳パック (10 個の機械支援ロケール)
-        §─ cmdchest.ico アプリケーションアイコン
+Cmdchest.exe (C# launcher, embedded icon + version info)
+   └─ extracts payload once to %LOCALAPPDATA%\Cmdchest\app
+        ├─ Cmdchest.ps1        PowerShell + WPF application (UI, catalog, runner)
+        ├─ locales/*.json      Translation packs (10 machine-assisted locales)
+        ├─ cmdchest.ico        Application icon
         └─ cmdchest-transparent.png
 ```
 
@@ -99,13 +99,13 @@ Cmdchest.exe (C# ランチャー、埋め込みアイコン + バージョン情
 ### ソースからビルドする
 
 ```powershell
-# 1. 実行可能ファイルを再ビルドします (.NET Framework C# コンパイラを使用します)。
-Python ビルド\build_exe.py
+# 1. Rebuild the executable (uses the .NET Framework C# compiler)
+python build\build_exe.py
 
-# 2. オプション: ロケール パックを再生成します。
+# 2. Optional: regenerate locale packs
 $env:CMDOUT_STRINGS="$PWD\build\strings.json"
 powershell -NoProfile -ExecutionPolicy Bypass -File Cmdchest.ps1 -NoElevate -DumpStrings
-Python build\translate.py
+python build\translate.py
 ```
 
 ## 採用担当者および採用担当者向け

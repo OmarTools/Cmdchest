@@ -4,7 +4,7 @@
 
 <h1 align="center">Cmdchest</h1>
 
-<p align="center"><strong>One click. 297 Windows tools. 12 languages.</strong><br>
+<p align="center"><strong>Ein Klick. 297 Windows-Tools. 12 Sprachen.</strong><br>
 Eine native Windows-Toolbox, die Ihren PC repariert, bereinigt, sichert und optimiert – keine Installationen, keine Telemetrie, kein Rätselraten.</p>
 
 <p align="center">
@@ -81,11 +81,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -STA -File .\Cmdchest.ps1
 ## Wie es aufgebaut ist
 
 ```
-Cmdchest.exe (C#-Launcher, eingebettetes Symbol + Versionsinformationen)
-   └─ Extrahiert die Nutzlast einmal nach %LOCALAPPDATA%\Cmdchest\app
-        ├─ Cmdchest.ps1 PowerShell + WPF-Anwendung (UI, Katalog, Runner)
-        ├─ locales/*.json Übersetzungspakete (10 maschinengestützte Gebietsschemas)
-        ├─ cmdchest.ico Anwendungssymbol
+Cmdchest.exe (C# launcher, embedded icon + version info)
+   └─ extracts payload once to %LOCALAPPDATA%\Cmdchest\app
+        ├─ Cmdchest.ps1        PowerShell + WPF application (UI, catalog, runner)
+        ├─ locales/*.json      Translation packs (10 machine-assisted locales)
+        ├─ cmdchest.ico        Application icon
         └─ cmdchest-transparent.png
 ```
 
@@ -99,10 +99,10 @@ Cmdchest.exe (C#-Launcher, eingebettetes Symbol + Versionsinformationen)
 ### Aus dem Quellcode erstellen
 
 ```powershell
-# 1. Erstellen Sie die ausführbare Datei neu (verwendet den .NET Framework C#-Compiler).
+# 1. Rebuild the executable (uses the .NET Framework C# compiler)
 python build\build_exe.py
 
-# 2. Optional: Gebietsschemapakete neu generieren
+# 2. Optional: regenerate locale packs
 $env:CMDOUT_STRINGS="$PWD\build\strings.json"
 powershell -NoProfile -ExecutionPolicy Bypass -File Cmdchest.ps1 -NoElevate -DumpStrings
 python build\translate.py
