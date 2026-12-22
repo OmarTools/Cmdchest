@@ -27,6 +27,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="النافذة الرئيسية لـ Cmdchest: قائمة الفئات على اليسار، وبطاقات الأدوات في الوسط، ووحدة الإخراج المباشرة في الأسفل" width="860">
+</p>
+
 ---
 
 ## ما هو Cmdchest؟

@@ -27,6 +27,10 @@ Eine native Windows-Toolbox, die Ihren PC repariert, bereinigt, sichert und opti
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Cmdchest-Hauptfenster: Kategorienliste links, Werkzeugkarten in der Mitte und die Live-Ausgabekonsole unten" width="860">
+</p>
+
 ---
 
 ## Was ist Cmdchest?

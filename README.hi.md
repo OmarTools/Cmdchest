@@ -27,6 +27,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Cmdchest की मुख्य विंडो: बाईं ओर श्रेणियों की सूची, बीच में टूल कार्ड, और नीचे लाइव आउटपुट कंसोल" width="860">
+</p>
+
 ---
 
 ## Cmdchest क्या है?

@@ -27,6 +27,10 @@ Une boîte à outils Windows native qui répare, nettoie, sécurise et ajuste vo
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Fenêtre principale de Cmdchest : liste des catégories à gauche, cartes d’outils au centre et console de sortie en direct en bas" width="860">
+</p>
+
 ---
 
 ## Qu'est-ce que Cmdchest ?

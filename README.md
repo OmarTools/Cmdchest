@@ -27,6 +27,10 @@ A native Windows toolbox that repairs, cleans, secures and tunes your PC — no 
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Cmdchest main window: category list on the left, tool cards in the center, and the live output console at the bottom" width="860">
+</p>
+
 ---
 
 ## What is Cmdchest?

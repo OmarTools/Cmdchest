@@ -27,6 +27,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Cmdchest 主窗口：左侧是分类列表，中间是工具卡片，底部是实时输出控制台" width="860">
+</p>
+
 ---
 
 ## Cmdchest是什么？

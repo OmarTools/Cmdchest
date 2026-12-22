@@ -27,6 +27,10 @@ Una caja de herramientas nativa de Windows que repara, limpia, protege y ajusta 
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Ventana principal de Cmdchest: lista de categorías a la izquierda, tarjetas de herramientas en el centro y la consola de salida en vivo abajo" width="860">
+</p>
+
 ---
 
 ## ¿Qué es Cmdchest?

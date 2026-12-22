@@ -27,6 +27,10 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2A9D6B?style=flat-square">
 </p>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Главное окно Cmdchest: список категорий слева, карточки инструментов в центре и консоль вывода внизу" width="860">
+</p>
+
 ---
 
 ## Что такое Cmdchest?
